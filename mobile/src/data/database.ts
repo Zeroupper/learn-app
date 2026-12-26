@@ -9,8 +9,8 @@ import {
 import { Platform } from "react-native";
 import type { Course } from "../courses";
 
-/** Android's own database folder, where the Flutter version of the app kept
- * its progress: opening the same files carries it over. */
+/** Android's own database folder, where the progress has always been: another
+ * one would lose it. */
 const directory: string =
   Platform.OS === "android"
     ? defaultDatabaseDirectory.replace(/files\/SQLite$/, "databases")

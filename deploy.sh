@@ -7,7 +7,7 @@ cd "$(dirname "$0")/mobile"
 export ANDROID_HOME="${ANDROID_HOME:-$HOME/Library/Android/sdk}"
 ADB="$ANDROID_HOME/platform-tools/adb"
 APK="$PWD/android/app/build/outputs/apk/release/app-release.apk"
-KEYS="$PWD/../android" # key.properties and the keystore, both gitignored
+KEYS="$PWD/../keys" # key.properties and the keystore, both gitignored
 
 key() { sed -n "s/^$1=//p" "$KEYS/key.properties"; }
 
@@ -15,7 +15,7 @@ npx expo prebuild --platform android --clean
 (cd android && ./gradlew :app:assembleRelease \
   -Dorg.gradle.jvmargs="-Xmx4g -XX:MaxMetaspaceSize=1g" \
   -PreactNativeArchitectures=arm64-v8a,armeabi-v7a \
-  -Pandroid.injected.signing.store.file="$KEYS/app/$(basename "$(key storeFile)")" \
+  -Pandroid.injected.signing.store.file="$KEYS/$(key storeFile)" \
   -Pandroid.injected.signing.store.password="$(key password)" \
   -Pandroid.injected.signing.key.alias="$(key alias)" \
   -Pandroid.injected.signing.key.password="$(key password)")

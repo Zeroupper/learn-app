@@ -160,7 +160,7 @@ const routes = [
 describe.each(courses.map((c) => c.id))("%s", (id) => {
   beforeAll(() => {
     const course = courses.find((c) => c.id === id)!;
-    const saved = process.env.FLUTTER_BACKUP;
+    const saved = process.env.PROGRESS_BACKUP;
     if (id === "english" && saved) restoreProgress(course, readFileSync(saved));
     else switchCourse(course);
   });
@@ -265,11 +265,12 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     const example = examples.find((e) => word(e.target))!;
     const held = word(example.target)!;
     await open(`/grammar/${example.id}`);
-    await act(async () => fireEvent(screen.getAllByText(held)[0], "longPress"));
     const meaning = book.byTarget(held)!.known.join(", ");
-    expect(screen.getByText(meaning)).toBeTruthy();
+    const shown = screen.queryAllByText(meaning).length;
+    await act(async () => fireEvent(screen.getAllByText(held)[0], "longPress"));
+    expect(screen.getAllByText(meaning)).toHaveLength(shown + 1);
     await act(async () => fireEvent.press(screen.getAllByLabelText(tr("Back")).at(-1)!));
-    expect(screen.queryByText(meaning)).toBeNull();
+    expect(screen.queryAllByText(meaning)).toHaveLength(shown);
   });
 
   test("a held word can be translated with the words around it", async () => {

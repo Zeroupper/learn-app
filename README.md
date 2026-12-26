@@ -112,9 +112,6 @@ APK from `deploy.sh`.
 | `ui/`, `components/` | Building blocks of the screens |
 | `app/` | The screens: one file per route |
 
-The first version, in Flutter, is still in the root (`lib/`, `assets/`, `test/`)
-until the new one has proven itself. [PLAN.md](PLAN.md) is its original plan.
-
 The scripts in `tool/` read the OpenRouter key from `.env` (gitignored, see
 `.env.example`).
 

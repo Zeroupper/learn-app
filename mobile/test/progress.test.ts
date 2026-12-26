@@ -29,7 +29,7 @@ test("a finished lesson counts once, a repeat as an exercise", () => {
   expect(exerciseTimes(db)).toHaveLength(2);
 });
 
-test("times written by the Flutter version are local", () => {
+test("times without a time zone are local", () => {
   expect(parseTime("2026-12-24T22:43:05.056943")).toBe(
     new Date(2026, 11, 24, 22, 43, 5, 56).getTime(),
   );
@@ -87,8 +87,8 @@ test("a word is as strong as its weaker side", () => {
   expect(levels[0].strength).toEqual({ strong: 1, growing: 1, weak: 1 });
 });
 
-/** `FLUTTER_BACKUP=file.db npm test` checks a real backup. */
-const real = process.env.FLUTTER_BACKUP;
+/** `PROGRESS_BACKUP=file.db npm test` checks a real backup. */
+const real = process.env.PROGRESS_BACKUP;
 (real ? test : test.skip)("a real backup keeps its progress", () => {
   restore(course, new Uint8Array(readFileSync(real!)));
   const db = database(course);

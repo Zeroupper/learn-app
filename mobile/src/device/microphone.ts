@@ -1,4 +1,6 @@
 import { ExpoSpeechRecognitionModule as recognizer } from "expo-speech-recognition";
+import { Platform } from "react-native";
+import { tr } from "../languages/tr";
 
 let isRefused = false;
 
@@ -13,6 +15,14 @@ export async function canListen(): Promise<boolean> {
 
 /** As far as is known without asking. */
 export const micWorks = () => recognizer.isRecognitionAvailable() && !isRefused;
+
+/** Said when it does not work, with what to do about it. */
+export const cannotListen = () =>
+  Platform.OS === "ios"
+    ? tr("Speech recognition is unavailable. Allow the microphone and speech recognition in Settings.")
+    : tr(
+        "Speech recognition is unavailable. Allow microphone access and install Google speech recognition.",
+      );
 
 type Options = {
   /** What may well be said. Without it a word as short as "a" is often heard as

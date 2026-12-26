@@ -20,6 +20,7 @@ import { courseSetting, setCourseSetting } from "../data/settings";
 import { toast } from "../device/dialogs";
 import { playVerdict } from "../device/sounds";
 import { praise, speak, stopSpeaking } from "../device/speech";
+import { cannotListen } from "../device/microphone";
 import { tr } from "../languages/tr";
 import { logAnswer, useApp } from "../state/app";
 import { finishExercise } from "../state/exercise";
@@ -197,9 +198,7 @@ export default function Speaking() {
         </Card>
         {!available && (
           <Text color={theme.verdicts.wrong.text}>
-            {tr(
-              "Speech recognition is unavailable. Allow microphone access and install Google speech recognition.",
-            )}
+            {cannotListen()}
           </Text>
         )}
         <Words>{tr("Say it out loud:")}</Words>

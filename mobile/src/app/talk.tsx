@@ -6,7 +6,7 @@ import { SceneCard } from "../components/scene-card";
 import { TalkSession } from "../components/talk-session";
 import { TaskEnd } from "../components/task-end";
 import { toast } from "../device/dialogs";
-import { canListen } from "../device/microphone";
+import { canListen, cannotListen } from "../device/microphone";
 import { tr } from "../languages/tr";
 import { useApp } from "../state/app";
 import { finishExercise } from "../state/exercise";
@@ -23,11 +23,7 @@ export default function TalkScreen() {
 
   async function pick(scene?: Scene) {
     if (!(await canListen())) {
-      return toast(
-        tr(
-          "Speech recognition is unavailable. Allow microphone access and install Google speech recognition.",
-        ),
-      );
+      return toast(cannotListen());
     }
     setIsMarked(false);
     setPicked({ scene });

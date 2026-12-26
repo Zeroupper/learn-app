@@ -171,6 +171,7 @@
   "🎉 LEVEL UP!\nNext: {0}": "🎉 NYT NIVEAU!\nNæste: {0}",
   "That was tough — back to level {0}.": "Det var svært – tilbage til niveau {0}.",
   "Skipped — streak reset.": "Sprunget over – du starter forfra på stimen.",
+  "Speech recognition is unavailable. Allow the microphone and speech recognition in Settings.": "Talegenkendelse virker ikke. Giv adgang til mikrofonen og talegenkendelse i Indstillinger.",
   "Speech recognition is unavailable. Allow microphone access and install Google speech recognition.": "Talegenkendelse virker ikke. Giv adgang til mikrofonen, og installer Googles talegenkendelse.",
   "Speak now… tap when you are done": "Tal nu … tryk, når du er færdig",
   "Tap the microphone": "Tryk på mikrofonen",

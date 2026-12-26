@@ -45,6 +45,7 @@ jest.mock("../src/device/sounds", () => ({ playVerdict: jest.fn() }));
 jest.mock("../src/device/microphone", () => ({
   canListen: jest.fn(async () => false),
   micWorks: () => true,
+  cannotListen: () => "",
   listen: jest.fn(),
 }));
 jest.mock("../src/ai/talk", () => ({

@@ -1,6 +1,6 @@
 OpenPanda needs no account.
 
-The app opens in the course "English for Hungarian speakers": the menus are in English, the explanations in Hungarian. The other course, "Danish, from English", is under Profile > Language. There the menus are in Danish, the language being learnt, and explanations are in English.
+The app opens in the course "English for Hungarian speakers": the menus are in English, the explanations in Hungarian. The other courses, "Spanish, from English" and "Danish, from English", open from the flags at the top of the home screen or under Profile > Language. There the menus are in the language being learnt, and explanations are in English.
 
 Works without a key: flashcards, grammar lessons, speaking, level check.
 

@@ -6,7 +6,13 @@ const forIPhone = (config) => ({
   ios: {
     ...config.ios,
     supportsTablet: false,
-    buildNumber: "1",
+    buildNumber: "2",
+    infoPlist: {
+      ...config.ios.infoPlist,
+      // Apple wants it because expo-file-system could read photos.
+      NSPhotoLibraryUsageDescription:
+        "OpenPanda does not open your photos. The part that saves your progress to a file could.",
+    },
     config: { usesNonExemptEncryption: false },
   },
   // With `false` expo-audio removes the text that speech recognition needs.

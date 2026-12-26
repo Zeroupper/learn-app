@@ -1,1 +1,1 @@
-A tutor that learns from your mistakes. Free, open source, no subscription: flashcards, grammar, speaking and real conversations.
+Making a personalized language tutor available to everyone. Free, open source and community-driven: flashcards, grammar, speaking and real conversations.

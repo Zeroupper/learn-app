@@ -1,4 +1,6 @@
-OpenPanda is a free, open source language tutor that learns from your mistakes. No subscription, no ads, no account.
+Making a personalized language tutor available to everyone.
+
+OpenPanda is a free, open source, community-driven language tutor that learns from your mistakes. No subscription, no ads, no account.
 
 COURSES
 • English for Hungarian speakers (A1–B1)

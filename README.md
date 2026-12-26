@@ -2,7 +2,10 @@
 
 # OpenPanda
 
-**An open source, personalized AI language tutor for everyone.**
+**Making a personalized language tutor available to everyone.**
+
+OpenPanda is the free, open source, community-driven alternative for AI language
+tutoring.
 
 Fuck the subscriptions. Fuck the learning apps. We're building something
 cheaper, faster and better.
@@ -36,6 +39,7 @@ Flashcards and grammar also work offline.
 |---|---|---|
 | Hungarian | English (A1–B1) | Ready |
 | English | Danish (A1–B1) | Ready, not yet reviewed by a native speaker |
+| English | Spanish (A1–B1) | In progress, not in the app yet |
 
 **Want another language? Add it.** It is content, not code:
 

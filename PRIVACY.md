@@ -2,8 +2,8 @@
 
 Last changed: 26 December 2026
 
-OpenPanda has no accounts, no ads, no analytics and no server of its own. The
-developer does not receive anything you do in the app.
+OpenPanda has no accounts, no ads, no tracking and no server of its own. The
+developer does not receive anything you write, say or answer in the app.
 
 ## What stays on your phone
 
@@ -26,16 +26,19 @@ can hold a copy.
   It may process the recording on its servers. OpenPanda does not keep
   recordings.
 - **Updates: Expo.** The app asks [Expo](https://expo.dev/privacy) for new
-  versions. Expo sees your IP address and technical details such as the app
-  version and platform.
+  versions. Expo stores your IP address, a random ID made for this installation,
+  technical details such as the app version and platform, and errors that stopped
+  an update from starting. The ID is not made from your name, phone or account.
+  The developer sees only how many installations an update has and how many
+  failed.
 
 ## Your choices
 
 - Delete your OpenRouter key in the app to stop everything sent to OpenRouter.
 - Refuse or turn off the microphone and notifications in the phone's settings.
   The rest of the app keeps working.
-- To have data held by OpenRouter, Google, Apple or Expo deleted, ask them. The
-  developer has none to delete.
+- To have data held by OpenRouter, Google or Apple deleted, ask them. For data
+  held by Expo, ask Expo or write to the address below.
 
 ## Contact
 

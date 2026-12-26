@@ -1,0 +1,103 @@
+{
+  "expo": {
+    "name": "OpenPanda",
+    "slug": "openpanda",
+    "scheme": "openpanda",
+    "version": "3.0.1",
+    "runtimeVersion": {
+      "policy": "fingerprint"
+    },
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "bundleIdentifier": "io.github.zeroupper.openpanda",
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSSpeechRecognitionUsageDescription": "OpenPanda turns what you say into text to check it.",
+        "NSMicrophoneUsageDescription": "OpenPanda listens when you practise speaking or dictate an answer."
+      }
+    },
+    "android": {
+      "package": "io.github.zeroupper.openpanda",
+      "versionCode": 13,
+      "blockedPermissions": [
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.SYSTEM_ALERT_WINDOW",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#ffc52e",
+        "foregroundImage": "./assets/panda.png",
+        "monochromeImage": "./assets/panda-mono.png"
+      },
+      "permissions": [
+        "android.permission.MODIFY_AUDIO_SETTINGS",
+        "android.permission.RECORD_AUDIO"
+      ]
+    },
+    "experiments": {
+      "reactCompiler": true,
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-secure-store",
+      "expo-sharing",
+      "expo-font",
+      "expo-system-ui",
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "OpenPanda listens when you practise speaking or dictate an answer.",
+          "speechRecognitionPermission": "OpenPanda turns what you say into text to check it."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification.png",
+          "color": "#ffc52e",
+          "enableRemoteNotifications": false
+        }
+      ],
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/panda.png",
+          "backgroundColor": "#ffc52e",
+          "imageWidth": 200
+        }
+      ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "3b632afc-a4da-4946-84ff-aa2fb3fe5ae9"
+      }
+    },
+    "owner": "zeroupper",
+    "updates": {
+      "url": "https://u.expo.dev/3b632afc-a4da-4946-84ff-aa2fb3fe5ae9",
+      "requestHeaders": {
+        "expo-channel-name": "production"
+      }
+    }
+  }
+}

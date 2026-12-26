@@ -28,6 +28,7 @@ export type NumberWords = {
 export type Language = {
   /** In English, for the AI and as the key of its menu translation. */
   name: string;
+  flag: string;
   /** For speech, e.g. "da-DK". */
   locale: string;
   answers: AnswerRules;

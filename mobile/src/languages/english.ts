@@ -4,6 +4,7 @@ import type { Language } from "./types";
 
 export const english: Language = {
   name: "English",
+  flag: "🇬🇧",
   locale: "en-US",
   answers: { simplify: (text) => text.replace(/^(to|an?|the) /, "") },
   numbers: {

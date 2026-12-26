@@ -1,8 +1,9 @@
 import { router } from "expo-router";
-import { useState, type ReactNode } from "react";
+import { useState } from "react";
 import { Pressable } from "react-native";
 import { confirm } from "../../components/confirm";
-import { courses } from "../../courses";
+import { CourseSheet } from "../../components/course-sheet";
+import { PickerSheet } from "../../components/picker-sheet";
 import { setAppSetting } from "../../data/settings";
 import { toast } from "../../device/dialogs";
 import { pickProgress, saveProgress, shareProgress } from "../../device/progress-file";
@@ -10,7 +11,6 @@ import { tr } from "../../languages/tr";
 import {
   restoreProgress,
   setTextScale,
-  switchCourse,
   textScales,
   useApp,
 } from "../../state/app";
@@ -18,7 +18,6 @@ import { sessionSize } from "../../state/cards";
 import { Row } from "../../ui/card";
 import { Group, ListRow } from "../../ui/list";
 import { Screen } from "../../ui/screen";
-import { Sheet } from "../../ui/sheet";
 import { Text } from "../../ui/text";
 import { useTheme } from "../../ui/theme";
 
@@ -80,64 +79,20 @@ export default function Profile() {
   );
 }
 
-type PickerProps<T> = {
-  /** The row that opens it. */
-  row: Omit<Parameters<typeof ListRow>[0], "onPress">;
-  about?: string;
-  options: { value: T; title: string; about?: string; start?: ReactNode }[];
-  selected: T;
-  onPick: (value: T) => void;
-};
-
-/** A row that opens a list to pick one from. */
-function Picker<T extends string | number>(props: PickerProps<T>) {
-  const { row, about, options, selected, onPick } = props;
+function CourseSetting() {
+  const { target } = useApp((s) => s.course);
   const [open, setOpen] = useState(false);
   return (
     <>
-      <ListRow {...row} onPress={() => setOpen(true)} />
-      {open && (
-        <Sheet onClose={() => setOpen(false)}>
-          <Text variant="heading">{row.title}</Text>
-          {about && <Text>{about}</Text>}
-          <Group>
-            {options.map(({ value, ...option }) => (
-              <ListRow
-                key={value}
-                {...option}
-                selected={value === selected}
-                onPress={() => {
-                  setOpen(false);
-                  if (value !== selected) onPick(value);
-                }}
-              />
-            ))}
-          </Group>
-        </Sheet>
-      )}
+      <ListRow
+        icon="translate"
+        hue="blue"
+        title={tr("Language")}
+        value={`${tr(target.name)} ${target.flag}`}
+        onPress={() => setOpen(true)}
+      />
+      {open && <CourseSheet onClose={() => setOpen(false)} />}
     </>
-  );
-}
-
-function CourseSetting() {
-  const current = useApp((s) => s.course);
-  return (
-    <Picker
-      row={{
-        icon: "translate",
-        hue: "blue",
-        title: tr("Language"),
-        value: `${tr(current.target.name)} ${current.flag}`,
-      }}
-      about={tr("Each language keeps its own progress.")}
-      options={courses.map((c) => ({
-        value: c.id,
-        title: c.title,
-        start: <Text variant="headline">{c.flag}</Text>,
-      }))}
-      selected={current.id}
-      onPick={(id) => switchCourse(courses.find((c) => c.id === id)!)}
-    />
   );
 }
 
@@ -145,16 +100,30 @@ function SessionSetting() {
   const [size, setSize] = useState(sessionSize);
   // Any number could be typed in here once, so the saved one stays on offer.
   const [sizes] = useState(() => [...new Set([10, 20, 30, 50, size])].sort((a, b) => a - b));
+  const [open, setOpen] = useState(false);
+  const title = tr("Cards per session");
   return (
-    <Picker
-      row={{ icon: "style", hue: "orange", title: tr("Cards per session"), value: String(size) }}
-      options={sizes.map((value) => ({ value, title: String(value) }))}
-      selected={size}
-      onPick={(next) => {
-        setSize(next);
-        setAppSetting("session_size", String(next));
-      }}
-    />
+    <>
+      <ListRow
+        icon="style"
+        hue="orange"
+        title={title}
+        value={String(size)}
+        onPress={() => setOpen(true)}
+      />
+      {open && (
+        <PickerSheet
+          title={title}
+          options={sizes.map((value) => ({ value, title: String(value) }))}
+          selected={size}
+          onPick={(next) => {
+            setSize(next);
+            setAppSetting("session_size", String(next));
+          }}
+          onClose={() => setOpen(false)}
+        />
+      )}
+    </>
   );
 }
 

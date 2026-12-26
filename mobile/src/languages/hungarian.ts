@@ -28,6 +28,7 @@ const stem = (verb: string) => (verb.length > 3 ? verb.replace(/([ae]?ni|ik)$/, 
 
 export const hungarian: Language = {
   name: "Hungarian",
+  flag: "🇭🇺",
   locale: "hu-HU",
   answers: {
     // Case endings are written either way: "-ban" and "ban" are the same.

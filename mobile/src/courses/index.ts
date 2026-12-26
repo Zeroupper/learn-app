@@ -9,7 +9,6 @@ export const courses: Course[] = [
   {
     id: "english",
     title: "Angol, magyarul",
-    flag: "🇬🇧",
     known: hungarian,
     target: english,
     content: () => require("./english").default,
@@ -17,7 +16,6 @@ export const courses: Course[] = [
   {
     id: "danish",
     title: "Danish, from English",
-    flag: "🇩🇰",
     known: english,
     target: danish,
     content: () => require("./danish").default,

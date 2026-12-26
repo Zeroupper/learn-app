@@ -1,6 +1,9 @@
 import { Tabs } from "expo-router/js-tabs";
+import { useState } from "react";
 import { Pressable } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
+import { CourseSheet } from "../../components/course-sheet";
+import { Flags } from "../../components/flags";
 import { skillIcons } from "../../components/skills";
 import { toast } from "../../device/dialogs";
 import { tr } from "../../languages/tr";
@@ -22,7 +25,7 @@ export default function TabsLayout() {
   return (
     <Tabs
       screenOptions={{
-        header: () => <Counters />,
+        header: () => <Header />,
         tabBarStyle: { backgroundColor: theme.card, borderTopWidth: 0 },
         tabBarActiveTintColor: theme.accent,
         tabBarInactiveTintColor: theme.onSurfaceVariant,
@@ -40,11 +43,13 @@ export default function TabsLayout() {
 }
 
 /** Bright enough to read on a dark screen. */
-const bright = { orange: "#ff9f1c", coral: "#ff5d73", blue: "#38b6ff" };
+const bright = { orange: "#ff9f1c", coral: "#ff5d73" };
 
-function Counters() {
+function Header() {
   const { surface, dark, hues, onSurfaceVariant } = useTheme();
-  const { streak, learned, hearts, wordsToNextHeart } = useApp((s) => s.stats);
+  const { streak, hearts, wordsToNextHeart } = useApp((s) => s.stats);
+  const course = useApp((s) => s.course);
+  const [picking, setPicking] = useState(false);
   const insets = useSafeAreaInsets();
   const colors = dark ? bright : hues;
   return (
@@ -58,28 +63,33 @@ function Counters() {
         backgroundColor: surface,
       }}
     >
-      <Counter
-        icon="local-fire-department"
-        color={streak > 0 ? colors.orange : onSurfaceVariant}
-        value={streak}
-        label={tr("Streak (days)")}
-      />
-      <Counter
-        icon="favorite"
-        color={hearts > 0 ? colors.coral : onSurfaceVariant}
-        value={hearts}
-        label={
-          wordsToNextHeart === 0
-            ? tr("Hearts — each missed day costs one")
-            : tr("Hearts — words to the next one: {0}", wordsToNextHeart)
-        }
-      />
-      <Counter
-        icon="menu-book"
-        color={colors.blue}
-        value={learned}
-        label={tr("Words learned")}
-      />
+      <Pressable
+        accessibilityRole="button"
+        accessibilityLabel={`${tr("Language")}: ${course.title}`}
+        hitSlop={10}
+        onPress={() => setPicking(true)}
+      >
+        <Flags course={course} />
+      </Pressable>
+      <Row gap={20}>
+        <Counter
+          icon="local-fire-department"
+          color={streak > 0 ? colors.orange : onSurfaceVariant}
+          value={streak}
+          label={tr("Streak (days)")}
+        />
+        <Counter
+          icon="favorite"
+          color={hearts > 0 ? colors.coral : onSurfaceVariant}
+          value={hearts}
+          label={
+            wordsToNextHeart === 0
+              ? tr("Hearts — each missed day costs one")
+              : tr("Hearts — words to the next one: {0}", wordsToNextHeart)
+          }
+        />
+      </Row>
+      {picking && <CourseSheet onClose={() => setPicking(false)} />}
     </Row>
   );
 }

@@ -5,6 +5,7 @@ import type { Language } from "./types";
 
 export const danish: Language = {
   name: "Danish",
+  flag: "🇩🇰",
   locale: "da-DK",
   answers: {
     // Without a Danish keyboard, the three letters are written like this.

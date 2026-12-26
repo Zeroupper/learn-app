@@ -51,7 +51,6 @@ export type Course = {
   id: string;
   /** In the known language, to find the way back from menus not understood. */
   title: string;
-  flag: string;
   known: Language;
   target: Language;
   /** Loaded only when the course is opened. */

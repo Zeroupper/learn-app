@@ -179,6 +179,15 @@ describe.each(courses.map((c) => c.id))("%s", (id) => {
     }
   });
 
+  test("the flags on top open the list of courses", async () => {
+    const { course } = useApp.getState();
+    await open("/");
+    await act(async () =>
+      fireEvent.press(screen.getByLabelText(`${tr("Language")}: ${course.title}`)),
+    );
+    for (const { title } of courses) expect(screen.getByText(title)).toBeTruthy();
+  });
+
   test("the study buddy likes to be petted", async () => {
     await open("/");
     await act(async () => fireEvent.press(screen.getByLabelText(tr("Study buddy"))));

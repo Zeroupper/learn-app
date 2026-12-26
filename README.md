@@ -39,7 +39,7 @@ Flashcards and grammar also work offline.
 |---|---|---|
 | Hungarian | English (A1–B1) | Ready |
 | English | Danish (A1–B1) | Ready, not yet reviewed by a native speaker |
-| English | Spanish (A1–B1) | In progress, not in the app yet |
+| English | Spanish (A1–B1) | Ready, not yet reviewed by a native speaker |
 
 **Want another language? Add it.** It is content, not code:
 

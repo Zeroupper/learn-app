@@ -104,6 +104,6 @@ python tool/da/build_lessons.py
 
 ## License
 
-The code is [MIT](LICENSE). The vocabulary data is CC BY-SA 4.0. The sounds and
-animations are third-party works and are not covered by the MIT license. See
+The code is [MIT](LICENSE). The vocabulary data is CC BY-SA 4.0. Sounds
+and animations have their own terms. See
 [LICENSES.md](mobile/src/courses/LICENSES.md).

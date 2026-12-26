@@ -32,11 +32,13 @@ Because CEFR-J, wordfreq and Wiktionary are all CC BY-SA 4.0, the derived
 Authored for this project from the standard A1–B1 syllabus. English is explained
 in Hungarian, Danish in English. Original content.
 
-## Music and animations
+## Sounds and animations
 
-The files in `mobile/assets/audio/` and `mobile/assets/animations/` are third-party works.
-They are **not** covered by the project's MIT license and remain the property
-of their owners.
+- **Right answer** (`correct.mp3`): `confirmation_001` of Interface Sounds by
+  Kenney (kenney.nl). **CC0**.
+- **Wrong answer and streak** (`wrong.mp3`, `streak.mp3`, `streak_week.mp3`):
+  AI-generated for this project.
+- **Animations** (`mobile/assets/animations/`): drawn by `mobile/tool/flame.mjs`.
 
 ## Runtime services
 

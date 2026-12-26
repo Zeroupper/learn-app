@@ -1,0 +1,83 @@
+<!doctype html>
+<!-- The App Store header (?header, 3840x1646) and search results (?search, 3840x2560).
+     Drawn at half size. Add &safe to see the area Apple never crops. Export: ./art.sh -->
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: Nunito; font-weight: 800; src: url(../../mobile/node_modules/@expo-google-fonts/nunito/800ExtraBold/Nunito_800ExtraBold.ttf); }
+  @font-face { font-family: Nunito; font-weight: 900; src: url(../../mobile/node_modules/@expo-google-fonts/nunito/900Black/Nunito_900Black.ttf); }
+  body { margin: 0; overflow: hidden; }
+  svg { display: block; font-family: Nunito; font-weight: 800; }
+</style>
+<script>
+const ink = "#14203a", black = "#33364a", edge = "#dfe5f1";
+const headShape = "M100 34C130 34 150 50 157 76C166 108 146 142 100 142C54 142 34 108 43 76C50 50 70 34 100 34Z";
+
+/** The panda of `mobile/src/components/mascot.tsx`, `size` times as big, standing on (x, y). */
+const panda = (x, y, size, { arms, happy }) => `
+  <g transform="translate(${x} ${y}) scale(${size}) translate(-100 -185)">
+    <ellipse cx="100" cy="185" rx="42" ry="5" opacity=".15"/>
+    <ellipse cx="100" cy="150" rx="37" ry="32" fill="#fff" stroke="${edge}" stroke-width="2.5"/>
+    <ellipse cx="76" cy="174" rx="16" ry="11" fill="${black}"/><ellipse cx="124" cy="174" rx="16" ry="11" fill="${black}"/>
+    <g transform="translate(100 134) scale(.94) translate(-100 -142)">
+      <circle cx="55" cy="45" r="20" fill="${black}"/><circle cx="145" cy="45" r="20" fill="${black}"/>
+      <path d="${headShape}" fill="#fff" stroke="${edge}" stroke-width="2.5"/>
+      <circle cx="55" cy="109" r="8.5" fill="#ffb3c1"/><circle cx="145" cy="109" r="8.5" fill="#ffb3c1"/>
+      <ellipse cx="100" cy="95" rx="8.5" ry="5.5" fill="${black}"/>
+      <path d="M89 105H111Q110 121.5 100 121.5Q90 121.5 89 105Z" fill="#f0577a" stroke="${black}" stroke-width="3.4" stroke-linejoin="round"/>
+    </g>
+    ${[-1, 1].map((s) => `<ellipse cx="${100 + s * 26}" cy="80" rx="16" ry="20" fill="${black}" transform="rotate(${-s * 32} ${100 + s * 26} 80)"/>` + (happy
+      ? `<path d="M-6 2Q0 -7 6 2" transform="translate(${100 + s * 26} 80)" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>`
+      : `<circle cx="${100 + s * 24}" cy="76" r="6" fill="#fff"/>`)).join("")}
+    ${[-1, 1].map((s, i) => `<ellipse cx="${100 + s * 36}" cy="153" rx="9.5" ry="17" fill="${black}" transform="rotate(${-s * arms[i]} ${100 + s * 36} 140)"/>`).join("")}
+  </g>`;
+
+const rays = (x, y, colour) => Array.from({ length: 16 }, (_, i) => {
+  const at = (turn) => `${x + 2600 * Math.cos(turn)} ${y + 2600 * Math.sin(turn)}`;
+  return `<path d="M${x} ${y}L${at((i / 8 + 0.03) * Math.PI)}L${at((i / 8 + 0.0925) * Math.PI)}Z" fill="${colour}"/>`;
+}).join("");
+
+const bubble = (x, y, w, h, tail, text, colour) => `
+  <path d="${tail}" fill="#fff"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${h * 0.38}" fill="#fff"/>
+  <text x="${x + w / 2}" y="${y + h * 0.67}" font-size="${h * 0.5}" font-weight="900" text-anchor="middle" fill="${colour}">${text}</text>`;
+
+/** A word tile, as in the role-play. */
+const tile = (x, y, turn, text, size = 44) => {
+  const w = text.length * size * 0.56 + size * 1.3, h = size * 1.75;
+  return `<g transform="translate(${x} ${y}) rotate(${turn})">
+    <rect x="${-w / 2}" y="${-h / 2 + 7}" width="${w}" height="${h}" rx="${size * 0.42}" fill="${ink}" opacity=".18"/>
+    <rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="${size * 0.42}" fill="#fff"/>
+    <text y="${size * 0.34}" font-size="${size}" text-anchor="middle" fill="${ink}">${text}</text></g>`;
+};
+
+const header = `
+  <defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#ffd350"/><stop offset="1" stop-color="#ffb91a"/></linearGradient></defs>
+  <rect width="1920" height="823" fill="url(#g)"/>
+  <g opacity=".28">${rays(960, 430, "#fff3c4")}</g>
+  <path d="M0 720Q960 590 1920 720V823H0Z" fill="#118450"/>
+  ${tile(170, 180, -9, "gracias")}${tile(395, 385, 7, "tak")}${tile(150, 540, 6, "coffee")}${tile(430, 95, 5, "friend")}
+  ${tile(1755, 170, 8, "amigo")}${tile(1530, 390, -7, "café")}${tile(1720, 545, -5, "tusind tak")}${tile(1490, 95, -4, "ven")}
+  ${panda(960, 672, 2.55, { arms: [12, 142] })}
+  ${bubble(560, 258, 224, 124, "M730 330L816 376L720 376Z", "¡Hola!", "#df2c4f")}
+  ${bubble(596, 428, 176, 116, "M730 460L812 446L740 510Z", "Hej!", "#8250f0")}
+  ${bubble(1134, 258, 228, 124, "M1190 340L1112 410L1250 366Z", "Hello!", "#0b7fd6")}`;
+
+const answer = (y, colour, mark, text) => `
+  <path d="${mark}" transform="translate(872 ${y - 15})" fill="none" stroke="${colour}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="912" y="${y}" font-size="51" fill="${colour}">${text}</text>`;
+
+const search = `
+  <rect width="1920" height="1280" fill="#0b7fd6"/>
+  <g opacity=".1">${rays(640, 640, "#fff")}</g>
+  <path d="M0 960Q960 800 1920 960V1280H0Z" fill="#0966ad"/>
+  ${tile(250, 230, -8, "¡Hola!", 60)}${tile(960, 175, 3, "gracias", 60)}${tile(1660, 240, 7, "Hello!", 60)}
+  ${tile(260, 1080, 6, "café", 60)}${tile(960, 1125, -3, "thank you", 60)}${tile(1670, 1070, -7, "Hej!", 60)}
+  ${panda(606, 890, 3.02, { arms: [140, 140], happy: true })}
+  <text font-size="98" font-weight="900" fill="#fff"><tspan x="826" y="470">Learn from</tspan><tspan x="826" y="572">your mistakes</tspan></text>
+  <rect x="826" y="632" width="670" height="236" rx="40" fill="#0a4f86"/><rect x="826" y="622" width="670" height="236" rx="40" fill="#fff"/>
+  ${answer(718, "#b5143a", "M-14 -14L14 14M14 -14L-14 14", "Me <tspan font-weight='900'>gusta</tspan> los tacos.")}
+  ${answer(808, "#0a6b3d", "M-17 1L-5 13L17 -12", "Me <tspan font-weight='900'>gustan</tspan> los tacos.")}`;
+
+const q = new URLSearchParams(location.search);
+const [w, h, art, safe] = q.has("header") ? [1920, 823, header, [548.5, 246.5, 823, 330.5]] : [1920, 1280, search, [418, 382.5, 1084, 515]];
+document.write(`<svg width="${2 * w}" height="${2 * h}" viewBox="0 0 ${w} ${h}">${art}${q.has("safe") ? `<rect x="${safe[0]}" y="${safe[1]}" width="${safe[2]}" height="${safe[3]}" fill="none" stroke="red" stroke-width="3"/>` : ""}</svg>`);
+</script>

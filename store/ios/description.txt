@@ -5,6 +5,8 @@ You can learn:
 - Danish, from English
 - English, from Hungarian
 
+Any other language can be added too, from any language. Ask for yours on GitHub, or add it yourself.
+
 Every course goes from beginner to B1. It has about 2,000 words, short grammar lessons and speaking practice. When you get something wrong, the app explains why and asks you again later. Flashcards and grammar also work offline.
 
 There is also an AI tutor. It looks at your mistakes and makes lessons from them. You can talk with it, write to it, or practice things like ordering food or going to a job interview.

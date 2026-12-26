@@ -1,0 +1,192 @@
+{
+  "id": "tener",
+  "title": "Tengo, tienes, tiene",
+  "subtitle": "To have, and to be hungry",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "yo tengo, tú tienes, él / ella / usted tiene, nosotros tenemos, ellos / ellas / ustedes tienen.",
+      "examples": [
+        {
+          "target": "Tengo dos hermanos.",
+          "known": "I have two brothers."
+        },
+        {
+          "target": "¿Tienes tiempo?",
+          "known": "Do you have time?"
+        }
+      ]
+    },
+    {
+      "heading": "Age, hunger, thirst",
+      "body": "Where English says \"I am\", Spanish often says \"I have\": age, hunger, thirst, cold, heat, fear, sleepiness.",
+      "examples": [
+        {
+          "target": "Tengo treinta años.",
+          "known": "I am thirty years old."
+        },
+        {
+          "target": "Tenemos hambre.",
+          "known": "We are hungry."
+        },
+        {
+          "target": "Tiene frío.",
+          "known": "He is cold."
+        }
+      ]
+    },
+    {
+      "heading": "Tener que",
+      "body": "\"Tener que\" and the infinitive means \"to have to\".",
+      "examples": [
+        {
+          "target": "Tengo que trabajar.",
+          "known": "I have to work."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ un perro.",
+      "options": [
+        "teno",
+        "tiene",
+        "tengo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tener\" is irregular with \"yo\": tengo."
+    },
+    {
+      "prompt": "Tú ___ razón.",
+      "options": [
+        "tiene",
+        "tenes",
+        "tienes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tú\" takes \"tienes\"."
+    },
+    {
+      "prompt": "Ella ___ veinte años.",
+      "options": [
+        "es",
+        "está",
+        "tiene"
+      ],
+      "correct_index": 2,
+      "explanation": "Age takes \"tener\" in Spanish: tiene veinte años."
+    },
+    {
+      "prompt": "Nosotros ___ hambre.",
+      "options": [
+        "tenemos",
+        "estamos",
+        "somos"
+      ],
+      "correct_index": 0,
+      "explanation": "You \"have\" hunger in Spanish: tenemos hambre."
+    },
+    {
+      "prompt": "Ellos ___ una casa.",
+      "options": [
+        "tenen",
+        "tiene",
+        "tienen"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ellos\" takes \"tienen\"."
+    },
+    {
+      "prompt": "¿Cuántos años ___ tú?",
+      "options": [
+        "tienes",
+        "estás",
+        "eres"
+      ],
+      "correct_index": 0,
+      "explanation": "Age takes \"tener\": ¿cuántos años tienes?"
+    },
+    {
+      "prompt": "Yo ___ sed. ¿Hay agua?",
+      "options": [
+        "soy",
+        "estoy",
+        "tengo"
+      ],
+      "correct_index": 2,
+      "explanation": "You \"have\" thirst in Spanish: tengo sed."
+    },
+    {
+      "prompt": "Tengo ___ estudiar.",
+      "options": [
+        "a",
+        "que",
+        "de"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To have to\" is \"tener que\"."
+    },
+    {
+      "prompt": "Ana tiene que ___ mañana.",
+      "options": [
+        "trabajo",
+        "trabajar",
+        "trabaja"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"tener que\" the verb stays in the infinitive."
+    },
+    {
+      "prompt": "Mis hijos ___ frío.",
+      "options": [
+        "tienen",
+        "tiene",
+        "son"
+      ],
+      "correct_index": 0,
+      "explanation": "You \"have\" cold in Spanish, and the children are several: tienen frío."
+    },
+    {
+      "prompt": "¿Usted ___ una mesa para dos?",
+      "options": [
+        "tienes",
+        "tienen",
+        "tiene"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Usted\" takes the form of he and she: tiene."
+    },
+    {
+      "prompt": "\"I am sleepy\" is ___.",
+      "options": [
+        "estoy sueño",
+        "soy sueño",
+        "tengo sueño"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Sueño\" is a noun, so you have it: tengo sueño."
+    },
+    {
+      "prompt": "Mi hermano y yo ___ un carro.",
+      "options": [
+        "tengo",
+        "tienen",
+        "tenemos"
+      ],
+      "correct_index": 2,
+      "explanation": "My brother and I are \"we\": tenemos."
+    },
+    {
+      "prompt": "Nosotros tenemos que ___ ahora.",
+      "options": [
+        "salir",
+        "salen",
+        "salimos"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"tener que\" the verb stays in the infinitive."
+    }
+  ]
+}

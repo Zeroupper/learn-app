@@ -1,0 +1,414 @@
+## genders | El o la | Every noun has a gender
+# Two words for "the"
+English has one "the". Spanish has "el" for masculine nouns and "la" for feminine ones. It is not about people only: a book is masculine, a table is feminine. Learn the article together with the word.
+- el libro = the book
+- la mesa = the table
+- el hombre = the man
+- la mujer = the woman
+# The ending helps
+Nouns in -o are mostly masculine, nouns in -a mostly feminine. Nouns in -ción, -sión, -dad and -tad are feminine.
+- el vaso = the glass
+- la casa = the house
+- la canción = the song
+- la ciudad = the city
+# The exceptions you meet first
+"El día", "el problema", "el idioma" and "el mapa" end in -a but are masculine. "La mano" and "la foto" end in -o but are feminine.
+- el día = the day
+- la mano = the hand
+? ___ libro está en la mesa. | El | La | "Libro" ends in -o and is masculine: el libro.
+? ___ casa es grande. | La | El | "Casa" ends in -a and is feminine: la casa.
+? ___ día es largo. | El | La | "Día" ends in -a but is masculine: el día.
+? ___ mano derecha | la | el | "Mano" ends in -o but is feminine: la mano.
+? ___ ciudad es bonita. | La | El | Nouns in -dad are feminine: la ciudad.
+? ___ canción es nueva. | La | El | Nouns in -ción are feminine: la canción.
+? ___ problema es serio. | El | La | "Problema" ends in -a but is masculine: el problema.
+? ___ foto es bonita. | La | El | "Foto" is short for "fotografía", so it is feminine: la foto.
+? ___ mujer habla español. | La | El | A woman is feminine: la mujer.
+? ___ vaso está vacío. | El | La | "Vaso" ends in -o and is masculine: el vaso.
+? ___ leche está fría. | La | El | "Leche" is feminine, as "fría" also shows: la leche.
+? ___ idioma es fácil. | El | La | "Idioma" ends in -a but is masculine: el idioma.
+? ___ universidad es famosa. | La | El | Nouns in -dad are feminine: la universidad.
+? ___ mapa es viejo. | El | La | "Mapa" ends in -a but is masculine: el mapa.
+? ___ ventana está abierta. | La | El | "Ventana" ends in -a and is feminine: la ventana.
+
+## articles | Un, una, los, las | "A", "the" and more than one
+# "A" and "some"
+"A" is "un" for masculine and "una" for feminine nouns. In the plural, "unos" and "unas" mean "some".
+- un perro = a dog
+- una silla = a chair
+- unos libros = some books
+# "The" for several things
+"El" becomes "los", "la" becomes "las".
+- los perros = the dogs
+- las sillas = the chairs
+# Making the plural
+Add -s after a vowel and -es after a consonant. A final -z becomes -ces.
+- la flor – las flores = the flower – the flowers
+- el lápiz – los lápices = the pencil – the pencils
+# No "a" with jobs
+After "to be", Spanish drops the "a" in front of a job.
+- Ella es maestra. = She is a teacher.
+? Tengo ___ perro. | un | una | unos | "Perro" is masculine and it is one dog: un perro.
+? Compro ___ camisa. | una | un | unas | "Camisa" is feminine and it is one shirt: una camisa.
+? ___ niños juegan en el parque. | Los | Las | El | "Niños" is masculine plural: los niños.
+? ___ sillas son nuevas. | Las | Los | La | "Sillas" is feminine plural: las sillas.
+? The plural of "flor" is ___. | flores | flors | floras | After a consonant add -es: flores.
+? The plural of "lápiz" is ___. | lápices | lápizes | lápizs | A final -z becomes -ces: lápices.
+? The plural of "casa" is ___. | casas | casaes | casa | After a vowel add only -s: casas.
+? The plural of "ciudad" is ___. | ciudades | ciudads | ciudadas | After a consonant add -es: ciudades.
+? Mi hermana es ___. (a doctor, just the job) | doctora | una doctora | la doctora | Spanish has no article in front of a job on its own.
+? Hay ___ mesa en la cocina. | una | un | unas | "Mesa" is feminine and it is one table: una mesa.
+? ___ días son largos. | Los | Las | El | "Día" is masculine, so in the plural: los días.
+? ___ manos están limpias. | Las | Los | La | "Mano" is feminine, so in the plural: las manos.
+? Quiero ___ café, por favor. | un | una | unas | "Café" is masculine: un café.
+? The plural of "el tren" is ___. | los trenes | los trens | las trenes | "Tren" is masculine and ends in a consonant: los trenes.
+? Tengo ___ amigos en México. (some) | unos | unas | un | "Amigos" is masculine plural: unos amigos.
+
+## ser | Soy, eres, es | Who you are: the verb "ser"
+# The persons
+yo (I), tú (you, a friend), usted (you, polite), él (he), ella (she), nosotros (we), ustedes (you, several people), ellos and ellas (they).
+- Yo soy Ana. = I am Ana.
+- Ustedes son amigos. = You are friends.
+# The forms of "ser"
+yo soy, tú eres, él / ella / usted es, nosotros somos, ellos / ellas / ustedes son.
+- Eres muy amable. = You are very kind.
+- Somos de Chile. = We are from Chile.
+# When to use it
+"Ser" is for what something is: name, job, origin, character, the time and the date.
+- Es la una. = It is one o'clock.
+- Son las tres. = It is three o'clock.
+# You can leave out the person
+The verb already shows who it is, so "yo" and "tú" are usually left out.
+- Soy estudiante. = I am a student.
+? Yo ___ de Canadá. | soy | es | eres | "Yo" takes "soy".
+? Tú ___ mi mejor amigo. | eres | es | soy | "Tú" takes "eres".
+? Ella ___ médica. | es | eres | son | "Ella" takes "es".
+? Nosotros ___ estudiantes. | somos | son | soy | "Nosotros" takes "somos".
+? Ellos ___ mis padres. | son | somos | es | "Ellos" takes "son".
+? Usted ___ muy amable. | es | eres | son | "Usted" means "you" but takes the form of he and she: es.
+? ___ las cinco. | Son | Es | Somos | From two o'clock on, the hours are plural: son las cinco.
+? ___ la una. | Es | Son | Eres | One o'clock is singular: es la una.
+? Hoy ___ lunes. | es | son | eres | A day is one thing: es lunes.
+? Carlos y yo ___ hermanos. | somos | son | soy | Carlos and I together are "we": somos.
+? Ana y Luis ___ de Perú. | son | somos | es | Ana and Luis together are "they": son.
+? ¿De dónde ___ tú? | eres | es | soy | "Tú" takes "eres".
+? Los zapatos ___ negros. | son | es | somos | Several shoes: son.
+? ¿Ustedes ___ de España? | son | es | eres | "Ustedes" takes the same form as "they": son.
+
+## estar | Estoy, estás, está | Where and how: the other "to be"
+# The forms
+yo estoy, tú estás, él / ella / usted está, nosotros estamos, ellos / ellas / ustedes están.
+- Estoy en casa. = I am at home.
+- ¿Cómo estás? = How are you?
+# Where, and how it is right now
+Use "estar" for the place of a person or thing, and for a state: tired, ill, open, cold.
+- El baño está a la derecha. = The bathroom is on the right.
+- Estamos cansados. = We are tired.
+# Ser or estar?
+"Ser" says what something is, "estar" where it is or how it is at the moment.
+- Ella es simpática. = She is nice. (her character)
+- Ella está contenta. = She is happy. (now)
+? ¿Dónde ___ el baño? | está | es | son | A place takes "estar": está.
+? Yo ___ cansado hoy. | estoy | soy | está | How you feel now takes "estar", and "yo" takes "estoy".
+? Madrid ___ en España. | está | es | están | Where a city is takes "estar": está.
+? Mi padre ___ médico. | es | está | estás | A job takes "ser": es.
+? La puerta ___ abierta. | está | es | están | Open or closed is a state: está.
+? Nosotros ___ en el parque. | estamos | somos | están | A place takes "estar", and "nosotros" takes "estamos".
+? ¿Cómo ___ tú? — Muy bien. | estás | eres | está | Asking how somebody is doing takes "estar": estás.
+? El libro ___ de Ana. | es | está | están | Whose something is takes "ser": es.
+? Los niños ___ enfermos. | están | son | está | Being ill is a state, and "los niños" are several: están.
+? Yo ___ de Colombia. | soy | estoy | es | Where you come from takes "ser": soy.
+? La sopa ___ fría. Caliéntala, por favor. | está | es | están | It is cold right now, a state: está.
+? Hoy ___ martes. | es | está | son | Days take "ser": es.
+? Mis llaves ___ en la mesa. | están | son | está | A place takes "estar", and keys are several: están.
+? Ella siempre ___ muy inteligente. | es | está | son | What somebody is like in general takes "ser": es.
+
+## present_ar | Hablo, hablas, habla | Verbs in -ar
+# One ending per person
+Take away -ar and add: yo -o, tú -as, él / ella / usted -a, nosotros -amos, ellos / ellas / ustedes -an.
+- hablar: hablo, hablas, habla, hablamos, hablan = to speak
+- Trabajo en un banco. = I work in a bank.
+# Also "am speaking"
+The present is "I speak" and often also "I am speaking".
+- ¿Qué buscas? = What are you looking for?
+- Estudio español. = I study Spanish. / I am studying Spanish.
+# No extra word for "do"
+Questions and "not" need no "do" or "does".
+- ¿Trabajas aquí? = Do you work here?
+? Yo ___ español. | hablo | habla | hablar | "Yo" ends in -o: hablo.
+? Tú ___ muy bien. | cantas | canta | canto | "Tú" ends in -as: cantas.
+? María ___ en una oficina. | trabaja | trabajas | trabajan | "María" is she, so the ending is -a: trabaja.
+? Nosotros ___ la cena. | preparamos | preparan | prepara | "Nosotros" ends in -amos: preparamos.
+? Ellos ___ en la playa. | caminan | camina | caminamos | "Ellos" ends in -an: caminan.
+? ¿Usted ___ inglés? | habla | hablas | hablan | "Usted" takes the same ending as he and she: habla.
+? Mis padres ___ música. | escuchan | escucha | escuchamos | "Mis padres" are they: escuchan.
+? "Do you work here?" is ___ | ¿Trabajas aquí? | ¿Haces trabajar aquí? | ¿Haces trabajas aquí? | Spanish has no word for "do" in a question.
+? Yo ___ agua en la tienda. | compro | compra | compras | "Yo" ends in -o: compro.
+? Ana y yo ___ el autobús. | tomamos | toman | tomo | Ana and I are "we": tomamos.
+? El tren ___ a las ocho. | llega | llegan | llegas | The train is "it", so -a: llega.
+? ¿Ustedes ___ mañana? | viajan | viajas | viaja | "Ustedes" ends in -an: viajan.
+? ¿Qué ___ tú? | buscas | busca | busco | "Tú" ends in -as: buscas.
+? Yo no ___ carne en casa. | cocino | cocina | cocinar | "Yo" ends in -o, also after "no": cocino.
+
+## present_er_ir | Como, vivo | Verbs in -er and -ir
+# Almost the same endings
+yo -o, tú -es, él / ella / usted -e, ellos / ellas / ustedes -en. Only "we" differs: -emos for -er verbs, -imos for -ir verbs.
+- comer: como, comes, come, comemos, comen = to eat
+- vivir: vivo, vives, vive, vivimos, viven = to live
+# In a sentence
+- Vivo en Los Ángeles. = I live in Los Angeles.
+- Ellos leen el periódico. = They read the newspaper.
+- Escribimos una carta. = We write a letter.
+? Yo ___ en Texas. | vivo | vive | vivir | "Yo" ends in -o: vivo.
+? Tú ___ mucho café. | bebes | bebe | bebas | -er verbs end in -es with "tú": bebes.
+? Ella ___ un libro. | lee | lees | lea | -er verbs end in -e with "ella": lee.
+? Nosotros ___ pan. | comemos | come | comen | An -er verb ends in -emos with "nosotros".
+? Nosotros ___ en una casa pequeña. | vivimos | vivemos | viven | An -ir verb ends in -imos with "nosotros".
+? Ellos ___ español. | aprenden | aprende | aprendan | "Ellos" ends in -en: aprenden.
+? Usted ___ muy bien. | escribe | escribes | escriben | "Usted" takes the ending of he and she: escribe.
+? ¿Tú ___ la ventana? | abres | abre | abras | -ir verbs end in -es with "tú": abres.
+? Los niños ___ leche. | beben | bebe | bebemos | The children are "they": beben.
+? Yo no ___ la pregunta. | comprendo | comprende | comprender | "Yo" ends in -o: comprendo.
+? La tienda ___ a las nueve. | abre | abren | abres | The shop is "it": abre.
+? Mi hermano y yo ___ juntos. | corremos | corre | corren | My brother and I are "we", and an -er verb ends in -emos.
+? ¿Ustedes ___ carros? | venden | vende | vendes | "Ustedes" ends in -en: venden.
+? Ana ___ muchos mensajes. | recibe | reciben | recibes | Ana is she: recibe.
+
+## tener | Tengo, tienes, tiene | To have, and to be hungry
+# The forms
+yo tengo, tú tienes, él / ella / usted tiene, nosotros tenemos, ellos / ellas / ustedes tienen.
+- Tengo dos hermanos. = I have two brothers.
+- ¿Tienes tiempo? = Do you have time?
+# Age, hunger, thirst
+Where English says "I am", Spanish often says "I have": age, hunger, thirst, cold, heat, fear, sleepiness.
+- Tengo treinta años. = I am thirty years old.
+- Tenemos hambre. = We are hungry.
+- Tiene frío. = He is cold.
+# Tener que
+"Tener que" and the infinitive means "to have to".
+- Tengo que trabajar. = I have to work.
+? Yo ___ un perro. | tengo | tiene | teno | "Tener" is irregular with "yo": tengo.
+? Tú ___ razón. | tienes | tiene | tenes | "Tú" takes "tienes".
+? Ella ___ veinte años. | tiene | es | está | Age takes "tener" in Spanish: tiene veinte años.
+? Nosotros ___ hambre. | tenemos | somos | estamos | You "have" hunger in Spanish: tenemos hambre.
+? Ellos ___ una casa. | tienen | tiene | tenen | "Ellos" takes "tienen".
+? ¿Cuántos años ___ tú? | tienes | eres | estás | Age takes "tener": ¿cuántos años tienes?
+? Yo ___ sed. ¿Hay agua? | tengo | soy | estoy | You "have" thirst in Spanish: tengo sed.
+? Tengo ___ estudiar. | que | de | a | "To have to" is "tener que".
+? Ana tiene que ___ mañana. | trabajar | trabaja | trabajo | After "tener que" the verb stays in the infinitive.
+? Mis hijos ___ frío. | tienen | son | tiene | You "have" cold in Spanish, and the children are several: tienen frío.
+? ¿Usted ___ una mesa para dos? | tiene | tienes | tienen | "Usted" takes the form of he and she: tiene.
+? "I am sleepy" is ___. | tengo sueño | soy sueño | estoy sueño | "Sueño" is a noun, so you have it: tengo sueño.
+? Mi hermano y yo ___ un carro. | tenemos | tienen | tengo | My brother and I are "we": tenemos.
+? Nosotros tenemos que ___ ahora. | salir | salimos | salen | After "tener que" the verb stays in the infinitive.
+
+## negation | No, nunca, nada | Saying no
+# Just put "no" before the verb
+There is no "don't" or "doesn't".
+- No hablo francés. = I don't speak French.
+- Ella no come carne. = She doesn't eat meat.
+# Answering
+The first "no" answers, the second one belongs to the verb.
+- No, no tengo tiempo. = No, I don't have time.
+# Two negatives are right
+"Nada" (nothing), "nadie" (nobody) and "nunca" (never) after the verb still need "no" in front of it.
+- No quiero nada. = I don't want anything.
+- No conozco a nadie. = I don't know anybody.
+# In front of the verb
+Then "no" disappears.
+- Nunca bebo café. = I never drink coffee.
+- Nadie sabe. = Nobody knows.
+? Yo ___ carne. | no como | como no | no comer | "No" goes in front of the verb.
+? "She doesn't work" is ___. | ella no trabaja | ella no hace trabajar | ella trabaja no | No word for "does": just "no" and the verb.
+? No quiero ___. (anything) | nada | algo | alguien | After "no", "anything" is "nada".
+? No hay ___ en casa. (anybody) | nadie | alguien | algo | After "no", "anybody" is "nadie".
+? ___ llego tarde. (never) | Nunca | Nada | Nadie | "Never" is "nunca"; in front of the verb it needs no "no".
+? ___ sabe la respuesta. (nobody) | Nadie | Nada | Nunca | "Nobody" is "nadie".
+? ¿Tienes hermanos? — No, ___ hermanos. | no tengo | tengo no | tengo | The first "no" answers, the verb needs its own.
+? No bebo café ___. (ever) | nunca | siempre | nadie | After "no", "ever" is "nunca".
+? Yo no hablo chino y ella ___. | tampoco | también | nada | "Not either" is "tampoco"; "también" is only for positive sentences.
+? No ___ frío. | tengo | tener | tiene que | The verb keeps its normal form after "no": no tengo.
+? ___ en la caja. | No hay nada | Hay no nada | No nada hay | "No" comes before the verb, "nada" after it.
+? "I don't understand" is ___. | no entiendo | no hago entender | entiendo no | No word for "do": just "no" and the verb.
+? Ella ___ en casa. | no está | está no | no es | "No" goes before the verb, and a place takes "estar".
+? No conozco a ___ aquí. (anybody) | nadie | nada | alguien | A person is "nadie"; "nada" is for things.
+
+## questions | ¿Dónde, qué, cuándo? | Asking questions
+# Yes or no
+The words often stay as they are; the voice goes up. In writing there is a mark on both sides.
+- ¿Hablas inglés? = Do you speak English?
+- ¿Está abierto? = Is it open?
+# Question words
+qué (what), quién (who), dónde (where), cuándo (when), cómo (how), por qué (why), cuánto (how much), cuál (which). They all have an accent.
+- ¿Dónde vives? = Where do you live?
+- ¿Cuánto cuesta? = How much does it cost?
+# Cuánto changes
+In front of a noun it agrees: cuánto dinero, cuánta agua, cuántos libros, cuántas mesas.
+- ¿Cuántas personas hay? = How many people are there?
+# Small words go first
+English leaves them at the end, Spanish puts them in front.
+- ¿De dónde eres? = Where are you from?
+- ¿Con quién hablas? = Who are you talking to?
+? ¿___ vives? — En Bogotá. | Dónde | Cuándo | Quién | The answer is a place: dónde.
+? ¿___ es tu cumpleaños? — En mayo. | Cuándo | Dónde | Cuánto | The answer is a time: cuándo.
+? ¿___ es ella? — Es mi hermana. | Quién | Dónde | Cuándo | The answer is a person: quién.
+? ¿___ cuesta la camisa? — Veinte dólares. | Cuánto | Cuántos | Cuándo | A price is "cuánto"; it does not change in front of a verb.
+? ¿___ estás? — Muy bien. | Cómo | Quién | Cuál | "How" is "cómo".
+? ¿___ estudias español? — Porque me gusta. | Por qué | Porque | Cuándo | "Why" is two words with an accent; "porque" is "because".
+? ¿___ hermanos tienes? — Dos. | Cuántos | Cuánto | Cuántas | "Hermanos" is masculine plural: cuántos.
+? ¿___ horas trabajas? — Ocho. | Cuántas | Cuántos | Cuánto | "Horas" is feminine plural: cuántas.
+? ¿___ dónde eres? — De Cuba. | De | En | A | "From" goes in front in Spanish: ¿de dónde?
+? ¿___ haces? — Leo un libro. | Qué | Quién | Dónde | The answer is a thing or an action: qué.
+? ¿Con ___ vives? — Con mi hermano. | quién | qué | dónde | The answer is a person: con quién.
+? "Do you eat meat?" is ___ | ¿Comes carne? | ¿Haces comer carne? | ¿Eres comer carne? | Spanish has no word for "do": the verb alone is enough.
+? ¿___ agua quieres? — Un litro. | Cuánta | Cuánto | Cuántas | "Agua" is feminine: cuánta.
+? ¿A qué ___ empieza la clase? — A las diez. | hora | tiempo | vez | You ask for the time of day with "hora".
+
+## possessives | Mi, tu, su | My, your, his
+# Short forms before the noun
+mi (my), tu (your), su (his, her, your, their), nuestro (our).
+- mi casa = my house
+- tu hermano = your brother
+- su madre = his mother / her mother / their mother
+# They agree with the thing, not the owner
+Several things take -s. Only "nuestro" also has a feminine form.
+- mis libros = my books
+- nuestra casa = our house
+- nuestros amigos = our friends
+# No 's
+"Ana's car" is "the car of Ana".
+- el carro de Ana = Ana's car
+- la casa de mis padres = my parents' house
+? ___ casa es pequeña. (my) | Mi | Mis | Yo | One house: mi.
+? ___ hermanos viven en Miami. (my) | Mis | Mi | Míos | Several brothers: mis.
+? ¿Dónde está ___ carro? (your, a friend) | tu | tus | tú | One car: tu, without an accent. "Tú" is "you".
+? ¿Son ___ llaves? (your, a friend) | tus | tu | tú | Several keys: tus.
+? Ana vive con ___ madre. | su | sus | ella | "Her" with one thing or person is "su".
+? Pedro busca ___ zapatos. | sus | su | él | "His" with several things is "sus".
+? ___ escuela es grande. (our) | Nuestra | Nuestro | Nuestras | "Escuela" is feminine singular: nuestra.
+? ___ amigos son de Perú. (our) | Nuestros | Nuestro | Nuestras | "Amigos" is masculine plural: nuestros.
+? "Ana's book" is ___. | el libro de Ana | Ana's libro | el Ana libro | Spanish has no 's: the book of Ana.
+? Es la casa ___ mis padres. | de | a | en | Whose something is takes "de".
+? Mis padres venden ___ casa. | su | sus | nuestros | "Their" with one house is "su": it agrees with the thing.
+? ___ hija es muy alta. (our) | Nuestra | Nuestro | Nuestros | "Hija" is feminine singular: nuestra.
+? ¿Cuál es ___ nombre, señora? (your, polite) | su | tu | sus | To a stranger you say "su"; "tu" is for friends.
+? Luis y ___ esposa tienen dos hijos. | su | sus | él | "His" with one person is "su".
+
+## adjectives | Rojo, roja, rojos | Words that describe
+# They agree
+An adjective in -o has four forms: rojo, roja, rojos, rojas.
+- el carro rojo = the red car
+- la casa roja = the red house
+- los zapatos rojos = the red shoes
+# Other endings
+Those in -e or a consonant only change in the plural: grande – grandes, azul – azules.
+- una mesa grande = a big table
+- los ojos azules = the blue eyes
+# After the noun
+Most adjectives come after the noun. "Mucho", "poco", "otro" and numbers come before it.
+- una película interesante = an interesting film
+- muchos amigos = many friends
+# Bueno, malo, grande
+In front of a masculine noun they are cut: un buen amigo, un mal día. "Grande" becomes "gran" in front of any noun and then means "great".
+- un buen libro = a good book
+- una gran idea = a great idea
+? La casa es ___. | blanca | blanco | blancas | "Casa" is feminine singular: blanca.
+? Los zapatos son ___. | negros | negro | negras | "Zapatos" is masculine plural: negros.
+? Mis hermanas son ___. | altas | altos | alta | "Hermanas" is feminine plural: altas.
+? El problema es ___. | pequeño | pequeña | pequeños | "Problema" is masculine in spite of the -a: pequeño.
+? Las flores son ___. | azules | azulas | azul | "Azul" only changes in the plural: azules.
+? Es una mesa ___. | grande | granda | grandes | "Grande" is the same for both genders.
+? "A red car" is ___. | un carro rojo | un rojo carro | un carro roja | Colours come after the noun and agree with it.
+? Es un ___ amigo. | buen | bueno | buena | In front of a masculine noun "bueno" is cut to "buen".
+? Hoy es un ___ día. (bad) | mal | malo | mala | In front of a masculine noun "malo" is cut to "mal".
+? Tengo ___ amigas. (many) | muchas | muchos | mucha | "Amigas" is feminine plural: muchas.
+? La sopa está ___. | caliente | calienta | calientes | "Caliente" ends in -e and has one form for both genders.
+? Es una ___ idea. (great) | gran | grande | grandes | In front of a noun "grande" is cut to "gran".
+? Quiero ___ café. (another) | otro | un otro | otra | "Otro" never takes "un", and "café" is masculine.
+? Ella está ___. | cansada | cansado | cansadas | One woman: cansada.
+
+## gustar | Me gusta | Saying what you like
+# Things please you
+"Me gusta el café" is literally "coffee is pleasing to me". So the verb follows the thing: gusta for one, gustan for several.
+- Me gusta la música. = I like music.
+- Me gustan los perros. = I like dogs.
+# Who likes it
+me (I), te (you), le (he, she, you polite), nos (we), les (they, you all).
+- ¿Te gusta el chocolate? = Do you like chocolate?
+- Nos gusta la playa. = We like the beach.
+# With a verb
+Doing something always takes "gusta".
+- Me gusta bailar. = I like dancing.
+# With a name
+Put "a" in front, and keep "le" or "les".
+- A Juan le gusta el fútbol. = Juan likes football.
+? Me ___ el café. | gusta | gustan | gusto | Coffee is one thing: gusta.
+? Me ___ los gatos. | gustan | gusta | gusto | Several cats: gustan.
+? ¿___ gusta la película? (you, a friend) | Te | Tú | Tu | "To you" is "te".
+? A María ___ gusta cantar. | le | la | ella | "To her" is "le", also when the name is there.
+? ___ gusta viajar. (we) | Nos | Nosotros | Les | "To us" is "nos".
+? A mis padres ___ gusta el vino. | les | le | los | "To them" is "les".
+? Me gusta ___ en el mar. | nadar | nado | nadando | After "gusta" the verb is an infinitive.
+? "I like dogs" is ___. | me gustan los perros | yo gusto los perros | me gusta perros | Dogs please me: the verb is plural and the noun keeps its article.
+? Me ___ leer y escribir. | gusta | gustan | gusto | Verbs count as one thing: gusta.
+? No ___ gusta el pescado. (I) | me | yo | mi | "To me" is "me", and "no" stands in front of it.
+? ___ Pedro le gusta bailar. | A | De | En | A name takes "a" with gustar.
+? ¿A ustedes ___ gustan las fiestas? | les | le | se | "To you all" is "les".
+? A mí me ___ las manzanas. | gustan | gusta | gusto | Several apples: gustan.
+? A Ana le ___ el helado. | gusta | gustan | gustas | One thing, ice cream: gusta.
+
+## going_to | Voy a comer | Going, and what you are going to do
+# The verb "ir"
+yo voy, tú vas, él / ella / usted va, nosotros vamos, ellos / ellas / ustedes van.
+- Voy a la escuela. = I am going to school.
+- ¿Adónde vas? = Where are you going?
+# A + el = al
+"A" and "el" melt into "al". In the same way "de" and "el" become "del".
+- Vamos al cine. = We are going to the cinema.
+- Vengo del trabajo. = I am coming from work.
+# The easy future
+"Ir a" and the infinitive is "going to".
+- Voy a cocinar. = I am going to cook.
+- Va a llover. = It is going to rain.
+? Yo ___ al supermercado. | voy | va | ir | "Yo" takes "voy".
+? Nosotros ___ a la playa. | vamos | van | vas | "Nosotros" takes "vamos".
+? Ella va ___ cine. | al | a el | a la | "Cine" is masculine, and "a" and "el" melt into "al".
+? Voy ___ playa. | a la | al | a | "Playa" is feminine: a la. Only "a el" melts.
+? Mañana voy a ___ la casa. | limpiar | limpio | limpia | After "ir a" the verb is an infinitive.
+? ¿Qué ___ a hacer tú? | vas | va | voy | "Tú" takes "vas".
+? Ellos van ___ comprar un carro. | a | de | que | "Going to" is "ir a".
+? Vengo ___ trabajo. | del | de el | de la | "Trabajo" is masculine, and "de" and "el" melt into "del".
+? "It is going to rain" is ___. | va a llover | va llover | va a llueve | "Ir", then "a", then the infinitive.
+? ¿Ustedes ___ a la fiesta? | van | va | vas | "Ustedes" takes "van".
+? Mi madre ___ al médico. | va | vas | voy | My mother is she: va.
+? La oficina está cerca ___ parque. | del | de el | de la | "Parque" is masculine, and "de" and "el" melt into "del".
+? Mis amigos y yo ___ a viajar. | vamos | van | voy | My friends and I are "we": vamos.
+? Hoy no voy ___ trabajar. | a | al | de | The "a" stays also with "no"; "al" is only for nouns with "el".
+
+## there_is | Hay, está | There is, and where it is
+# "Hay" is there is and there are
+One word for both. Use it for something new: with "un", a number, "mucho" or no article.
+- Hay un banco aquí. = There is a bank here.
+- Hay dos camas. = There are two beds.
+- ¿Hay leche? = Is there any milk?
+# "Está" for something known
+With "el", "la", "mi" or a name, say where it is with "estar".
+- El banco está en la plaza. = The bank is on the square.
+- Mis llaves están aquí. = My keys are here.
+# Place words
+en (in, on, at), sobre (on), debajo de (under), al lado de (next to), detrás de (behind), delante de (in front of), entre (between).
+- El gato está debajo de la mesa. = The cat is under the table.
+? ___ un gato en el jardín. | Hay | Está | Es | Something new with "un": hay.
+? El gato ___ en el jardín. | está | hay | es | A known cat with "el": está.
+? ___ tres sillas en la sala. | Hay | Están | Son | A number of things that exist somewhere: hay.
+? Las sillas ___ en la sala. | están | hay | son | Known chairs with "las", and several: están.
+? ¿___ una farmacia cerca de aquí? | Hay | Está | Es | You ask if one exists: hay.
+? ¿Dónde ___ la farmacia? | está | hay | es | You ask where a known one is: está.
+? No ___ leche en el refrigerador. | hay | está | son | Milk without an article: no hay leche.
+? El perro está ___ de la mesa. (under) | debajo | sobre | entre | "Under" is "debajo de"; the others do not take "de".
+? El banco está al lado ___ hotel. | del | de | de la | "Hotel" is masculine: de + el = del.
+? El parque está ___ la escuela y el museo. | entre | detrás | debajo | Between two things is "entre".
+? ___ mucha gente aquí. | Hay | Está | Son | With "mucho" you say "hay".
+? Mi casa ___ detrás de la iglesia. | está | hay | es | "Mi casa" is known, and it is a place: está.
+? "There are two hotels" is ___. | hay dos hoteles | hayn dos hoteles | son dos hoteles | "Hay" never changes, also not for several things.
+? El libro está ___ la mesa. (on) | en | a | entre | "On" is "en" here.

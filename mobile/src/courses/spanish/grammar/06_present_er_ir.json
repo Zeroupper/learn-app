@@ -1,0 +1,182 @@
+{
+  "id": "present_er_ir",
+  "title": "Como, vivo",
+  "subtitle": "Verbs in -er and -ir",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Almost the same endings",
+      "body": "yo -o, tú -es, él / ella / usted -e, ellos / ellas / ustedes -en. Only \"we\" differs: -emos for -er verbs, -imos for -ir verbs.",
+      "examples": [
+        {
+          "target": "comer: como, comes, come, comemos, comen",
+          "known": "to eat"
+        },
+        {
+          "target": "vivir: vivo, vives, vive, vivimos, viven",
+          "known": "to live"
+        }
+      ]
+    },
+    {
+      "heading": "In a sentence",
+      "body": "",
+      "examples": [
+        {
+          "target": "Vivo en Los Ángeles.",
+          "known": "I live in Los Angeles."
+        },
+        {
+          "target": "Ellos leen el periódico.",
+          "known": "They read the newspaper."
+        },
+        {
+          "target": "Escribimos una carta.",
+          "known": "We write a letter."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ en Texas.",
+      "options": [
+        "vivir",
+        "vive",
+        "vivo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yo\" ends in -o: vivo."
+    },
+    {
+      "prompt": "Tú ___ mucho café.",
+      "options": [
+        "bebas",
+        "bebes",
+        "bebe"
+      ],
+      "correct_index": 1,
+      "explanation": "-er verbs end in -es with \"tú\": bebes."
+    },
+    {
+      "prompt": "Ella ___ un libro.",
+      "options": [
+        "lees",
+        "lea",
+        "lee"
+      ],
+      "correct_index": 2,
+      "explanation": "-er verbs end in -e with \"ella\": lee."
+    },
+    {
+      "prompt": "Nosotros ___ pan.",
+      "options": [
+        "comemos",
+        "come",
+        "comen"
+      ],
+      "correct_index": 0,
+      "explanation": "An -er verb ends in -emos with \"nosotros\"."
+    },
+    {
+      "prompt": "Nosotros ___ en una casa pequeña.",
+      "options": [
+        "viven",
+        "vivimos",
+        "vivemos"
+      ],
+      "correct_index": 1,
+      "explanation": "An -ir verb ends in -imos with \"nosotros\"."
+    },
+    {
+      "prompt": "Ellos ___ español.",
+      "options": [
+        "aprende",
+        "aprenden",
+        "aprendan"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ellos\" ends in -en: aprenden."
+    },
+    {
+      "prompt": "Usted ___ muy bien.",
+      "options": [
+        "escriben",
+        "escribe",
+        "escribes"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Usted\" takes the ending of he and she: escribe."
+    },
+    {
+      "prompt": "¿Tú ___ la ventana?",
+      "options": [
+        "abre",
+        "abras",
+        "abres"
+      ],
+      "correct_index": 2,
+      "explanation": "-ir verbs end in -es with \"tú\": abres."
+    },
+    {
+      "prompt": "Los niños ___ leche.",
+      "options": [
+        "bebemos",
+        "bebe",
+        "beben"
+      ],
+      "correct_index": 2,
+      "explanation": "The children are \"they\": beben."
+    },
+    {
+      "prompt": "Yo no ___ la pregunta.",
+      "options": [
+        "comprende",
+        "comprendo",
+        "comprender"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Yo\" ends in -o: comprendo."
+    },
+    {
+      "prompt": "La tienda ___ a las nueve.",
+      "options": [
+        "abres",
+        "abre",
+        "abren"
+      ],
+      "correct_index": 1,
+      "explanation": "The shop is \"it\": abre."
+    },
+    {
+      "prompt": "Mi hermano y yo ___ juntos.",
+      "options": [
+        "corren",
+        "corremos",
+        "corre"
+      ],
+      "correct_index": 1,
+      "explanation": "My brother and I are \"we\", and an -er verb ends in -emos."
+    },
+    {
+      "prompt": "¿Ustedes ___ carros?",
+      "options": [
+        "venden",
+        "vendes",
+        "vende"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ustedes\" ends in -en: venden."
+    },
+    {
+      "prompt": "Ana ___ muchos mensajes.",
+      "options": [
+        "reciben",
+        "recibe",
+        "recibes"
+      ],
+      "correct_index": 1,
+      "explanation": "Ana is she: recibe."
+    }
+  ]
+}

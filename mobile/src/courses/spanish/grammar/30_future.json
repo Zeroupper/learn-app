@@ -1,0 +1,202 @@
+{
+  "id": "future",
+  "title": "Hablaré, hablaría",
+  "subtitle": "Will and would",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Will",
+      "body": "Put the ending on the whole infinitive: -é, -ás, -á, -emos, -án.",
+      "examples": [
+        {
+          "target": "Hablaré con ella.",
+          "known": "I will speak with her."
+        },
+        {
+          "target": "Llegarán mañana.",
+          "known": "They will arrive tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "Would",
+      "body": "The same with -ía, -ías, -ía, -íamos, -ían.",
+      "examples": [
+        {
+          "target": "Me gustaría viajar.",
+          "known": "I would like to travel."
+        },
+        {
+          "target": "¿Qué harías tú?",
+          "known": "What would you do?"
+        }
+      ]
+    },
+    {
+      "heading": "A short stem",
+      "body": "tener – tendr-, poder – podr-, hacer – har-, decir – dir-, venir – vendr-, salir – saldr-, poner – pondr-, querer – querr-, saber – sabr-, haber – habr-.",
+      "examples": [
+        {
+          "target": "Podré ir el lunes.",
+          "known": "I will be able to go on Monday."
+        }
+      ]
+    },
+    {
+      "heading": "Guessing",
+      "body": "The future is also used for \"probably\".",
+      "examples": [
+        {
+          "target": "¿Qué hora será?",
+          "known": "I wonder what time it is."
+        },
+        {
+          "target": "Estará enfermo.",
+          "known": "He is probably ill."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Mañana yo ___ con el jefe.",
+      "options": [
+        "hablé",
+        "hablará",
+        "hablaré"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yo\" ends in -é on the whole infinitive: hablaré."
+    },
+    {
+      "prompt": "El año que viene ellos ___ una casa.",
+      "options": [
+        "comprarán",
+        "compraban",
+        "compraron"
+      ],
+      "correct_index": 0,
+      "explanation": "Next year is the future, and \"they\" ends in -án."
+    },
+    {
+      "prompt": "Me ___ vivir en la playa. (would like)",
+      "options": [
+        "gustó",
+        "gustará",
+        "gustaría"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Would\" is -ía: me gustaría."
+    },
+    {
+      "prompt": "Yo ___ tiempo el lunes. (will have)",
+      "options": [
+        "tendría",
+        "teneré",
+        "tendré"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tener\" has the short stem tendr-."
+    },
+    {
+      "prompt": "¿Qué ___ tú en mi lugar? (would do)",
+      "options": [
+        "hacerías",
+        "harás",
+        "harías"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Would\" is -ías, on the short stem har-."
+    },
+    {
+      "prompt": "Nosotros no ___ ir a la boda. (will be able)",
+      "options": [
+        "pudimos",
+        "podremos",
+        "poderemos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Poder\" has the short stem podr-."
+    },
+    {
+      "prompt": "Ella ___ la verdad algún día. (will tell)",
+      "options": [
+        "dirá",
+        "decirá",
+        "dijo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Decir\" has the short stem dir-."
+    },
+    {
+      "prompt": "No contesta. ___ ocupado. (he is probably)",
+      "options": [
+        "Estará",
+        "Estuvo",
+        "Estaba"
+      ],
+      "correct_index": 0,
+      "explanation": "A guess about now takes the future."
+    },
+    {
+      "prompt": "¿___ ayudarme, por favor? (could you, polite)",
+      "options": [
+        "Podría",
+        "Pudo",
+        "Puedo"
+      ],
+      "correct_index": 0,
+      "explanation": "A polite question takes the conditional: podría."
+    },
+    {
+      "prompt": "Mis padres ___ el domingo. (will come)",
+      "options": [
+        "vendrán",
+        "venirán",
+        "vinieron"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Venir\" has the short stem vendr-."
+    },
+    {
+      "prompt": "Yo no ___ eso. (would say)",
+      "options": [
+        "decería",
+        "diría",
+        "dije"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Would\" is -ía, on the short stem dir-."
+    },
+    {
+      "prompt": "¿A qué hora ___ el avión mañana?",
+      "options": [
+        "saldrá",
+        "salió",
+        "salirá"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Salir\" has the short stem saldr-."
+    },
+    {
+      "prompt": "Dijo que ___ más tarde. (would call)",
+      "options": [
+        "llamaría",
+        "llamaré",
+        "llama"
+      ],
+      "correct_index": 0,
+      "explanation": "What somebody said they would do takes the conditional."
+    },
+    {
+      "prompt": "En el futuro ___ menos carros. (there will be)",
+      "options": [
+        "haberá",
+        "habrá",
+        "habrán"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Haber\" has the short stem habr-, and \"there will be\" never changes."
+    }
+  ]
+}

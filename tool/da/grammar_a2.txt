@@ -78,8 +78,8 @@ With a finished time ("i går", "sidste år") use the past, as in English.
 - Jeg har set hende før. = I have seen her before.
 ? Jeg har ___. (eat) | spist | spiste | spiset | The form after "har" is "spist".
 ? Hun har ___ hele dagen. (work) | arbejdet | arbejdede | arbejdt | "Arbejde" becomes "arbejdet".
-? Toget ___ kørt. | er | har | bliver | It has moved away, so use "er".
-? De ___ gået hjem. | er | har | blev | Going somewhere takes "er".
+? Toget ___ kørt. Vi kom for sent. | er | har | bliver | It has moved away, so use "er".
+? De ___ gået hjem. De er her ikke mere. | er | blev | har | Going somewhere takes "er".
 ? Vi ___ set filmen. | har | er | blev | Seeing is no movement: har.
 ? Han ___ blevet syg. | er | har | bliver | "Blive" is a change and takes "er".
 ? Jeg ___ købt en bil. | har | er | bliver | Buying takes "har".
@@ -91,7 +91,7 @@ With a finished time ("i går", "sidste år") use the past, as in English.
 ? Vi ___ i Paris sidste år. (be) | var | har været | er været | "Sidste år" is a finished time: use the past.
 ? Har I ___ nøglen? (find) | fundet | fandt | findet | "Finde" becomes "fundet".
 ? Hun har ___ mig en gave. (give) | givet | gav | gaven | "Give" becomes "givet".
-? Han ___ rejst til Spanien. | er | har | blev | He has left for another place: er.
+? Han ___ rejst til Spanien og kommer hjem på fredag. | er | har | blev | He has left for another place: er.
 ? Jeg har ikke ___ det. (say) | sagt | sagde | siget | "Sige" becomes "sagt".
 
 ## double_definite | Den store hund | "The" with an adjective
@@ -301,7 +301,7 @@ Danish mostly uses the present, or "skal" for a plan.
 - Om morgenen drikker jeg te. = In the morning I drink tea.
 ? Bussen kommer ___ fem minutter. | om | i | for | How soon: om.
 ? Jeg har boet her ___ tre år. | i | om | for | How long: i.
-? Hun ringede ___ en time ___. | for, siden | i, siden | om, før | How long ago: for ... siden.
+? Hun ringede ___ en time ___. | for / siden | i / siden | om / før | How long ago: for ... siden.
 ? Vi ses ___ fredag! | på | i | om | Next Friday: på fredag.
 ? Jeg var i biografen ___. (last Friday) | i fredags | på fredag | om fredagen | Last Friday: i fredags.
 ? ___ søndagen sover vi længe. (every Sunday) | Om | I | På | Every Sunday: om søndagen.
@@ -343,7 +343,7 @@ Small words of place have a short form for movement and one with -e for being th
 ? Vi sidder ___ i stuen. (in) | inde | ind | inden | Being there: inde.
 ? Katten er ___ i træet. (up) | oppe | op | over | Being there: oppe.
 ? Gå ___ ad trappen! (down) | ned | nede | under | Movement: ned.
-? Glasset ___ på bordet. | står | ligger | sidder | Upright things stand: står.
+? Glasset ___ på bordet, fyldt med vand. | står | ligger | sidder | Upright things stand: står.
 ? Han ___ i sengen og sover. | ligger | lægger | står | In bed you lie: ligger. "Lægger" is putting.
 ? Hun ___ vasen på hylden. (put) | stiller | står | ligger | Putting something upright: stiller.
 ? Hvornår kommer du ___? (home) | hjem | hjemme | i hjem | Movement: hjem.

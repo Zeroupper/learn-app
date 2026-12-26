@@ -120,7 +120,7 @@ at være – er, at have – har, at gøre – gør, at vide – ved.
 ? Jeg ___ det ikke. (know) | ved | vider | vide | "At vide" is irregular: jeg ved.
 ? Hun ___ to børn. | har | haver | have | "At have" is irregular: har.
 ? Hvad ___ du? (do) | gør | gører | gøre | "At gøre" is irregular: gør.
-? Toget ___ klokken otte. | kommer | komme | kom | Add -r: kommer.
+? Toget ___ klokken otte. | kommer | komme | kommet | Add -r: kommer.
 ? Hvad ___ hun? | siger | sige | sigers | Add -r: siger.
 ? Børnene ___ i haven. | leger | lege | leges | Add -r, for several people as well.
 ? Vi ___ kaffe om morgenen. | drikker | drikke | drik | Add -r: drikker.

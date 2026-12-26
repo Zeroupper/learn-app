@@ -1,0 +1,210 @@
+{
+  "id": "adjectives",
+  "title": "Rojo, roja, rojos",
+  "subtitle": "Words that describe",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "They agree",
+      "body": "An adjective in -o has four forms: rojo, roja, rojos, rojas.",
+      "examples": [
+        {
+          "target": "el carro rojo",
+          "known": "the red car"
+        },
+        {
+          "target": "la casa roja",
+          "known": "the red house"
+        },
+        {
+          "target": "los zapatos rojos",
+          "known": "the red shoes"
+        }
+      ]
+    },
+    {
+      "heading": "Other endings",
+      "body": "Those in -e or a consonant only change in the plural: grande – grandes, azul – azules.",
+      "examples": [
+        {
+          "target": "una mesa grande",
+          "known": "a big table"
+        },
+        {
+          "target": "los ojos azules",
+          "known": "the blue eyes"
+        }
+      ]
+    },
+    {
+      "heading": "After the noun",
+      "body": "Most adjectives come after the noun. \"Mucho\", \"poco\", \"otro\" and numbers come before it.",
+      "examples": [
+        {
+          "target": "una película interesante",
+          "known": "an interesting film"
+        },
+        {
+          "target": "muchos amigos",
+          "known": "many friends"
+        }
+      ]
+    },
+    {
+      "heading": "Bueno, malo, grande",
+      "body": "In front of a masculine noun they are cut: un buen amigo, un mal día. \"Grande\" becomes \"gran\" in front of any noun and then means \"great\".",
+      "examples": [
+        {
+          "target": "un buen libro",
+          "known": "a good book"
+        },
+        {
+          "target": "una gran idea",
+          "known": "a great idea"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "La casa es ___.",
+      "options": [
+        "blanca",
+        "blanco",
+        "blancas"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Casa\" is feminine singular: blanca."
+    },
+    {
+      "prompt": "Los zapatos son ___.",
+      "options": [
+        "negros",
+        "negro",
+        "negras"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Zapatos\" is masculine plural: negros."
+    },
+    {
+      "prompt": "Mis hermanas son ___.",
+      "options": [
+        "altos",
+        "alta",
+        "altas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Hermanas\" is feminine plural: altas."
+    },
+    {
+      "prompt": "El problema es ___.",
+      "options": [
+        "pequeño",
+        "pequeña",
+        "pequeños"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Problema\" is masculine in spite of the -a: pequeño."
+    },
+    {
+      "prompt": "Las flores son ___.",
+      "options": [
+        "azules",
+        "azul",
+        "azulas"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Azul\" only changes in the plural: azules."
+    },
+    {
+      "prompt": "Es una mesa ___.",
+      "options": [
+        "grande",
+        "granda",
+        "grandes"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Grande\" is the same for both genders."
+    },
+    {
+      "prompt": "\"A red car\" is ___.",
+      "options": [
+        "un rojo carro",
+        "un carro rojo",
+        "un carro roja"
+      ],
+      "correct_index": 1,
+      "explanation": "Colours come after the noun and agree with it."
+    },
+    {
+      "prompt": "Es un ___ amigo.",
+      "options": [
+        "bueno",
+        "buena",
+        "buen"
+      ],
+      "correct_index": 2,
+      "explanation": "In front of a masculine noun \"bueno\" is cut to \"buen\"."
+    },
+    {
+      "prompt": "Hoy es un ___ día. (bad)",
+      "options": [
+        "mal",
+        "malo",
+        "mala"
+      ],
+      "correct_index": 0,
+      "explanation": "In front of a masculine noun \"malo\" is cut to \"mal\"."
+    },
+    {
+      "prompt": "Tengo ___ amigas. (many)",
+      "options": [
+        "muchos",
+        "mucha",
+        "muchas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Amigas\" is feminine plural: muchas."
+    },
+    {
+      "prompt": "La sopa está ___.",
+      "options": [
+        "caliente",
+        "calienta",
+        "calientes"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Caliente\" ends in -e and has one form for both genders."
+    },
+    {
+      "prompt": "Es una ___ idea. (great)",
+      "options": [
+        "grandes",
+        "grande",
+        "gran"
+      ],
+      "correct_index": 2,
+      "explanation": "In front of a noun \"grande\" is cut to \"gran\"."
+    },
+    {
+      "prompt": "Quiero ___ café. (another)",
+      "options": [
+        "un otro",
+        "otra",
+        "otro"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Otro\" never takes \"un\", and \"café\" is masculine."
+    },
+    {
+      "prompt": "Ella está ___.",
+      "options": [
+        "cansada",
+        "cansadas",
+        "cansado"
+      ],
+      "correct_index": 0,
+      "explanation": "One woman: cansada."
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "id": "past_perfect",
+  "title": "Había comido",
+  "subtitle": "Before the past",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Había and -do",
+      "body": "había, habías, había, habíamos, habían and the -do word: what had already happened before something else.",
+      "examples": [
+        {
+          "target": "Cuando llegué, ya habían comido.",
+          "known": "When I arrived, they had already eaten."
+        }
+      ]
+    },
+    {
+      "heading": "Typical words",
+      "body": "ya (already), todavía no (not yet), antes (before), nunca (never).",
+      "examples": [
+        {
+          "target": "Nunca había visto la nieve.",
+          "known": "I had never seen snow."
+        }
+      ]
+    },
+    {
+      "heading": "Telling what somebody said",
+      "body": "\"I have done it\" becomes \"he said he had done it\".",
+      "examples": [
+        {
+          "target": "Dijo que había perdido las llaves.",
+          "known": "He said he had lost his keys."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Cuando llegué, el tren ya ___ salido.",
+      "options": [
+        "ha",
+        "había",
+        "haya"
+      ],
+      "correct_index": 1,
+      "explanation": "Earlier than another past moment: había."
+    },
+    {
+      "prompt": "Nunca ___ visto el mar antes de ese viaje. (I had)",
+      "options": [
+        "había",
+        "haya",
+        "he"
+      ],
+      "correct_index": 0,
+      "explanation": "Before that trip: había."
+    },
+    {
+      "prompt": "Ellos ya habían ___ cuando llamé.",
+      "options": [
+        "cenar",
+        "cenado",
+        "cenando"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"haber\" comes the -do word."
+    },
+    {
+      "prompt": "Ana dijo que ___ perdido su bolsa.",
+      "options": [
+        "haber",
+        "haya",
+        "había"
+      ],
+      "correct_index": 2,
+      "explanation": "What somebody said about something earlier: había."
+    },
+    {
+      "prompt": "Cuando te llamé, ¿ya te ___ acostado?",
+      "options": [
+        "habías",
+        "has",
+        "hubieras"
+      ],
+      "correct_index": 0,
+      "explanation": "Earlier than the call: habías."
+    },
+    {
+      "prompt": "No fui al cine porque ya ___ visto la película.",
+      "options": [
+        "había",
+        "haber",
+        "haya"
+      ],
+      "correct_index": 0,
+      "explanation": "Earlier than the past moment: había."
+    },
+    {
+      "prompt": "Nosotros nunca ___ comido eso antes.",
+      "options": [
+        "habremos",
+        "habíamos",
+        "habíanos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"We had\" is \"habíamos\"."
+    },
+    {
+      "prompt": "Cuando salí, todavía no había ___. (stopped raining)",
+      "options": [
+        "dejado de llover",
+        "dejando de llover",
+        "dejar de llover"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"había\" comes the -do word: dejado."
+    },
+    {
+      "prompt": "Mi abuela me contó que ___ sido maestra.",
+      "options": [
+        "haber",
+        "haya",
+        "había"
+      ],
+      "correct_index": 2,
+      "explanation": "What was true before that moment: había."
+    },
+    {
+      "prompt": "Encontré las llaves que había ___.",
+      "options": [
+        "perdido",
+        "perder",
+        "perdidas"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"haber\" the -do word never changes."
+    },
+    {
+      "prompt": "Ya habían ___ la tienda cuando llegamos.",
+      "options": [
+        "cerrado",
+        "cerrando",
+        "cerrada"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"haber\" the -do word never changes."
+    },
+    {
+      "prompt": "Él estaba cansado porque no ___ dormido.",
+      "options": [
+        "había",
+        "haber",
+        "haya"
+      ],
+      "correct_index": 0,
+      "explanation": "The bad night came before: había."
+    },
+    {
+      "prompt": "Habíamos ___ la mesa antes de cocinar.",
+      "options": [
+        "puesta",
+        "ponido",
+        "puesto"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Poner\" is irregular: puesto."
+    },
+    {
+      "prompt": "Cuando nació mi hermano, yo ya ___ cumplido diez años.",
+      "options": [
+        "he",
+        "habías",
+        "había"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yo\" takes \"había\"."
+    }
+  ]
+}

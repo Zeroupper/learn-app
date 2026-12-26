@@ -1,0 +1,188 @@
+{
+  "id": "when_until",
+  "title": "Cuando llegues",
+  "subtitle": "When it hasn't happened yet",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "When, as soon as, until",
+      "body": "If it is still to come, use the subjunctive. If it happens regularly or has happened, use the normal form.",
+      "examples": [
+        {
+          "target": "Cuando llegues, llámame.",
+          "known": "When you arrive, call me."
+        },
+        {
+          "target": "Cuando llego a casa, ceno.",
+          "known": "When I get home, I have dinner."
+        },
+        {
+          "target": "Esperé hasta que llegó.",
+          "known": "I waited until he arrived."
+        }
+      ]
+    },
+    {
+      "heading": "Always with the subjunctive",
+      "body": "\"Para que\" (so that), \"antes de que\" (before), \"sin que\" (without) and \"a menos que\" (unless).",
+      "examples": [
+        {
+          "target": "Te lo digo para que lo sepas.",
+          "known": "I'm telling you so that you know."
+        }
+      ]
+    },
+    {
+      "heading": "Same person: infinitive",
+      "body": "",
+      "examples": [
+        {
+          "target": "Como antes de salir.",
+          "known": "I eat before leaving."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Cuando ___ a casa esta noche, llámame. (you get)",
+      "options": [
+        "llegar",
+        "llegues",
+        "llegas"
+      ],
+      "correct_index": 1,
+      "explanation": "It is still to come: subjunctive."
+    },
+    {
+      "prompt": "Cuando ___ a casa, siempre leo un poco. (I get)",
+      "options": [
+        "llego",
+        "llegar",
+        "llegué"
+      ],
+      "correct_index": 0,
+      "explanation": "It happens regularly: the normal form."
+    },
+    {
+      "prompt": "Te espero hasta que ___, Ana.",
+      "options": [
+        "volver",
+        "vuelvas",
+        "vuelves"
+      ],
+      "correct_index": 1,
+      "explanation": "It hasn't happened yet: subjunctive."
+    },
+    {
+      "prompt": "Hablo despacio para que tú me ___.",
+      "options": [
+        "entender",
+        "entiendes",
+        "entiendas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Para que\" always takes the subjunctive."
+    },
+    {
+      "prompt": "Trabajo para ___ dinero.",
+      "options": [
+        "gane",
+        "gano",
+        "ganar"
+      ],
+      "correct_index": 2,
+      "explanation": "The same person does both, so \"para\" and the infinitive."
+    },
+    {
+      "prompt": "Vamos a salir antes de que ___. (it rains)",
+      "options": [
+        "llover",
+        "llueva",
+        "llueve"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Antes de que\" always takes the subjunctive."
+    },
+    {
+      "prompt": "Ayer, cuando Juan ___, comimos.",
+      "options": [
+        "llegar",
+        "llegue",
+        "llegó"
+      ],
+      "correct_index": 2,
+      "explanation": "It has happened: the normal form."
+    },
+    {
+      "prompt": "El año que viene, en cuanto ___ dinero, voy a viajar. (I have)",
+      "options": [
+        "tener",
+        "tenga",
+        "tengo"
+      ],
+      "correct_index": 1,
+      "explanation": "It is still to come: subjunctive."
+    },
+    {
+      "prompt": "No voy a menos que tú ___ también.",
+      "options": [
+        "vas",
+        "vayas",
+        "ir"
+      ],
+      "correct_index": 1,
+      "explanation": "\"A menos que\" always takes the subjunctive."
+    },
+    {
+      "prompt": "Me lavo las manos antes de ___.",
+      "options": [
+        "como",
+        "comer",
+        "coma"
+      ],
+      "correct_index": 1,
+      "explanation": "The same person does both, so \"antes de\" and the infinitive."
+    },
+    {
+      "prompt": "Cuando ___ grande, seré médica. (I am)",
+      "options": [
+        "soy",
+        "ser",
+        "sea"
+      ],
+      "correct_index": 2,
+      "explanation": "It is still to come: subjunctive."
+    },
+    {
+      "prompt": "Salió sin que nosotros lo ___.",
+      "options": [
+        "vimos",
+        "viéramos",
+        "ver"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sin que\" always takes the subjunctive, here in the past."
+    },
+    {
+      "prompt": "Cada vez que ella ___, trae pan. (comes)",
+      "options": [
+        "venir",
+        "vendrá",
+        "viene"
+      ],
+      "correct_index": 2,
+      "explanation": "It happens regularly: the normal form."
+    },
+    {
+      "prompt": "Te presto el libro para que lo ___.",
+      "options": [
+        "leas",
+        "leer",
+        "lees"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Para que\" always takes the subjunctive."
+    }
+  ]
+}

@@ -1,0 +1,212 @@
+{
+  "id": "commands",
+  "title": "Habla, come, ven",
+  "subtitle": "Telling a friend what to do",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The simple form",
+      "body": "For a friend, take the form of he and she.",
+      "examples": [
+        {
+          "target": "¡Habla más despacio!",
+          "known": "Speak more slowly!"
+        },
+        {
+          "target": "¡Come la sopa!",
+          "known": "Eat the soup!"
+        }
+      ]
+    },
+    {
+      "heading": "Eight short ones",
+      "body": "decir – di, hacer – haz, ir – ve, poner – pon, salir – sal, ser – sé, tener – ten, venir – ven.",
+      "examples": [
+        {
+          "target": "¡Ven aquí!",
+          "known": "Come here!"
+        },
+        {
+          "target": "¡Ten cuidado!",
+          "known": "Be careful!"
+        }
+      ]
+    },
+    {
+      "heading": "Don't!",
+      "body": "With \"no\" the vowel changes: -ar verbs take -es, -er and -ir verbs take -as.",
+      "examples": [
+        {
+          "target": "¡No hables!",
+          "known": "Don't speak!"
+        },
+        {
+          "target": "¡No comas eso!",
+          "known": "Don't eat that!"
+        }
+      ]
+    },
+    {
+      "heading": "Polite and to several people",
+      "body": "The same changed vowel: hable, coma (usted), hablen, coman (ustedes).",
+      "examples": [
+        {
+          "target": "Espere un momento, por favor.",
+          "known": "Wait a moment, please."
+        }
+      ]
+    },
+    {
+      "heading": "Pronouns",
+      "body": "They hang on to the end, but stand in front after \"no\".",
+      "examples": [
+        {
+          "target": "¡Llámame! ¡No me llames!",
+          "known": "Call me! Don't call me!"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "¡___ aquí, Ana! (come)",
+      "options": [
+        "Viene",
+        "Ven",
+        "Vienes"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Venir\" is short for a friend: ven."
+    },
+    {
+      "prompt": "¡___ la ventana, Luis! (open)",
+      "options": [
+        "Abres",
+        "Abre",
+        "Abras"
+      ],
+      "correct_index": 1,
+      "explanation": "To a friend, take the form of he and she: abre."
+    },
+    {
+      "prompt": "¡No ___ tan rápido, Ana! (speak)",
+      "options": [
+        "habla",
+        "hables",
+        "hablas"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"no\", -ar verbs take -es."
+    },
+    {
+      "prompt": "¡No ___ eso, hijo! (eat)",
+      "options": [
+        "comes",
+        "comas",
+        "come"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"no\", -er verbs take -as."
+    },
+    {
+      "prompt": "¡___ tu tarea, Pedro! (do)",
+      "options": [
+        "Hace",
+        "Haz",
+        "Haces"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hacer\" is short for a friend: haz."
+    },
+    {
+      "prompt": "¡___ la verdad, Ana! (tell)",
+      "options": [
+        "Di",
+        "Dé",
+        "Dice"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Decir\" is short for a friend: di."
+    },
+    {
+      "prompt": "___ un momento, señor. (wait)",
+      "options": [
+        "Espere",
+        "Esperes",
+        "Espera"
+      ],
+      "correct_index": 0,
+      "explanation": "To \"usted\" the vowel changes: espere."
+    },
+    {
+      "prompt": "¡___ mañana, Ana! (call me)",
+      "options": [
+        "Llamarme",
+        "Llámame",
+        "Me llama"
+      ],
+      "correct_index": 1,
+      "explanation": "The pronoun hangs on to the end, and the accent keeps the stress."
+    },
+    {
+      "prompt": "¡No ___ ahora, Ana! (call me)",
+      "options": [
+        "llamesme",
+        "llámame",
+        "me llames"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"no\" the pronoun stands in front."
+    },
+    {
+      "prompt": "¡___ cuidado, Luis! (be careful)",
+      "options": [
+        "Tiene",
+        "Ten",
+        "Tienes"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tener\" is short for a friend: ten."
+    },
+    {
+      "prompt": "Niños, ___ las manos. (wash)",
+      "options": [
+        "lávate",
+        "lávese",
+        "lávense"
+      ],
+      "correct_index": 2,
+      "explanation": "To several people: laven, with \"se\" at the end."
+    },
+    {
+      "prompt": "¡No ___ sin mí, Ana! (go)",
+      "options": [
+        "vas",
+        "ve",
+        "vayas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ir\" is irregular after \"no\": no vayas."
+    },
+    {
+      "prompt": "¡___ de aquí, perro! (get out)",
+      "options": [
+        "Sal",
+        "Sale",
+        "Salgas"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Salir\" is short: sal."
+    },
+    {
+      "prompt": "Señores, ___ por aquí, por favor. (come this way)",
+      "options": [
+        "pasen",
+        "pasa",
+        "pasan"
+      ],
+      "correct_index": 0,
+      "explanation": "To several people the vowel changes: pasen."
+    }
+  ]
+}

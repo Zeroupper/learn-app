@@ -1,0 +1,194 @@
+{
+  "id": "progressive",
+  "title": "Estoy comiendo",
+  "subtitle": "Doing it right now",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Estar and -ndo",
+      "body": "-ar verbs take -ando, -er and -ir verbs take -iendo.",
+      "examples": [
+        {
+          "target": "Estoy trabajando.",
+          "known": "I am working."
+        },
+        {
+          "target": "Están comiendo.",
+          "known": "They are eating."
+        }
+      ]
+    },
+    {
+      "heading": "Spelling",
+      "body": "leer – leyendo, oír – oyendo. e – i: pedir – pidiendo, decir – diciendo. o – u: dormir – durmiendo.",
+      "examples": [
+        {
+          "target": "El bebé está durmiendo.",
+          "known": "The baby is sleeping."
+        }
+      ]
+    },
+    {
+      "heading": "Only for right now",
+      "body": "For plans Spanish uses the present or \"ir a\", not this form.",
+      "examples": [
+        {
+          "target": "Mañana trabajo.",
+          "known": "I am working tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "Where the pronoun goes",
+      "body": "",
+      "examples": [
+        {
+          "target": "Lo estoy leyendo. / Estoy leyéndolo.",
+          "known": "I am reading it."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Estoy ___ una carta.",
+      "options": [
+        "escribir",
+        "escribiendo",
+        "escribando"
+      ],
+      "correct_index": 1,
+      "explanation": "-ir verbs take -iendo."
+    },
+    {
+      "prompt": "Ella está ___ por teléfono.",
+      "options": [
+        "hablando",
+        "hablar",
+        "habliendo"
+      ],
+      "correct_index": 0,
+      "explanation": "-ar verbs take -ando."
+    },
+    {
+      "prompt": "¿Qué ___ haciendo tú?",
+      "options": [
+        "estás",
+        "eres",
+        "está"
+      ],
+      "correct_index": 0,
+      "explanation": "This form is made with \"estar\", and \"tú\" takes \"estás\"."
+    },
+    {
+      "prompt": "Los niños están ___. (sleeping)",
+      "options": [
+        "durmiendo",
+        "dormir",
+        "dormiendo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Dormir\" changes o to u: durmiendo."
+    },
+    {
+      "prompt": "Estoy ___ un libro muy bueno.",
+      "options": [
+        "leyendo",
+        "leer",
+        "leiendo"
+      ],
+      "correct_index": 0,
+      "explanation": "Between two vowels the i becomes y: leyendo."
+    },
+    {
+      "prompt": "Nosotros ___ cocinando.",
+      "options": [
+        "estamos",
+        "están",
+        "somos"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Estar\", and \"we\" takes \"estamos\"."
+    },
+    {
+      "prompt": "\"I am working tomorrow\" is ___.",
+      "options": [
+        "mañana trabajo",
+        "mañana soy trabajando",
+        "mañana estoy trabajar"
+      ],
+      "correct_index": 0,
+      "explanation": "For a plan Spanish uses the plain present."
+    },
+    {
+      "prompt": "¿El correo? Lo estoy ___.",
+      "options": [
+        "escribiendo",
+        "escribiéndo",
+        "escribo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Lo\" stands in front already, and the plain form has no accent."
+    },
+    {
+      "prompt": "Ana está ___ la cena.",
+      "options": [
+        "prepara",
+        "preparando",
+        "prepariendo"
+      ],
+      "correct_index": 1,
+      "explanation": "-ar verbs take -ando."
+    },
+    {
+      "prompt": "Ellos están ___ agua.",
+      "options": [
+        "bebando",
+        "bebiendo",
+        "beber"
+      ],
+      "correct_index": 1,
+      "explanation": "-er verbs take -iendo."
+    },
+    {
+      "prompt": "¿Qué estás ___? No te oigo.",
+      "options": [
+        "decir",
+        "deciendo",
+        "diciendo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Decir\" changes e to i: diciendo."
+    },
+    {
+      "prompt": "Ahora mismo ___ lloviendo.",
+      "options": [
+        "está",
+        "es",
+        "hay"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Estar\" for what is going on: está lloviendo."
+    },
+    {
+      "prompt": "El mesero está ___ la comida.",
+      "options": [
+        "sirviendo",
+        "servir",
+        "serviendo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Servir\" changes e to i: sirviendo."
+    },
+    {
+      "prompt": "¿Ustedes ___ esperando el autobús?",
+      "options": [
+        "estás",
+        "son",
+        "están"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ustedes\" takes \"están\"."
+    }
+  ]
+}

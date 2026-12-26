@@ -1,0 +1,194 @@
+{
+  "id": "preterite",
+  "title": "Hablé, comí, viví",
+  "subtitle": "The past: it happened once",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The endings",
+      "body": "-ar: -é, -aste, -ó, -amos, -aron. -er and -ir share theirs: -í, -iste, -ió, -imos, -ieron.",
+      "examples": [
+        {
+          "target": "Ayer hablé con Ana.",
+          "known": "Yesterday I spoke with Ana."
+        },
+        {
+          "target": "Comimos a las dos.",
+          "known": "We ate at two."
+        }
+      ]
+    },
+    {
+      "heading": "The accent matters",
+      "body": "\"Hablo\" is \"I speak\", \"habló\" is \"he spoke\".",
+      "examples": [
+        {
+          "target": "Ella trabajó ayer.",
+          "known": "She worked yesterday."
+        }
+      ]
+    },
+    {
+      "heading": "Small spelling changes with \"yo\"",
+      "body": "buscar – busqué, llegar – llegué, empezar – empecé.",
+      "examples": [
+        {
+          "target": "Llegué tarde.",
+          "known": "I arrived late."
+        }
+      ]
+    },
+    {
+      "heading": "When to use it",
+      "body": "For something finished: ayer, anoche, la semana pasada, en 2020.",
+      "examples": [
+        {
+          "target": "Viví dos años en Chile.",
+          "known": "I lived in Chile for two years."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ayer yo ___ con mi madre.",
+      "options": [
+        "habló",
+        "hablo",
+        "hablé"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yesterday\" needs the past, and \"yo\" ends in -é: hablé."
+    },
+    {
+      "prompt": "Anoche ella ___ pizza.",
+      "options": [
+        "comió",
+        "comí",
+        "come"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Last night\" needs the past, and \"ella\" ends in -ió: comió."
+    },
+    {
+      "prompt": "Ellos ___ una casa el año pasado.",
+      "options": [
+        "compraran",
+        "compraron",
+        "compran"
+      ],
+      "correct_index": 1,
+      "explanation": "A finished past with \"ellos\" in an -ar verb: compraron."
+    },
+    {
+      "prompt": "¿Tú ___ la carta ayer?",
+      "options": [
+        "escribes",
+        "escribiste",
+        "escribió"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Yesterday\" needs the past, and \"tú\" ends in -iste."
+    },
+    {
+      "prompt": "Nosotros ___ en México en 2010.",
+      "options": [
+        "vivieron",
+        "vivemos",
+        "vivimos"
+      ],
+      "correct_index": 2,
+      "explanation": "-ir verbs end in -imos with \"nosotros\", in the present and in the past."
+    },
+    {
+      "prompt": "Él ___ ayer hasta las diez.",
+      "options": [
+        "trabajó",
+        "trabajo",
+        "trabaja"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Trabajó\" with an accent is \"he worked\"; \"trabajo\" is \"I work\"."
+    },
+    {
+      "prompt": "Yo ___ tarde a la clase ayer.",
+      "options": [
+        "llegó",
+        "llegué",
+        "llegé"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Llegar\" is written with gu before é: llegué."
+    },
+    {
+      "prompt": "Yo ___ mis llaves toda la mañana.",
+      "options": [
+        "buscé",
+        "buscó",
+        "busqué"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Buscar\" is written with qu before é: busqué."
+    },
+    {
+      "prompt": "Mis abuelos ___ de Italia en 1950.",
+      "options": [
+        "salen",
+        "salieron",
+        "salió"
+      ],
+      "correct_index": 1,
+      "explanation": "A finished past with \"they\": salieron."
+    },
+    {
+      "prompt": "La tienda ___ a las seis ayer.",
+      "options": [
+        "cerró",
+        "cierra",
+        "cierró"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Cerrar\" does not change its vowel in the past: cerró."
+    },
+    {
+      "prompt": "Yo ___ un buen libro la semana pasada.",
+      "options": [
+        "leo",
+        "leyó",
+        "leí"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Last week\" needs the past, and \"yo\" ends in -í: leí."
+    },
+    {
+      "prompt": "Ana y yo ___ mucho anoche.",
+      "options": [
+        "bailaron",
+        "bailamos",
+        "bailemos"
+      ],
+      "correct_index": 1,
+      "explanation": "Ana and I are \"we\": bailamos."
+    },
+    {
+      "prompt": "¿Ustedes ___ la película anoche?",
+      "options": [
+        "vio",
+        "ven",
+        "vieron"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Last night\" needs the past, and \"ustedes\" ends in -ieron: vieron."
+    },
+    {
+      "prompt": "El tren ___ hace diez minutos.",
+      "options": [
+        "sale",
+        "salió",
+        "salí"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ten minutes ago\" is finished, and the train is \"it\": salió."
+    }
+  ]
+}

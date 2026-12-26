@@ -22,6 +22,8 @@ test.each([
   ["danish", "android", "da"],
   ["english", "ios", "en-US"],
   ["danish", "ios", "da-DK"],
+  ["spanish", "android", "es"],
+  ["spanish", "ios", "es-MX"],
 ] as const)("%s is said in its own voice on %s", (id, os, language) => {
   jest.replaceProperty(Platform, "OS", os);
   setCurrentCourse(courses.find((c) => c.id === id)!);

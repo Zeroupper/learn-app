@@ -1,0 +1,188 @@
+{
+  "id": "present_ar",
+  "title": "Hablo, hablas, habla",
+  "subtitle": "Verbs in -ar",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "One ending per person",
+      "body": "Take away -ar and add: yo -o, tú -as, él / ella / usted -a, nosotros -amos, ellos / ellas / ustedes -an.",
+      "examples": [
+        {
+          "target": "hablar: hablo, hablas, habla, hablamos, hablan",
+          "known": "to speak"
+        },
+        {
+          "target": "Trabajo en un banco.",
+          "known": "I work in a bank."
+        }
+      ]
+    },
+    {
+      "heading": "Also \"am speaking\"",
+      "body": "The present is \"I speak\" and often also \"I am speaking\".",
+      "examples": [
+        {
+          "target": "¿Qué buscas?",
+          "known": "What are you looking for?"
+        },
+        {
+          "target": "Estudio español.",
+          "known": "I study Spanish. / I am studying Spanish."
+        }
+      ]
+    },
+    {
+      "heading": "No extra word for \"do\"",
+      "body": "Questions and \"not\" need no \"do\" or \"does\".",
+      "examples": [
+        {
+          "target": "¿Trabajas aquí?",
+          "known": "Do you work here?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ español.",
+      "options": [
+        "hablar",
+        "habla",
+        "hablo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yo\" ends in -o: hablo."
+    },
+    {
+      "prompt": "Tú ___ muy bien.",
+      "options": [
+        "canta",
+        "cantas",
+        "canto"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tú\" ends in -as: cantas."
+    },
+    {
+      "prompt": "María ___ en una oficina.",
+      "options": [
+        "trabaja",
+        "trabajas",
+        "trabajan"
+      ],
+      "correct_index": 0,
+      "explanation": "\"María\" is she, so the ending is -a: trabaja."
+    },
+    {
+      "prompt": "Nosotros ___ la cena.",
+      "options": [
+        "preparamos",
+        "prepara",
+        "preparan"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Nosotros\" ends in -amos: preparamos."
+    },
+    {
+      "prompt": "Ellos ___ en la playa.",
+      "options": [
+        "caminan",
+        "camina",
+        "caminamos"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ellos\" ends in -an: caminan."
+    },
+    {
+      "prompt": "¿Usted ___ inglés?",
+      "options": [
+        "hablas",
+        "habla",
+        "hablan"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Usted\" takes the same ending as he and she: habla."
+    },
+    {
+      "prompt": "Mis padres ___ música.",
+      "options": [
+        "escuchan",
+        "escucha",
+        "escuchamos"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mis padres\" are they: escuchan."
+    },
+    {
+      "prompt": "\"Do you work here?\" is ___",
+      "options": [
+        "¿Haces trabajar aquí?",
+        "¿Trabajas aquí?",
+        "¿Haces trabajas aquí?"
+      ],
+      "correct_index": 1,
+      "explanation": "Spanish has no word for \"do\" in a question."
+    },
+    {
+      "prompt": "Yo ___ agua en la tienda.",
+      "options": [
+        "compra",
+        "compro",
+        "compras"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Yo\" ends in -o: compro."
+    },
+    {
+      "prompt": "Ana y yo ___ el autobús.",
+      "options": [
+        "tomo",
+        "tomamos",
+        "toman"
+      ],
+      "correct_index": 1,
+      "explanation": "Ana and I are \"we\": tomamos."
+    },
+    {
+      "prompt": "El tren ___ a las ocho.",
+      "options": [
+        "llegas",
+        "llegan",
+        "llega"
+      ],
+      "correct_index": 2,
+      "explanation": "The train is \"it\", so -a: llega."
+    },
+    {
+      "prompt": "¿Ustedes ___ mañana?",
+      "options": [
+        "viaja",
+        "viajan",
+        "viajas"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ustedes\" ends in -an: viajan."
+    },
+    {
+      "prompt": "¿Qué ___ tú?",
+      "options": [
+        "busca",
+        "buscas",
+        "busco"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tú\" ends in -as: buscas."
+    },
+    {
+      "prompt": "Yo no ___ carne en casa.",
+      "options": [
+        "cocina",
+        "cocinar",
+        "cocino"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yo\" ends in -o, also after \"no\": cocino."
+    }
+  ]
+}

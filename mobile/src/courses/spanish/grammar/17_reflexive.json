@@ -1,0 +1,204 @@
+{
+  "id": "reflexive",
+  "title": "Me levanto",
+  "subtitle": "Verbs with \"myself\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The extra word",
+      "body": "Many verbs of the daily routine carry me, te, se, nos, se.",
+      "examples": [
+        {
+          "target": "me levanto, te levantas, se levanta, nos levantamos, se levantan",
+          "known": "I get up, you get up ..."
+        }
+      ]
+    },
+    {
+      "heading": "In front of the verb",
+      "body": "",
+      "examples": [
+        {
+          "target": "Me ducho por la mañana.",
+          "known": "I take a shower in the morning."
+        },
+        {
+          "target": "No se acuesta tarde.",
+          "known": "She doesn't go to bed late."
+        }
+      ]
+    },
+    {
+      "heading": "After an infinitive",
+      "body": "It may also hang on to the infinitive. Both are right.",
+      "examples": [
+        {
+          "target": "Voy a acostarme. / Me voy a acostar.",
+          "known": "I am going to go to bed."
+        }
+      ]
+    },
+    {
+      "heading": "\"The\" hands, not \"my\" hands",
+      "body": "",
+      "examples": [
+        {
+          "target": "Me lavo las manos.",
+          "known": "I wash my hands."
+        }
+      ]
+    },
+    {
+      "heading": "A change of meaning",
+      "body": "ir – go, irse – leave. dormir – sleep, dormirse – fall asleep.",
+      "examples": [
+        {
+          "target": "Me voy.",
+          "known": "I'm leaving."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ levanto a las siete.",
+      "options": [
+        "se",
+        "me",
+        "mi"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Yo\" goes with \"me\"."
+    },
+    {
+      "prompt": "Ella ___ ducha por la noche. (takes a shower)",
+      "options": [
+        "la",
+        "le",
+        "se"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ella\" goes with \"se\"."
+    },
+    {
+      "prompt": "¿A qué hora ___ acuestas?",
+      "options": [
+        "tú",
+        "te",
+        "se"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tú\" goes with \"te\"."
+    },
+    {
+      "prompt": "Nosotros ___ despertamos temprano.",
+      "options": [
+        "se",
+        "nos",
+        "nosotros"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nosotros\" goes with \"nos\"."
+    },
+    {
+      "prompt": "Los niños ___ visten solos. (get dressed)",
+      "options": [
+        "les",
+        "se",
+        "los"
+      ],
+      "correct_index": 1,
+      "explanation": "\"They\" goes with \"se\"."
+    },
+    {
+      "prompt": "Voy a ___. (wash myself)",
+      "options": [
+        "lavarse",
+        "lavarme",
+        "me lavar"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"yo\" it is \"me\", and it hangs on to the end of the infinitive."
+    },
+    {
+      "prompt": "Me lavo ___ manos.",
+      "options": [
+        "mis",
+        "los",
+        "las"
+      ],
+      "correct_index": 2,
+      "explanation": "With your own body Spanish says \"the\": las manos."
+    },
+    {
+      "prompt": "¿Cómo te ___? — Me llamo Ana.",
+      "options": [
+        "llama",
+        "llamo",
+        "llamas"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Tú\" ends in -as: te llamas."
+    },
+    {
+      "prompt": "Es tarde. ___ voy. (I'm leaving)",
+      "options": [
+        "Mi",
+        "Me",
+        "Yo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To leave\" is \"irse\": me voy."
+    },
+    {
+      "prompt": "Mi padre ___ todos los días. (shaves himself)",
+      "options": [
+        "afeita se",
+        "le afeita",
+        "se afeita"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Se\" goes in front of the verb with its ending."
+    },
+    {
+      "prompt": "\"I don't get up early\" is ___.",
+      "options": [
+        "no me levanto temprano",
+        "me no levanto temprano",
+        "no levanto me temprano"
+      ],
+      "correct_index": 0,
+      "explanation": "\"No\" comes first, then \"me\", then the verb."
+    },
+    {
+      "prompt": "¿Ustedes ___ quedan en casa?",
+      "options": [
+        "se",
+        "te",
+        "les"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ustedes\" goes with \"se\"."
+    },
+    {
+      "prompt": "Siempre ___ en el sofá. (I fall asleep)",
+      "options": [
+        "duermo me",
+        "me duermo",
+        "se duerme"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To fall asleep\" is \"dormirse\": me duermo."
+    },
+    {
+      "prompt": "Tenemos que ___ ahora.",
+      "options": [
+        "irnos",
+        "nos ir",
+        "irse"
+      ],
+      "correct_index": 0,
+      "explanation": "With \"nosotros\" it is \"nos\", at the end of the infinitive."
+    }
+  ]
+}

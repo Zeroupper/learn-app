@@ -1,0 +1,192 @@
+{
+  "id": "indirect_object",
+  "title": "Me, te, le",
+  "subtitle": "To me, to you, to her",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "me, te, le (to him, to her, to you polite), nos, les (to them, to you all).",
+      "examples": [
+        {
+          "target": "Le doy el libro.",
+          "known": "I give him the book."
+        },
+        {
+          "target": "¿Me traes un café?",
+          "known": "Will you bring me a coffee?"
+        }
+      ]
+    },
+    {
+      "heading": "\"Le\" stays with the name",
+      "body": "Spanish says it twice.",
+      "examples": [
+        {
+          "target": "Le escribo a Ana.",
+          "known": "I am writing to Ana."
+        },
+        {
+          "target": "Les compro un regalo a mis padres.",
+          "known": "I am buying my parents a present."
+        }
+      ]
+    },
+    {
+      "heading": "Verbs that love it",
+      "body": "dar, decir, escribir, enviar, preguntar, contar, enseñar, prestar. And those like gustar: doler, encantar, interesar, parecer.",
+      "examples": [
+        {
+          "target": "Me duele la cabeza.",
+          "known": "My head hurts."
+        },
+        {
+          "target": "Nos interesa la historia.",
+          "known": "We are interested in history."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ doy un regalo a mi madre.",
+      "options": [
+        "Se",
+        "Le",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To my mother\" is \"le\", also with the name there."
+    },
+    {
+      "prompt": "¿___ prestas tu bolígrafo? (to me)",
+      "options": [
+        "Yo",
+        "Mi",
+        "Me"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To me\" is \"me\"."
+    },
+    {
+      "prompt": "___ escribo a mis amigos cada semana.",
+      "options": [
+        "Les",
+        "Le",
+        "Los"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To my friends\" is several people: les."
+    },
+    {
+      "prompt": "Ella ___ dijo la verdad a nosotros.",
+      "options": [
+        "se",
+        "les",
+        "nos"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To us\" is \"nos\"."
+    },
+    {
+      "prompt": "Me ___ la cabeza.",
+      "options": [
+        "duelen",
+        "duele",
+        "duelo"
+      ],
+      "correct_index": 1,
+      "explanation": "One head: the verb is singular."
+    },
+    {
+      "prompt": "Me ___ los pies.",
+      "options": [
+        "duelo",
+        "duelen",
+        "duele"
+      ],
+      "correct_index": 1,
+      "explanation": "Several feet: the verb is plural."
+    },
+    {
+      "prompt": "A Luis ___ duele la espalda.",
+      "options": [
+        "se",
+        "le",
+        "lo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To Luis\" is \"le\"."
+    },
+    {
+      "prompt": "¿Qué ___ parece la casa? (to you, a friend)",
+      "options": [
+        "ti",
+        "tú",
+        "te"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To you\" is \"te\"."
+    },
+    {
+      "prompt": "___ mandé un mensaje a Pedro.",
+      "options": [
+        "Lo",
+        "Le",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "The message goes to Pedro: le."
+    },
+    {
+      "prompt": "A mí ___ encanta el chocolate.",
+      "options": [
+        "yo",
+        "mi",
+        "me"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To me\" is \"me\", also after \"a mí\"."
+    },
+    {
+      "prompt": "El maestro ___ enseña español a los niños.",
+      "options": [
+        "le",
+        "les",
+        "los"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To the children\" is several people: les."
+    },
+    {
+      "prompt": "Voy a ___ a mi jefe. (tell him)",
+      "options": [
+        "le decir",
+        "decirles",
+        "decirle"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To him\" is \"le\", hung on to the end of the infinitive."
+    },
+    {
+      "prompt": "A nosotros nos ___ las películas viejas.",
+      "options": [
+        "interesamos",
+        "interesa",
+        "interesan"
+      ],
+      "correct_index": 2,
+      "explanation": "Several films interest us: plural."
+    },
+    {
+      "prompt": "A ustedes ___ traigo la cuenta ahora.",
+      "options": [
+        "los",
+        "se",
+        "les"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To you all\" is \"les\"."
+    }
+  ]
+}

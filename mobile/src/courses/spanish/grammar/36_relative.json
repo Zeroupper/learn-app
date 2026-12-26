@@ -1,0 +1,208 @@
+{
+  "id": "relative",
+  "title": "Que, quien, donde",
+  "subtitle": "Who, which, where",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Que does most of the work",
+      "body": "For people and for things. English may leave it out, Spanish never does.",
+      "examples": [
+        {
+          "target": "El hombre que vive aquí",
+          "known": "the man who lives here"
+        },
+        {
+          "target": "El libro que leo",
+          "known": "the book I am reading"
+        }
+      ]
+    },
+    {
+      "heading": "After a small word",
+      "body": "For a person use \"quien\" or \"el que\", for a thing \"el que\" or \"la que\". The small word goes in front.",
+      "examples": [
+        {
+          "target": "La amiga con quien viajo",
+          "known": "the friend I travel with"
+        },
+        {
+          "target": "La casa en la que vivo",
+          "known": "the house I live in"
+        }
+      ]
+    },
+    {
+      "heading": "Donde",
+      "body": "",
+      "examples": [
+        {
+          "target": "El café donde trabajo",
+          "known": "the café where I work"
+        }
+      ]
+    },
+    {
+      "heading": "Lo que",
+      "body": "\"What\" in the middle of a sentence is \"lo que\".",
+      "examples": [
+        {
+          "target": "No entiendo lo que dices.",
+          "known": "I don't understand what you are saying."
+        }
+      ]
+    },
+    {
+      "heading": "Someone you don't know yet",
+      "body": "If you are looking for something that may not exist, use the subjunctive.",
+      "examples": [
+        {
+          "target": "Busco un apartamento que tenga balcón.",
+          "known": "I am looking for an apartment that has a balcony."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "La mujer ___ vive aquí es médica.",
+      "options": [
+        "que",
+        "lo que",
+        "quien"
+      ],
+      "correct_index": 0,
+      "explanation": "Right after the noun it is \"que\", for people as well."
+    },
+    {
+      "prompt": "El libro ___ leo es muy largo.",
+      "options": [
+        "donde",
+        "quien",
+        "que"
+      ],
+      "correct_index": 2,
+      "explanation": "For things it is \"que\", and it can't be left out."
+    },
+    {
+      "prompt": "El amigo con ___ viajo se llama Luis.",
+      "options": [
+        "donde",
+        "lo que",
+        "quien"
+      ],
+      "correct_index": 2,
+      "explanation": "After a small word a person is \"quien\"."
+    },
+    {
+      "prompt": "El pueblo ___ nací es pequeño.",
+      "options": [
+        "donde",
+        "quien",
+        "que"
+      ],
+      "correct_index": 0,
+      "explanation": "The place where something happens: donde."
+    },
+    {
+      "prompt": "No entiendo ___ dices.",
+      "options": [
+        "que",
+        "lo que",
+        "quien"
+      ],
+      "correct_index": 1,
+      "explanation": "\"What\" in the middle of a sentence is \"lo que\"."
+    },
+    {
+      "prompt": "La casa en ___ vivo es vieja.",
+      "options": [
+        "la que",
+        "lo que",
+        "quien"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Casa\" is feminine: en la que."
+    },
+    {
+      "prompt": "___ me gusta es la comida. (what)",
+      "options": [
+        "El que",
+        "Lo que",
+        "Que"
+      ],
+      "correct_index": 1,
+      "explanation": "\"What\" without a noun is \"lo que\"."
+    },
+    {
+      "prompt": "\"The film I saw\" is ___.",
+      "options": [
+        "la película que vi",
+        "la película quien vi",
+        "la película vi"
+      ],
+      "correct_index": 0,
+      "explanation": "English can leave it out, Spanish can't."
+    },
+    {
+      "prompt": "Busco una secretaria que ___ alemán. (may not exist)",
+      "options": [
+        "hablar",
+        "hable",
+        "habla"
+      ],
+      "correct_index": 1,
+      "explanation": "You are looking for somebody unknown: subjunctive."
+    },
+    {
+      "prompt": "Tengo una secretaria que ___ alemán.",
+      "options": [
+        "habla",
+        "hablar",
+        "hable"
+      ],
+      "correct_index": 0,
+      "explanation": "She exists, so the normal form."
+    },
+    {
+      "prompt": "La chica de ___ te hablé está aquí.",
+      "options": [
+        "lo que",
+        "quien",
+        "donde"
+      ],
+      "correct_index": 1,
+      "explanation": "After a small word a person is \"quien\"."
+    },
+    {
+      "prompt": "No hay nadie que ___ la respuesta.",
+      "options": [
+        "saber",
+        "sabe",
+        "sepa"
+      ],
+      "correct_index": 2,
+      "explanation": "Nobody like that exists: subjunctive."
+    },
+    {
+      "prompt": "El restaurante ___ comimos es caro.",
+      "options": [
+        "quien",
+        "donde",
+        "que"
+      ],
+      "correct_index": 1,
+      "explanation": "The place where something happens: donde."
+    },
+    {
+      "prompt": "Haz ___ quieras. (what)",
+      "options": [
+        "que",
+        "lo que",
+        "el que"
+      ],
+      "correct_index": 1,
+      "explanation": "\"What\" in the middle of a sentence is \"lo que\"."
+    }
+  ]
+}

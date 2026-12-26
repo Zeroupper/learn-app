@@ -1,0 +1,186 @@
+{
+  "id": "por_para",
+  "title": "Por o para",
+  "subtitle": "Two words for \"for\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Para looks forward",
+      "body": "A goal, a person who gets it, a deadline, a destination, an opinion.",
+      "examples": [
+        {
+          "target": "Es para ti.",
+          "known": "It is for you."
+        },
+        {
+          "target": "Estudio para aprender.",
+          "known": "I study in order to learn."
+        },
+        {
+          "target": "Es para mañana.",
+          "known": "It is for tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "Por looks back or passes through",
+      "body": "A reason, an exchange, a duration, a way through, a means.",
+      "examples": [
+        {
+          "target": "Gracias por la ayuda.",
+          "known": "Thanks for the help."
+        },
+        {
+          "target": "Pagué diez dólares por el libro.",
+          "known": "I paid ten dollars for the book."
+        },
+        {
+          "target": "Caminamos por el parque.",
+          "known": "We walked through the park."
+        },
+        {
+          "target": "Hablamos por teléfono.",
+          "known": "We talked on the phone."
+        }
+      ]
+    },
+    {
+      "heading": "Fixed phrases",
+      "body": "por favor, por ejemplo, por fin, por eso, por la mañana.",
+      "examples": [
+        {
+          "target": "Trabajo por la mañana.",
+          "known": "I work in the morning."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Este regalo es ___ mi madre.",
+      "options": [
+        "por",
+        "para"
+      ],
+      "correct_index": 1,
+      "explanation": "The person who gets it: para."
+    },
+    {
+      "prompt": "Gracias ___ todo.",
+      "options": [
+        "por",
+        "para"
+      ],
+      "correct_index": 0,
+      "explanation": "You thank for a reason: por."
+    },
+    {
+      "prompt": "Estudio español ___ viajar.",
+      "options": [
+        "por",
+        "para"
+      ],
+      "correct_index": 1,
+      "explanation": "\"In order to\" is \"para\"."
+    },
+    {
+      "prompt": "Pagué veinte dólares ___ la camisa.",
+      "options": [
+        "por",
+        "para"
+      ],
+      "correct_index": 0,
+      "explanation": "An exchange, money for a thing: por."
+    },
+    {
+      "prompt": "Caminamos ___ la playa. (along)",
+      "options": [
+        "para",
+        "por"
+      ],
+      "correct_index": 1,
+      "explanation": "Moving along or through a place: por."
+    },
+    {
+      "prompt": "La tarea es ___ el lunes.",
+      "options": [
+        "para",
+        "por"
+      ],
+      "correct_index": 0,
+      "explanation": "A deadline: para."
+    },
+    {
+      "prompt": "Hablamos ___ teléfono.",
+      "options": [
+        "para",
+        "por"
+      ],
+      "correct_index": 1,
+      "explanation": "The means you use: por."
+    },
+    {
+      "prompt": "Mañana salimos ___ Lima. (our destination)",
+      "options": [
+        "por",
+        "para"
+      ],
+      "correct_index": 1,
+      "explanation": "Where you are heading: para."
+    },
+    {
+      "prompt": "___ Ana, es una buena idea. (in her opinion)",
+      "options": [
+        "Para",
+        "Por"
+      ],
+      "correct_index": 0,
+      "explanation": "Somebody's opinion: para Ana."
+    },
+    {
+      "prompt": "Trabajo ___ la mañana.",
+      "options": [
+        "para",
+        "por"
+      ],
+      "correct_index": 1,
+      "explanation": "Parts of the day take \"por\"."
+    },
+    {
+      "prompt": "Llegamos tarde ___ la lluvia.",
+      "options": [
+        "para",
+        "por"
+      ],
+      "correct_index": 1,
+      "explanation": "The reason: por."
+    },
+    {
+      "prompt": "Necesito un vaso ___ el agua.",
+      "options": [
+        "por",
+        "para"
+      ],
+      "correct_index": 1,
+      "explanation": "The use of a thing: para."
+    },
+    {
+      "prompt": "Viajamos en tren ___ tres horas.",
+      "options": [
+        "para",
+        "por"
+      ],
+      "correct_index": 1,
+      "explanation": "How long it lasts: por."
+    },
+    {
+      "prompt": "Hay que comer ___ vivir.",
+      "options": [
+        "por",
+        "para"
+      ],
+      "correct_index": 1,
+      "explanation": "\"In order to\" is \"para\"."
+    }
+  ]
+}

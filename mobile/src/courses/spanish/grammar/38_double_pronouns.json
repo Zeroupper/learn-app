@@ -1,0 +1,192 @@
+{
+  "id": "double_pronouns",
+  "title": "Me lo dio",
+  "subtitle": "It to me",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "The order",
+      "body": "The person first, then the thing.",
+      "examples": [
+        {
+          "target": "¿El libro? Me lo dio Ana.",
+          "known": "The book? Ana gave it to me."
+        },
+        {
+          "target": "Te la mando mañana.",
+          "known": "I'll send it to you tomorrow."
+        }
+      ]
+    },
+    {
+      "heading": "Le becomes se",
+      "body": "\"Le lo\" and \"les la\" do not exist. \"Le\" and \"les\" turn into \"se\".",
+      "examples": [
+        {
+          "target": "Se lo digo a Juan.",
+          "known": "I am telling it to Juan."
+        },
+        {
+          "target": "Se las compré a mis hijos.",
+          "known": "I bought them for my children."
+        }
+      ]
+    },
+    {
+      "heading": "Hanging on to the end",
+      "body": "They stay together, and an accent keeps the stress in its place.",
+      "examples": [
+        {
+          "target": "Dámelo, por favor.",
+          "known": "Give it to me, please."
+        },
+        {
+          "target": "Voy a decírtelo.",
+          "known": "I am going to tell you."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "¿El libro? Ana ___ dio. (to me)",
+      "options": [
+        "lo me",
+        "mi lo",
+        "me lo"
+      ],
+      "correct_index": 2,
+      "explanation": "The person first, then the thing."
+    },
+    {
+      "prompt": "¿La foto? ___ mando mañana. (to you, a friend)",
+      "options": [
+        "Te lo",
+        "La te",
+        "Te la"
+      ],
+      "correct_index": 2,
+      "explanation": "The person first, and \"foto\" is feminine."
+    },
+    {
+      "prompt": "¿El regalo? ___ doy a mi madre.",
+      "options": [
+        "Lo le",
+        "Le lo",
+        "Se lo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Le\" turns into \"se\" in front of \"lo\"."
+    },
+    {
+      "prompt": "¿Las llaves? ___ di a Pedro.",
+      "options": [
+        "Se las",
+        "Le las",
+        "Les las"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Le\" turns into \"se\" in front of \"las\"."
+    },
+    {
+      "prompt": "¿El menú? ¿Puedes ___? (give it to me)",
+      "options": [
+        "darlome",
+        "dármelo",
+        "darmelo"
+      ],
+      "correct_index": 1,
+      "explanation": "The person first, and the accent keeps the stress."
+    },
+    {
+      "prompt": "¿La verdad? Voy a ___. (tell it to you)",
+      "options": [
+        "decirlate",
+        "decírtela",
+        "te decirla"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Verdad\" is feminine; the person comes first, at the end of the infinitive."
+    },
+    {
+      "prompt": "¿Los boletos? Luis ___ compró. (for us)",
+      "options": [
+        "nos lo",
+        "los nos",
+        "nos los"
+      ],
+      "correct_index": 2,
+      "explanation": "The person first, and there are several tickets."
+    },
+    {
+      "prompt": "¿La cuenta? ___ traigo ahora, señor.",
+      "options": [
+        "Se la",
+        "Se lo",
+        "Le la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Le\" turns into \"se\", and \"cuenta\" is feminine."
+    },
+    {
+      "prompt": "¡___, por favor! (give it to me, el pan)",
+      "options": [
+        "Dámela",
+        "Dámelo",
+        "Dalome"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Pan\" is masculine; they hang on to the end, the person first."
+    },
+    {
+      "prompt": "¿El secreto? No ___ digas a nadie.",
+      "options": [
+        "se lo",
+        "le lo",
+        "lo se"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Le\" turns into \"se\" in front of \"lo\"."
+    },
+    {
+      "prompt": "¿Las fotos? ___ enseñé a mis amigos.",
+      "options": [
+        "Las se",
+        "Les las",
+        "Se las"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Les\" turns into \"se\" as well."
+    },
+    {
+      "prompt": "\"I told it to her\" is ___.",
+      "options": [
+        "le lo dije",
+        "lo se dije",
+        "se lo dije"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Le\" turns into \"se\", and the person comes first."
+    },
+    {
+      "prompt": "¿El correo? Ya ___ mandé a ustedes.",
+      "options": [
+        "lo les",
+        "les lo",
+        "se lo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Les\" turns into \"se\" as well."
+    },
+    {
+      "prompt": "¿Me prestas tu carro? — No, no ___ presto.",
+      "options": [
+        "te lo",
+        "lo te",
+        "te la"
+      ],
+      "correct_index": 0,
+      "explanation": "The person first, and \"carro\" is masculine."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "there_is",
+  "title": "Hay, está",
+  "subtitle": "There is, and where it is",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "\"Hay\" is there is and there are",
+      "body": "One word for both. Use it for something new: with \"un\", a number, \"mucho\" or no article.",
+      "examples": [
+        {
+          "target": "Hay un banco aquí.",
+          "known": "There is a bank here."
+        },
+        {
+          "target": "Hay dos camas.",
+          "known": "There are two beds."
+        },
+        {
+          "target": "¿Hay leche?",
+          "known": "Is there any milk?"
+        }
+      ]
+    },
+    {
+      "heading": "\"Está\" for something known",
+      "body": "With \"el\", \"la\", \"mi\" or a name, say where it is with \"estar\".",
+      "examples": [
+        {
+          "target": "El banco está en la plaza.",
+          "known": "The bank is on the square."
+        },
+        {
+          "target": "Mis llaves están aquí.",
+          "known": "My keys are here."
+        }
+      ]
+    },
+    {
+      "heading": "Place words",
+      "body": "en (in, on, at), sobre (on), debajo de (under), al lado de (next to), detrás de (behind), delante de (in front of), entre (between).",
+      "examples": [
+        {
+          "target": "El gato está debajo de la mesa.",
+          "known": "The cat is under the table."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ un gato en el jardín.",
+      "options": [
+        "Hay",
+        "Es",
+        "Está"
+      ],
+      "correct_index": 0,
+      "explanation": "Something new with \"un\": hay."
+    },
+    {
+      "prompt": "El gato ___ en el jardín.",
+      "options": [
+        "hay",
+        "es",
+        "está"
+      ],
+      "correct_index": 2,
+      "explanation": "A known cat with \"el\": está."
+    },
+    {
+      "prompt": "___ tres sillas en la sala.",
+      "options": [
+        "Son",
+        "Hay",
+        "Están"
+      ],
+      "correct_index": 1,
+      "explanation": "A number of things that exist somewhere: hay."
+    },
+    {
+      "prompt": "Las sillas ___ en la sala.",
+      "options": [
+        "son",
+        "están",
+        "hay"
+      ],
+      "correct_index": 1,
+      "explanation": "Known chairs with \"las\", and several: están."
+    },
+    {
+      "prompt": "¿___ una farmacia cerca de aquí?",
+      "options": [
+        "Hay",
+        "Es",
+        "Está"
+      ],
+      "correct_index": 0,
+      "explanation": "You ask if one exists: hay."
+    },
+    {
+      "prompt": "¿Dónde ___ la farmacia?",
+      "options": [
+        "es",
+        "está",
+        "hay"
+      ],
+      "correct_index": 1,
+      "explanation": "You ask where a known one is: está."
+    },
+    {
+      "prompt": "No ___ leche en el refrigerador.",
+      "options": [
+        "hay",
+        "está",
+        "son"
+      ],
+      "correct_index": 0,
+      "explanation": "Milk without an article: no hay leche."
+    },
+    {
+      "prompt": "El perro está ___ de la mesa. (under)",
+      "options": [
+        "sobre",
+        "debajo",
+        "entre"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Under\" is \"debajo de\"; the others do not take \"de\"."
+    },
+    {
+      "prompt": "El banco está al lado ___ hotel.",
+      "options": [
+        "de",
+        "del",
+        "de la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hotel\" is masculine: de + el = del."
+    },
+    {
+      "prompt": "El parque está ___ la escuela y el museo.",
+      "options": [
+        "debajo",
+        "detrás",
+        "entre"
+      ],
+      "correct_index": 2,
+      "explanation": "Between two things is \"entre\"."
+    },
+    {
+      "prompt": "___ mucha gente aquí.",
+      "options": [
+        "Son",
+        "Hay",
+        "Está"
+      ],
+      "correct_index": 1,
+      "explanation": "With \"mucho\" you say \"hay\"."
+    },
+    {
+      "prompt": "Mi casa ___ detrás de la iglesia.",
+      "options": [
+        "hay",
+        "es",
+        "está"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Mi casa\" is known, and it is a place: está."
+    },
+    {
+      "prompt": "\"There are two hotels\" is ___.",
+      "options": [
+        "son dos hoteles",
+        "hay dos hoteles",
+        "hayn dos hoteles"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hay\" never changes, also not for several things."
+    },
+    {
+      "prompt": "El libro está ___ la mesa. (on)",
+      "options": [
+        "entre",
+        "en",
+        "a"
+      ],
+      "correct_index": 1,
+      "explanation": "\"On\" is \"en\" here."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "estar",
+  "title": "Estoy, estás, está",
+  "subtitle": "Where and how: the other \"to be\"",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "yo estoy, tú estás, él / ella / usted está, nosotros estamos, ellos / ellas / ustedes están.",
+      "examples": [
+        {
+          "target": "Estoy en casa.",
+          "known": "I am at home."
+        },
+        {
+          "target": "¿Cómo estás?",
+          "known": "How are you?"
+        }
+      ]
+    },
+    {
+      "heading": "Where, and how it is right now",
+      "body": "Use \"estar\" for the place of a person or thing, and for a state: tired, ill, open, cold.",
+      "examples": [
+        {
+          "target": "El baño está a la derecha.",
+          "known": "The bathroom is on the right."
+        },
+        {
+          "target": "Estamos cansados.",
+          "known": "We are tired."
+        }
+      ]
+    },
+    {
+      "heading": "Ser or estar?",
+      "body": "\"Ser\" says what something is, \"estar\" where it is or how it is at the moment.",
+      "examples": [
+        {
+          "target": "Ella es simpática.",
+          "known": "She is nice. (her character)"
+        },
+        {
+          "target": "Ella está contenta.",
+          "known": "She is happy. (now)"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "¿Dónde ___ el baño?",
+      "options": [
+        "es",
+        "son",
+        "está"
+      ],
+      "correct_index": 2,
+      "explanation": "A place takes \"estar\": está."
+    },
+    {
+      "prompt": "Yo ___ cansado hoy.",
+      "options": [
+        "soy",
+        "está",
+        "estoy"
+      ],
+      "correct_index": 2,
+      "explanation": "How you feel now takes \"estar\", and \"yo\" takes \"estoy\"."
+    },
+    {
+      "prompt": "Madrid ___ en España.",
+      "options": [
+        "es",
+        "están",
+        "está"
+      ],
+      "correct_index": 2,
+      "explanation": "Where a city is takes \"estar\": está."
+    },
+    {
+      "prompt": "Mi padre ___ médico.",
+      "options": [
+        "estás",
+        "es",
+        "está"
+      ],
+      "correct_index": 1,
+      "explanation": "A job takes \"ser\": es."
+    },
+    {
+      "prompt": "La puerta ___ abierta.",
+      "options": [
+        "están",
+        "es",
+        "está"
+      ],
+      "correct_index": 2,
+      "explanation": "Open or closed is a state: está."
+    },
+    {
+      "prompt": "Nosotros ___ en el parque.",
+      "options": [
+        "están",
+        "estamos",
+        "somos"
+      ],
+      "correct_index": 1,
+      "explanation": "A place takes \"estar\", and \"nosotros\" takes \"estamos\"."
+    },
+    {
+      "prompt": "¿Cómo ___ tú? — Muy bien.",
+      "options": [
+        "estás",
+        "está",
+        "eres"
+      ],
+      "correct_index": 0,
+      "explanation": "Asking how somebody is doing takes \"estar\": estás."
+    },
+    {
+      "prompt": "El libro ___ de Ana.",
+      "options": [
+        "es",
+        "está",
+        "están"
+      ],
+      "correct_index": 0,
+      "explanation": "Whose something is takes \"ser\": es."
+    },
+    {
+      "prompt": "Los niños ___ enfermos.",
+      "options": [
+        "son",
+        "está",
+        "están"
+      ],
+      "correct_index": 2,
+      "explanation": "Being ill is a state, and \"los niños\" are several: están."
+    },
+    {
+      "prompt": "Yo ___ de Colombia.",
+      "options": [
+        "soy",
+        "estoy",
+        "es"
+      ],
+      "correct_index": 0,
+      "explanation": "Where you come from takes \"ser\": soy."
+    },
+    {
+      "prompt": "La sopa ___ fría. Caliéntala, por favor.",
+      "options": [
+        "es",
+        "están",
+        "está"
+      ],
+      "correct_index": 2,
+      "explanation": "It is cold right now, a state: está."
+    },
+    {
+      "prompt": "Hoy ___ martes.",
+      "options": [
+        "está",
+        "es",
+        "son"
+      ],
+      "correct_index": 1,
+      "explanation": "Days take \"ser\": es."
+    },
+    {
+      "prompt": "Mis llaves ___ en la mesa.",
+      "options": [
+        "está",
+        "son",
+        "están"
+      ],
+      "correct_index": 2,
+      "explanation": "A place takes \"estar\", and keys are several: están."
+    },
+    {
+      "prompt": "Ella siempre ___ muy inteligente.",
+      "options": [
+        "está",
+        "es",
+        "son"
+      ],
+      "correct_index": 1,
+      "explanation": "What somebody is like in general takes \"ser\": es."
+    }
+  ]
+}

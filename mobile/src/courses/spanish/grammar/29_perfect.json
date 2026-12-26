@@ -1,0 +1,194 @@
+{
+  "id": "perfect",
+  "title": "He comido",
+  "subtitle": "Have done",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Haber and -do",
+      "body": "he, has, ha, hemos, han, and then -ado for -ar verbs, -ido for -er and -ir verbs.",
+      "examples": [
+        {
+          "target": "He trabajado mucho.",
+          "known": "I have worked a lot."
+        },
+        {
+          "target": "¿Has comido?",
+          "known": "Have you eaten?"
+        }
+      ]
+    },
+    {
+      "heading": "Irregular ones",
+      "body": "hacer – hecho, decir – dicho, ver – visto, escribir – escrito, poner – puesto, abrir – abierto, volver – vuelto, romper – roto, morir – muerto.",
+      "examples": [
+        {
+          "target": "He visto esa película.",
+          "known": "I have seen that film."
+        }
+      ]
+    },
+    {
+      "heading": "Nothing in between",
+      "body": "\"No\" and the pronoun go in front of \"he\". The -do word never changes.",
+      "examples": [
+        {
+          "target": "No la he visto.",
+          "known": "I haven't seen her."
+        }
+      ]
+    },
+    {
+      "heading": "In Latin America",
+      "body": "For something just finished most people simply use the past: \"Ya comí\". The perfect is for \"ever\", \"never\" and \"so far\".",
+      "examples": [
+        {
+          "target": "Nunca he estado en Chile.",
+          "known": "I have never been to Chile."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Nunca ___ estado en Perú. (I have)",
+      "options": [
+        "he",
+        "ha",
+        "tengo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Have\" as a helper is \"haber\", and \"yo\" takes \"he\"."
+    },
+    {
+      "prompt": "¿Alguna vez has ___ sushi?",
+      "options": [
+        "comer",
+        "comido",
+        "comiendo"
+      ],
+      "correct_index": 1,
+      "explanation": "-er verbs take -ido."
+    },
+    {
+      "prompt": "Ella ha ___ tres libros este año.",
+      "options": [
+        "escrito",
+        "escribido",
+        "escribiendo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Escribir\" is irregular: escrito."
+    },
+    {
+      "prompt": "Nosotros ___ trabajado mucho hoy.",
+      "options": [
+        "habemos",
+        "hemos",
+        "tenemos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Haber\" is \"hemos\" with \"we\"."
+    },
+    {
+      "prompt": "No he ___ esa película.",
+      "options": [
+        "veído",
+        "visto",
+        "vido"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ver\" is irregular: visto."
+    },
+    {
+      "prompt": "¿Qué has ___ hoy? (done)",
+      "options": [
+        "hacido",
+        "hecho",
+        "haciendo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hacer\" is irregular: hecho."
+    },
+    {
+      "prompt": "Ellos no ___ llegado todavía.",
+      "options": [
+        "son",
+        "han",
+        "hay"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Haber\" is \"han\" with \"they\"."
+    },
+    {
+      "prompt": "\"I haven't seen her\" is ___.",
+      "options": [
+        "no la he visto",
+        "no he la visto",
+        "la no he visto"
+      ],
+      "correct_index": 0,
+      "explanation": "First \"no\", then the pronoun, then \"he visto\" together."
+    },
+    {
+      "prompt": "Ana ha ___ la ventana.",
+      "options": [
+        "abrido",
+        "abierto",
+        "abierta"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Abrir\" is irregular, and after \"haber\" the word never changes."
+    },
+    {
+      "prompt": "Mis hermanas han ___ a Chile.",
+      "options": [
+        "viajando",
+        "viajado",
+        "viajadas"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"haber\" the -do word never changes."
+    },
+    {
+      "prompt": "¿Quién ha ___ el vaso?",
+      "options": [
+        "rompido",
+        "roto",
+        "rompiendo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Romper\" is irregular: roto."
+    },
+    {
+      "prompt": "Nunca te he ___ una mentira.",
+      "options": [
+        "decido",
+        "dicho",
+        "diciendo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Decir\" is irregular: dicho."
+    },
+    {
+      "prompt": "¿Tú ___ estado en Cuba?",
+      "options": [
+        "ha",
+        "has",
+        "eres"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Haber\" is \"has\" with \"tú\"."
+    },
+    {
+      "prompt": "Hasta ahora no ___ tenido problemas. (we have)",
+      "options": [
+        "han",
+        "hemos",
+        "estamos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Haber\" is \"hemos\" with \"we\"."
+    }
+  ]
+}

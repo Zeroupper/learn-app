@@ -1,0 +1,220 @@
+{
+  "id": "connectors",
+  "title": "Sin embargo, por eso",
+  "subtitle": "Joining your thoughts",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "But",
+      "body": "\"Pero\" adds something, \"sino\" corrects a \"no\": not this but that.",
+      "examples": [
+        {
+          "target": "Es caro, pero bueno.",
+          "known": "It is expensive but good."
+        },
+        {
+          "target": "No es rojo, sino azul.",
+          "known": "It is not red but blue."
+        }
+      ]
+    },
+    {
+      "heading": "Although, however, in spite of",
+      "body": "",
+      "examples": [
+        {
+          "target": "Aunque llueve, salimos.",
+          "known": "Although it is raining, we are going out."
+        },
+        {
+          "target": "Es tarde. Sin embargo, no estoy cansado.",
+          "known": "It is late. However, I am not tired."
+        },
+        {
+          "target": "A pesar del frío, nadamos.",
+          "known": "In spite of the cold, we swam."
+        }
+      ]
+    },
+    {
+      "heading": "Because and so",
+      "body": "porque and ya que (since) give the reason, \"a causa de\" stands before a noun, \"por eso\" and \"así que\" give the result.",
+      "examples": [
+        {
+          "target": "Estaba enfermo, así que no fui.",
+          "known": "I was ill, so I didn't go."
+        }
+      ]
+    },
+    {
+      "heading": "Both, neither, either",
+      "body": "",
+      "examples": [
+        {
+          "target": "Ni Ana ni Luis vinieron.",
+          "known": "Neither Ana nor Luis came."
+        },
+        {
+          "target": "O vienes o te quedas.",
+          "known": "Either you come or you stay."
+        }
+      ]
+    },
+    {
+      "heading": "Y and o change",
+      "body": "\"Y\" is \"e\" before an i sound, \"o\" is \"u\" before an o sound.",
+      "examples": [
+        {
+          "target": "padres e hijos",
+          "known": "parents and children"
+        },
+        {
+          "target": "siete u ocho",
+          "known": "seven or eight"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "No es médico, ___ maestro.",
+      "options": [
+        "sino",
+        "pero",
+        "aunque"
+      ],
+      "correct_index": 0,
+      "explanation": "You correct a \"no\": sino."
+    },
+    {
+      "prompt": "El hotel es pequeño, ___ muy cómodo.",
+      "options": [
+        "porque",
+        "pero",
+        "sino"
+      ],
+      "correct_index": 1,
+      "explanation": "You add something and correct nothing: pero."
+    },
+    {
+      "prompt": "___ llueve, vamos a salir. (although)",
+      "options": [
+        "Porque",
+        "Sin embargo",
+        "Aunque"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Although\" is \"aunque\"."
+    },
+    {
+      "prompt": "Estoy enfermo, ___ no voy a trabajar. (so)",
+      "options": [
+        "aunque",
+        "porque",
+        "así que"
+      ],
+      "correct_index": 2,
+      "explanation": "The result: así que."
+    },
+    {
+      "prompt": "No fui a la fiesta ___ estaba cansado.",
+      "options": [
+        "porque",
+        "por eso",
+        "sino"
+      ],
+      "correct_index": 0,
+      "explanation": "The reason: porque."
+    },
+    {
+      "prompt": "El vuelo llegó tarde ___ la tormenta.",
+      "options": [
+        "así que",
+        "porque",
+        "a causa de"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a noun it is \"a causa de\"; \"porque\" needs a verb."
+    },
+    {
+      "prompt": "Es difícil. ___, me gusta. (however)",
+      "options": [
+        "Aunque",
+        "Sin embargo",
+        "Sino"
+      ],
+      "correct_index": 1,
+      "explanation": "On its own at the start of a sentence: sin embargo."
+    },
+    {
+      "prompt": "No tengo ___ tiempo ni dinero.",
+      "options": [
+        "y",
+        "o",
+        "ni"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Neither ... nor\" is \"ni ... ni\"."
+    },
+    {
+      "prompt": "Hablo español ___ inglés.",
+      "options": [
+        "e",
+        "u",
+        "y"
+      ],
+      "correct_index": 0,
+      "explanation": "Before an i sound \"y\" becomes \"e\"."
+    },
+    {
+      "prompt": "¿Son siete ___ ocho?",
+      "options": [
+        "u",
+        "o",
+        "e"
+      ],
+      "correct_index": 0,
+      "explanation": "Before an o sound \"o\" becomes \"u\"."
+    },
+    {
+      "prompt": "___ la lluvia, jugamos al fútbol. (in spite of)",
+      "options": [
+        "Sin embargo",
+        "Aunque",
+        "A pesar de"
+      ],
+      "correct_index": 2,
+      "explanation": "Before a noun it is \"a pesar de\"; \"aunque\" needs a verb."
+    },
+    {
+      "prompt": "Perdí el autobús. ___ llegué tarde. (that is why)",
+      "options": [
+        "Por eso",
+        "Porque",
+        "Aunque"
+      ],
+      "correct_index": 0,
+      "explanation": "The result: por eso."
+    },
+    {
+      "prompt": "No quiero carne, ___ pescado. (but fish instead)",
+      "options": [
+        "aunque",
+        "sino",
+        "pero"
+      ],
+      "correct_index": 1,
+      "explanation": "You correct a \"no\": sino."
+    },
+    {
+      "prompt": "___ me llamas o te llamo yo.",
+      "options": [
+        "O",
+        "Ni",
+        "Y"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Either ... or\" is \"o ... o\"."
+    }
+  ]
+}

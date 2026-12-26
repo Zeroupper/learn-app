@@ -124,12 +124,12 @@ pip install mobi beautifulsoup4 wordfreq
 python tool/build_vocab.py --mobi "path/to/Hungarian-English Wiktionary dictionary.mobi"
 ```
 
-The Danish course is written by hand in `tool/da/`. Genders and word forms come
+The Danish and Spanish courses are written by hand in `tool/da/` and `tool/es/`. Genders and word forms come
 from the [Danish Wiktionary extract](https://kaikki.org/dictionary/Danish/).
 
 ```bash
 uv run --with wordfreq tool/da/build_vocab.py kaikki.org-dictionary-Danish.jsonl
-python tool/da/build_lessons.py
+python tool/build_lessons.py da danish
 ```
 
 ## License

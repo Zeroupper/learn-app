@@ -1,0 +1,202 @@
+{
+  "id": "ser",
+  "title": "Soy, eres, es",
+  "subtitle": "Who you are: the verb \"ser\"",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The persons",
+      "body": "yo (I), tú (you, a friend), usted (you, polite), él (he), ella (she), nosotros (we), ustedes (you, several people), ellos and ellas (they).",
+      "examples": [
+        {
+          "target": "Yo soy Ana.",
+          "known": "I am Ana."
+        },
+        {
+          "target": "Ustedes son amigos.",
+          "known": "You are friends."
+        }
+      ]
+    },
+    {
+      "heading": "The forms of \"ser\"",
+      "body": "yo soy, tú eres, él / ella / usted es, nosotros somos, ellos / ellas / ustedes son.",
+      "examples": [
+        {
+          "target": "Eres muy amable.",
+          "known": "You are very kind."
+        },
+        {
+          "target": "Somos de Chile.",
+          "known": "We are from Chile."
+        }
+      ]
+    },
+    {
+      "heading": "When to use it",
+      "body": "\"Ser\" is for what something is: name, job, origin, character, the time and the date.",
+      "examples": [
+        {
+          "target": "Es la una.",
+          "known": "It is one o'clock."
+        },
+        {
+          "target": "Son las tres.",
+          "known": "It is three o'clock."
+        }
+      ]
+    },
+    {
+      "heading": "You can leave out the person",
+      "body": "The verb already shows who it is, so \"yo\" and \"tú\" are usually left out.",
+      "examples": [
+        {
+          "target": "Soy estudiante.",
+          "known": "I am a student."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ de Canadá.",
+      "options": [
+        "eres",
+        "es",
+        "soy"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yo\" takes \"soy\"."
+    },
+    {
+      "prompt": "Tú ___ mi mejor amigo.",
+      "options": [
+        "eres",
+        "es",
+        "soy"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tú\" takes \"eres\"."
+    },
+    {
+      "prompt": "Ella ___ médica.",
+      "options": [
+        "es",
+        "eres",
+        "son"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ella\" takes \"es\"."
+    },
+    {
+      "prompt": "Nosotros ___ estudiantes.",
+      "options": [
+        "soy",
+        "son",
+        "somos"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nosotros\" takes \"somos\"."
+    },
+    {
+      "prompt": "Ellos ___ mis padres.",
+      "options": [
+        "somos",
+        "son",
+        "es"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ellos\" takes \"son\"."
+    },
+    {
+      "prompt": "Usted ___ muy amable.",
+      "options": [
+        "eres",
+        "son",
+        "es"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Usted\" means \"you\" but takes the form of he and she: es."
+    },
+    {
+      "prompt": "___ las cinco.",
+      "options": [
+        "Es",
+        "Somos",
+        "Son"
+      ],
+      "correct_index": 2,
+      "explanation": "From two o'clock on, the hours are plural: son las cinco."
+    },
+    {
+      "prompt": "___ la una.",
+      "options": [
+        "Son",
+        "Es",
+        "Eres"
+      ],
+      "correct_index": 1,
+      "explanation": "One o'clock is singular: es la una."
+    },
+    {
+      "prompt": "Hoy ___ lunes.",
+      "options": [
+        "son",
+        "eres",
+        "es"
+      ],
+      "correct_index": 2,
+      "explanation": "A day is one thing: es lunes."
+    },
+    {
+      "prompt": "Carlos y yo ___ hermanos.",
+      "options": [
+        "somos",
+        "son",
+        "soy"
+      ],
+      "correct_index": 0,
+      "explanation": "Carlos and I together are \"we\": somos."
+    },
+    {
+      "prompt": "Ana y Luis ___ de Perú.",
+      "options": [
+        "es",
+        "somos",
+        "son"
+      ],
+      "correct_index": 2,
+      "explanation": "Ana and Luis together are \"they\": son."
+    },
+    {
+      "prompt": "¿De dónde ___ tú?",
+      "options": [
+        "es",
+        "eres",
+        "soy"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tú\" takes \"eres\"."
+    },
+    {
+      "prompt": "Los zapatos ___ negros.",
+      "options": [
+        "somos",
+        "es",
+        "son"
+      ],
+      "correct_index": 2,
+      "explanation": "Several shoes: son."
+    },
+    {
+      "prompt": "¿Ustedes ___ de España?",
+      "options": [
+        "eres",
+        "son",
+        "es"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ustedes\" takes the same form as \"they\": son."
+    }
+  ]
+}

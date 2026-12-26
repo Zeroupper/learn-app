@@ -1,0 +1,202 @@
+{
+  "id": "direct_object",
+  "title": "Lo, la, los, las",
+  "subtitle": "Him, her, it, them",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The forms",
+      "body": "me (me), te (you), lo (him, it), la (her, it), nos (us), los, las (them).",
+      "examples": [
+        {
+          "target": "¿El libro? Lo tengo.",
+          "known": "The book? I have it."
+        },
+        {
+          "target": "¿Las llaves? No las veo.",
+          "known": "The keys? I don't see them."
+        }
+      ]
+    },
+    {
+      "heading": "In front of the verb",
+      "body": "",
+      "examples": [
+        {
+          "target": "La conozco.",
+          "known": "I know her."
+        },
+        {
+          "target": "No te entiendo.",
+          "known": "I don't understand you."
+        }
+      ]
+    },
+    {
+      "heading": "After an infinitive",
+      "body": "It may also hang on to the end. Both are right.",
+      "examples": [
+        {
+          "target": "Quiero comprarlo. / Lo quiero comprar.",
+          "known": "I want to buy it."
+        }
+      ]
+    },
+    {
+      "heading": "\"A\" in front of people",
+      "body": "When the object is a person, Spanish puts \"a\" before it.",
+      "examples": [
+        {
+          "target": "Veo a María.",
+          "known": "I see María."
+        },
+        {
+          "target": "Busco a mi hermano.",
+          "known": "I am looking for my brother."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "¿Tienes el boleto? — Sí, ___ tengo.",
+      "options": [
+        "le",
+        "lo",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"El boleto\" is masculine: lo."
+    },
+    {
+      "prompt": "¿Dónde está la leche? — No ___ veo.",
+      "options": [
+        "le",
+        "lo",
+        "la"
+      ],
+      "correct_index": 2,
+      "explanation": "\"La leche\" is feminine: la."
+    },
+    {
+      "prompt": "¿Compras los tomates? — Sí, ___ compro.",
+      "options": [
+        "los",
+        "las",
+        "lo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Los tomates\" is masculine plural: los."
+    },
+    {
+      "prompt": "¿Conoces a mis hermanas? — No, no ___ conozco.",
+      "options": [
+        "las",
+        "la",
+        "los"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mis hermanas\" is feminine plural: las."
+    },
+    {
+      "prompt": "Ana, no ___ entiendo. (you)",
+      "options": [
+        "tú",
+        "ti",
+        "te"
+      ],
+      "correct_index": 2,
+      "explanation": "\"You\" as the object is \"te\"."
+    },
+    {
+      "prompt": "¿___ ayudas, por favor? (me)",
+      "options": [
+        "Mi",
+        "Me",
+        "Yo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Me\" as the object is \"me\"."
+    },
+    {
+      "prompt": "Veo ___ Pedro en la calle.",
+      "options": [
+        "a",
+        "en",
+        "de"
+      ],
+      "correct_index": 0,
+      "explanation": "A person as the object takes \"a\"."
+    },
+    {
+      "prompt": "\"I have it\" (el libro) is ___.",
+      "options": [
+        "lo tener",
+        "tengo lo",
+        "lo tengo"
+      ],
+      "correct_index": 2,
+      "explanation": "The pronoun goes in front of the verb with its ending."
+    },
+    {
+      "prompt": "Quiero ___. (buy it, el carro)",
+      "options": [
+        "comprarla",
+        "lo comprar",
+        "comprarlo"
+      ],
+      "correct_index": 2,
+      "explanation": "At the end of the infinitive, and \"carro\" is masculine."
+    },
+    {
+      "prompt": "\"I don't see her\" is ___.",
+      "options": [
+        "no la veo",
+        "no veo la",
+        "la no veo"
+      ],
+      "correct_index": 0,
+      "explanation": "First \"no\", then the pronoun, then the verb."
+    },
+    {
+      "prompt": "Nuestros padres ___ llaman los domingos. (us)",
+      "options": [
+        "se",
+        "nos",
+        "nosotros"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Us\" is \"nos\"."
+    },
+    {
+      "prompt": "¿Las flores? Voy a ___. (buy them)",
+      "options": [
+        "comprarlas",
+        "las comprar",
+        "comprarlos"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Las flores\" is feminine plural, at the end of the infinitive."
+    },
+    {
+      "prompt": "Busco ___ mi perro. ¡Es de la familia!",
+      "options": [
+        "a",
+        "en",
+        "de"
+      ],
+      "correct_index": 0,
+      "explanation": "A pet you love is treated like a person: a mi perro."
+    },
+    {
+      "prompt": "¿La película? Ya ___ vi.",
+      "options": [
+        "la",
+        "le",
+        "lo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"La película\" is feminine: la."
+    }
+  ]
+}

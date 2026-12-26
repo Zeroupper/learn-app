@@ -1,0 +1,202 @@
+{
+  "id": "negation",
+  "title": "No, nunca, nada",
+  "subtitle": "Saying no",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Just put \"no\" before the verb",
+      "body": "There is no \"don't\" or \"doesn't\".",
+      "examples": [
+        {
+          "target": "No hablo francés.",
+          "known": "I don't speak French."
+        },
+        {
+          "target": "Ella no come carne.",
+          "known": "She doesn't eat meat."
+        }
+      ]
+    },
+    {
+      "heading": "Answering",
+      "body": "The first \"no\" answers, the second one belongs to the verb.",
+      "examples": [
+        {
+          "target": "No, no tengo tiempo.",
+          "known": "No, I don't have time."
+        }
+      ]
+    },
+    {
+      "heading": "Two negatives are right",
+      "body": "\"Nada\" (nothing), \"nadie\" (nobody) and \"nunca\" (never) after the verb still need \"no\" in front of it.",
+      "examples": [
+        {
+          "target": "No quiero nada.",
+          "known": "I don't want anything."
+        },
+        {
+          "target": "No conozco a nadie.",
+          "known": "I don't know anybody."
+        }
+      ]
+    },
+    {
+      "heading": "In front of the verb",
+      "body": "Then \"no\" disappears.",
+      "examples": [
+        {
+          "target": "Nunca bebo café.",
+          "known": "I never drink coffee."
+        },
+        {
+          "target": "Nadie sabe.",
+          "known": "Nobody knows."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ carne.",
+      "options": [
+        "no como",
+        "como no",
+        "no comer"
+      ],
+      "correct_index": 0,
+      "explanation": "\"No\" goes in front of the verb."
+    },
+    {
+      "prompt": "\"She doesn't work\" is ___.",
+      "options": [
+        "ella no trabaja",
+        "ella trabaja no",
+        "ella no hace trabajar"
+      ],
+      "correct_index": 0,
+      "explanation": "No word for \"does\": just \"no\" and the verb."
+    },
+    {
+      "prompt": "No quiero ___. (anything)",
+      "options": [
+        "alguien",
+        "nada",
+        "algo"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"no\", \"anything\" is \"nada\"."
+    },
+    {
+      "prompt": "No hay ___ en casa. (anybody)",
+      "options": [
+        "algo",
+        "alguien",
+        "nadie"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"no\", \"anybody\" is \"nadie\"."
+    },
+    {
+      "prompt": "___ llego tarde. (never)",
+      "options": [
+        "Nada",
+        "Nunca",
+        "Nadie"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Never\" is \"nunca\"; in front of the verb it needs no \"no\"."
+    },
+    {
+      "prompt": "___ sabe la respuesta. (nobody)",
+      "options": [
+        "Nadie",
+        "Nada",
+        "Nunca"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Nobody\" is \"nadie\"."
+    },
+    {
+      "prompt": "¿Tienes hermanos? — No, ___ hermanos.",
+      "options": [
+        "tengo no",
+        "tengo",
+        "no tengo"
+      ],
+      "correct_index": 2,
+      "explanation": "The first \"no\" answers, the verb needs its own."
+    },
+    {
+      "prompt": "No bebo café ___. (ever)",
+      "options": [
+        "nadie",
+        "siempre",
+        "nunca"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"no\", \"ever\" is \"nunca\"."
+    },
+    {
+      "prompt": "Yo no hablo chino y ella ___.",
+      "options": [
+        "nada",
+        "también",
+        "tampoco"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Not either\" is \"tampoco\"; \"también\" is only for positive sentences."
+    },
+    {
+      "prompt": "No ___ frío.",
+      "options": [
+        "tener",
+        "tiene que",
+        "tengo"
+      ],
+      "correct_index": 2,
+      "explanation": "The verb keeps its normal form after \"no\": no tengo."
+    },
+    {
+      "prompt": "___ en la caja.",
+      "options": [
+        "No hay nada",
+        "No nada hay",
+        "Hay no nada"
+      ],
+      "correct_index": 0,
+      "explanation": "\"No\" comes before the verb, \"nada\" after it."
+    },
+    {
+      "prompt": "\"I don't understand\" is ___.",
+      "options": [
+        "no entiendo",
+        "entiendo no",
+        "no hago entender"
+      ],
+      "correct_index": 0,
+      "explanation": "No word for \"do\": just \"no\" and the verb."
+    },
+    {
+      "prompt": "Ella ___ en casa.",
+      "options": [
+        "no está",
+        "no es",
+        "está no"
+      ],
+      "correct_index": 0,
+      "explanation": "\"No\" goes before the verb, and a place takes \"estar\"."
+    },
+    {
+      "prompt": "No conozco a ___ aquí. (anybody)",
+      "options": [
+        "nadie",
+        "nada",
+        "alguien"
+      ],
+      "correct_index": 0,
+      "explanation": "A person is \"nadie\"; \"nada\" is for things."
+    }
+  ]
+}

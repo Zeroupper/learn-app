@@ -1,0 +1,196 @@
+{
+  "id": "stem_change",
+  "title": "Quiero, puedo, pido",
+  "subtitle": "Verbs that change in the middle",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Three changes",
+      "body": "In the present the vowel before the ending changes: e to ie, o to ue, or e to i.",
+      "examples": [
+        {
+          "target": "querer: quiero, quieres, quiere, queremos, quieren",
+          "known": "to want"
+        },
+        {
+          "target": "poder: puedo, puedes, puede, podemos, pueden",
+          "known": "to be able to"
+        },
+        {
+          "target": "pedir: pido, pides, pide, pedimos, piden",
+          "known": "to ask for"
+        }
+      ]
+    },
+    {
+      "heading": "Not with \"nosotros\"",
+      "body": "\"We\" keeps the vowel of the infinitive.",
+      "examples": [
+        {
+          "target": "Queremos comer.",
+          "known": "We want to eat."
+        },
+        {
+          "target": "Podemos esperar.",
+          "known": "We can wait."
+        }
+      ]
+    },
+    {
+      "heading": "More of them",
+      "body": "e – ie: pensar, empezar, cerrar, entender, preferir. o – ue: dormir, volver, encontrar, costar. e – i: servir, repetir. \"Jugar\" is the only one with u – ue.",
+      "examples": [
+        {
+          "target": "La clase empieza a las nueve.",
+          "known": "The class starts at nine."
+        },
+        {
+          "target": "Juego al tenis.",
+          "known": "I play tennis."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ un café.",
+      "options": [
+        "quiere",
+        "quiero",
+        "quero"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Querer\" changes e to ie, and \"yo\" ends in -o: quiero."
+    },
+    {
+      "prompt": "¿___ ayudarme? (you, a friend)",
+      "options": [
+        "Puede",
+        "Podes",
+        "Puedes"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Poder\" changes o to ue, and \"tú\" ends in -es: puedes."
+    },
+    {
+      "prompt": "Nosotros ___ salir ahora.",
+      "options": [
+        "pueden",
+        "podemos",
+        "puedemos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nosotros\" keeps the vowel of the infinitive: podemos."
+    },
+    {
+      "prompt": "La película ___ a las ocho.",
+      "options": [
+        "empiezan",
+        "empeza",
+        "empieza"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Empezar\" changes e to ie: empieza."
+    },
+    {
+      "prompt": "Ella ___ ocho horas.",
+      "options": [
+        "dorme",
+        "duermen",
+        "duerme"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Dormir\" changes o to ue: duerme."
+    },
+    {
+      "prompt": "Yo siempre ___ sopa.",
+      "options": [
+        "pido",
+        "pedo",
+        "piedo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Pedir\" changes e to i, not to ie: pido."
+    },
+    {
+      "prompt": "¿Cuánto ___ los zapatos?",
+      "options": [
+        "cuestan",
+        "costan",
+        "cuesta"
+      ],
+      "correct_index": 0,
+      "explanation": "Several shoes, and \"costar\" changes o to ue: cuestan."
+    },
+    {
+      "prompt": "Nosotros ___ el español.",
+      "options": [
+        "entienden",
+        "entendemos",
+        "entiendemos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Nosotros\" keeps the vowel of the infinitive: entendemos."
+    },
+    {
+      "prompt": "Los niños ___ en el parque.",
+      "options": [
+        "jugan",
+        "juegan",
+        "juega"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Jugar\" changes u to ue: juegan."
+    },
+    {
+      "prompt": "Ellos ___ mañana.",
+      "options": [
+        "vuelven",
+        "volven",
+        "vuelve"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Volver\" changes o to ue: vuelven."
+    },
+    {
+      "prompt": "¿Qué ___ tú, té o café?",
+      "options": [
+        "prefiere",
+        "prefieres",
+        "preferes"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Preferir\" changes e to ie: prefieres."
+    },
+    {
+      "prompt": "El mesero ___ la comida.",
+      "options": [
+        "sirve",
+        "serve",
+        "sierve"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Servir\" changes e to i, not to ie: sirve."
+    },
+    {
+      "prompt": "Yo no ___ mis llaves.",
+      "options": [
+        "encontro",
+        "encuentro",
+        "encuentra"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Encontrar\" changes o to ue, and \"yo\" ends in -o: encuentro."
+    },
+    {
+      "prompt": "Nosotros ___ la puerta.",
+      "options": [
+        "cerramos",
+        "cierramos",
+        "cierran"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Nosotros\" keeps the vowel of the infinitive: cerramos."
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "id": "going_to",
+  "title": "Voy a comer",
+  "subtitle": "Going, and what you are going to do",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "The verb \"ir\"",
+      "body": "yo voy, tú vas, él / ella / usted va, nosotros vamos, ellos / ellas / ustedes van.",
+      "examples": [
+        {
+          "target": "Voy a la escuela.",
+          "known": "I am going to school."
+        },
+        {
+          "target": "¿Adónde vas?",
+          "known": "Where are you going?"
+        }
+      ]
+    },
+    {
+      "heading": "A + el = al",
+      "body": "\"A\" and \"el\" melt into \"al\". In the same way \"de\" and \"el\" become \"del\".",
+      "examples": [
+        {
+          "target": "Vamos al cine.",
+          "known": "We are going to the cinema."
+        },
+        {
+          "target": "Vengo del trabajo.",
+          "known": "I am coming from work."
+        }
+      ]
+    },
+    {
+      "heading": "The easy future",
+      "body": "\"Ir a\" and the infinitive is \"going to\".",
+      "examples": [
+        {
+          "target": "Voy a cocinar.",
+          "known": "I am going to cook."
+        },
+        {
+          "target": "Va a llover.",
+          "known": "It is going to rain."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ al supermercado.",
+      "options": [
+        "va",
+        "voy",
+        "ir"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Yo\" takes \"voy\"."
+    },
+    {
+      "prompt": "Nosotros ___ a la playa.",
+      "options": [
+        "van",
+        "vas",
+        "vamos"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Nosotros\" takes \"vamos\"."
+    },
+    {
+      "prompt": "Ella va ___ cine.",
+      "options": [
+        "a el",
+        "a la",
+        "al"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Cine\" is masculine, and \"a\" and \"el\" melt into \"al\"."
+    },
+    {
+      "prompt": "Voy ___ playa.",
+      "options": [
+        "a la",
+        "al",
+        "a"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Playa\" is feminine: a la. Only \"a el\" melts."
+    },
+    {
+      "prompt": "Mañana voy a ___ la casa.",
+      "options": [
+        "limpiar",
+        "limpia",
+        "limpio"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"ir a\" the verb is an infinitive."
+    },
+    {
+      "prompt": "¿Qué ___ a hacer tú?",
+      "options": [
+        "va",
+        "vas",
+        "voy"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tú\" takes \"vas\"."
+    },
+    {
+      "prompt": "Ellos van ___ comprar un carro.",
+      "options": [
+        "que",
+        "de",
+        "a"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Going to\" is \"ir a\"."
+    },
+    {
+      "prompt": "Vengo ___ trabajo.",
+      "options": [
+        "de el",
+        "del",
+        "de la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Trabajo\" is masculine, and \"de\" and \"el\" melt into \"del\"."
+    },
+    {
+      "prompt": "\"It is going to rain\" is ___.",
+      "options": [
+        "va a llover",
+        "va llover",
+        "va a llueve"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ir\", then \"a\", then the infinitive."
+    },
+    {
+      "prompt": "¿Ustedes ___ a la fiesta?",
+      "options": [
+        "vas",
+        "va",
+        "van"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ustedes\" takes \"van\"."
+    },
+    {
+      "prompt": "Mi madre ___ al médico.",
+      "options": [
+        "vas",
+        "voy",
+        "va"
+      ],
+      "correct_index": 2,
+      "explanation": "My mother is she: va."
+    },
+    {
+      "prompt": "La oficina está cerca ___ parque.",
+      "options": [
+        "del",
+        "de el",
+        "de la"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Parque\" is masculine, and \"de\" and \"el\" melt into \"del\"."
+    },
+    {
+      "prompt": "Mis amigos y yo ___ a viajar.",
+      "options": [
+        "vamos",
+        "voy",
+        "van"
+      ],
+      "correct_index": 0,
+      "explanation": "My friends and I are \"we\": vamos."
+    },
+    {
+      "prompt": "Hoy no voy ___ trabajar.",
+      "options": [
+        "a",
+        "al",
+        "de"
+      ],
+      "correct_index": 0,
+      "explanation": "The \"a\" stays also with \"no\"; \"al\" is only for nouns with \"el\"."
+    }
+  ]
+}

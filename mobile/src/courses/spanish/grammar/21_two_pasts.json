@@ -1,0 +1,178 @@
+{
+  "id": "two_pasts",
+  "title": "Comía cuando llegaste",
+  "subtitle": "Which past?",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "A film and a photo",
+      "body": "The imperfect is the film running in the background, the preterite is the click of the camera.",
+      "examples": [
+        {
+          "target": "Dormía cuando sonó el teléfono.",
+          "known": "I was sleeping when the phone rang."
+        },
+        {
+          "target": "Llovía y entramos en un café.",
+          "known": "It was raining and we went into a café."
+        }
+      ]
+    },
+    {
+      "heading": "Words that help",
+      "body": "Preterite: ayer, anoche, de repente, una vez, el lunes pasado. Imperfect: siempre, antes, todos los días, mientras, de niño.",
+      "examples": [
+        {
+          "target": "De repente empezó a llover.",
+          "known": "Suddenly it started to rain."
+        },
+        {
+          "target": "Todos los días caminaba al trabajo.",
+          "known": "Every day I used to walk to work."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo dormía cuando de repente ___ el teléfono.",
+      "options": [
+        "sonó",
+        "suena",
+        "sonaba"
+      ],
+      "correct_index": 0,
+      "explanation": "The ring interrupts the sleep: preterite."
+    },
+    {
+      "prompt": "Cuando llegué, ellos ___. (were eating)",
+      "options": [
+        "comían",
+        "comen",
+        "comieron"
+      ],
+      "correct_index": 0,
+      "explanation": "It was going on when I arrived: imperfect."
+    },
+    {
+      "prompt": "De repente ___ un ruido fuerte. (we heard)",
+      "options": [
+        "oímos",
+        "oyen",
+        "oíamos"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Suddenly\" is one moment: preterite."
+    },
+    {
+      "prompt": "Todos los veranos mi familia ___ a la costa. (used to go)",
+      "options": [
+        "fue",
+        "va",
+        "iba"
+      ],
+      "correct_index": 2,
+      "explanation": "A habit: imperfect."
+    },
+    {
+      "prompt": "Ayer ___ un correo de Ana. (I received)",
+      "options": [
+        "recibo",
+        "recibía",
+        "recibí"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Yesterday\" and once: preterite."
+    },
+    {
+      "prompt": "Mientras yo ___, él leía. (was cooking)",
+      "options": [
+        "cocino",
+        "cocinaba",
+        "cociné"
+      ],
+      "correct_index": 1,
+      "explanation": "Two things going on side by side: imperfect."
+    },
+    {
+      "prompt": "___ sol y los niños jugaban cuando llegamos. (It was sunny)",
+      "options": [
+        "Hará",
+        "Hacía",
+        "Hace"
+      ],
+      "correct_index": 1,
+      "explanation": "The background of a story: imperfect."
+    },
+    {
+      "prompt": "Anoche Juan ___ a las once y no volvió. (went out)",
+      "options": [
+        "salió",
+        "salía",
+        "sale"
+      ],
+      "correct_index": 0,
+      "explanation": "One finished event last night: preterite."
+    },
+    {
+      "prompt": "Mi primer carro ___ rojo. (was)",
+      "options": [
+        "es",
+        "era",
+        "eras"
+      ],
+      "correct_index": 1,
+      "explanation": "A description in the past: imperfect."
+    },
+    {
+      "prompt": "Una vez ___ a un actor famoso. (I saw)",
+      "options": [
+        "vi",
+        "veía",
+        "veo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Once\" is a single event: preterite."
+    },
+    {
+      "prompt": "Yo ___ en el parque cuando te vi. (was walking)",
+      "options": [
+        "caminé",
+        "camino",
+        "caminaba"
+      ],
+      "correct_index": 2,
+      "explanation": "It was going on when I saw you: imperfect."
+    },
+    {
+      "prompt": "De repente, a las ocho en punto, ___ a llover y corrimos a casa.",
+      "options": [
+        "empezaba",
+        "empezará",
+        "empezó"
+      ],
+      "correct_index": 2,
+      "explanation": "It started at one exact moment: preterite."
+    },
+    {
+      "prompt": "Cuando yo ___ joven, no había internet. (was)",
+      "options": [
+        "soy",
+        "fui",
+        "era"
+      ],
+      "correct_index": 2,
+      "explanation": "A background situation: imperfect."
+    },
+    {
+      "prompt": "El lunes pasado mi hermana ___ un bebé. (gave birth to)",
+      "options": [
+        "tenía",
+        "tiene",
+        "tuvo"
+      ],
+      "correct_index": 2,
+      "explanation": "A birth is one event with a date: preterite."
+    }
+  ]
+}

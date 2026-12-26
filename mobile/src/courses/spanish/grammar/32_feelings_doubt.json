@@ -1,0 +1,192 @@
+{
+  "id": "feelings_doubt",
+  "title": "No creo que sea",
+  "subtitle": "Feelings, doubts, opinions",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Feelings",
+      "body": "Being glad, sorry, or surprised that something is so takes the subjunctive.",
+      "examples": [
+        {
+          "target": "Me alegra que estés aquí.",
+          "known": "I am glad that you are here."
+        },
+        {
+          "target": "Siento que no puedas venir.",
+          "known": "I am sorry that you can't come."
+        }
+      ]
+    },
+    {
+      "heading": "Doubts",
+      "body": "If you doubt or deny it, use the subjunctive. If you believe it, use the normal form.",
+      "examples": [
+        {
+          "target": "No creo que venga.",
+          "known": "I don't think he is coming."
+        },
+        {
+          "target": "Creo que viene.",
+          "known": "I think he is coming."
+        }
+      ]
+    },
+    {
+      "heading": "\"It is ... that\"",
+      "body": "Es importante, es posible, es mejor and es una lástima take the subjunctive. \"Es verdad\", \"es seguro\" and \"es obvio\" state a fact and do not.",
+      "examples": [
+        {
+          "target": "Es importante que comas bien.",
+          "known": "It is important that you eat well."
+        },
+        {
+          "target": "Es verdad que cuesta mucho.",
+          "known": "It is true that it costs a lot."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "No creo que ___ mañana. (it will rain)",
+      "options": [
+        "llover",
+        "llueve",
+        "llueva"
+      ],
+      "correct_index": 2,
+      "explanation": "You doubt it: subjunctive."
+    },
+    {
+      "prompt": "Creo que ella ___ razón.",
+      "options": [
+        "tiene",
+        "tenga",
+        "tener"
+      ],
+      "correct_index": 0,
+      "explanation": "You believe it, so the normal form."
+    },
+    {
+      "prompt": "Es importante que tú ___ agua.",
+      "options": [
+        "bebas",
+        "bebes",
+        "beber"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Es importante que\" takes the subjunctive."
+    },
+    {
+      "prompt": "Es verdad que ___ caro.",
+      "options": [
+        "es",
+        "ser",
+        "sea"
+      ],
+      "correct_index": 0,
+      "explanation": "You state a fact, so the normal form."
+    },
+    {
+      "prompt": "Me alegra que ustedes ___ aquí.",
+      "options": [
+        "están",
+        "estar",
+        "estén"
+      ],
+      "correct_index": 2,
+      "explanation": "A feeling about something: subjunctive."
+    },
+    {
+      "prompt": "Dudo que él ___ la respuesta.",
+      "options": [
+        "saber",
+        "sepa",
+        "sabe"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Dudar\" is a doubt: subjunctive."
+    },
+    {
+      "prompt": "Es posible que nosotros ___ tarde.",
+      "options": [
+        "llegamos",
+        "lleguemos",
+        "llegar"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Es posible que\" takes the subjunctive."
+    },
+    {
+      "prompt": "Es mejor ___ temprano. (to leave, in general)",
+      "options": [
+        "salir",
+        "salimos",
+        "sale"
+      ],
+      "correct_index": 0,
+      "explanation": "Nobody in particular does it, so the infinitive."
+    },
+    {
+      "prompt": "No es verdad que yo ___ enojado.",
+      "options": [
+        "esté",
+        "estoy",
+        "estar"
+      ],
+      "correct_index": 0,
+      "explanation": "You deny it: subjunctive."
+    },
+    {
+      "prompt": "Pienso que la película ___ aburrida.",
+      "options": [
+        "ser",
+        "es",
+        "sea"
+      ],
+      "correct_index": 1,
+      "explanation": "You think it is so: the normal form."
+    },
+    {
+      "prompt": "Siento mucho que tu abuelo ___ enfermo.",
+      "options": [
+        "estar",
+        "esté",
+        "está"
+      ],
+      "correct_index": 1,
+      "explanation": "A feeling about something: subjunctive."
+    },
+    {
+      "prompt": "Es una lástima que no ___ venir, Ana.",
+      "options": [
+        "puedas",
+        "puedes",
+        "poder"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Es una lástima que\" takes the subjunctive."
+    },
+    {
+      "prompt": "Estoy seguro de que ellos ___ mañana.",
+      "options": [
+        "llegan",
+        "lleguen",
+        "llegar"
+      ],
+      "correct_index": 0,
+      "explanation": "You are sure of it, so the normal form."
+    },
+    {
+      "prompt": "No pienso que el examen ___ difícil.",
+      "options": [
+        "sea",
+        "ser",
+        "es"
+      ],
+      "correct_index": 0,
+      "explanation": "\"No pienso que\" is a doubt: subjunctive."
+    }
+  ]
+}

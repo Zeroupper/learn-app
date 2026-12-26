@@ -1,0 +1,202 @@
+{
+  "id": "subjunctive",
+  "title": "Quiero que vengas",
+  "subtitle": "Wanting somebody to do something",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "A new mood",
+      "body": "When you want, ask or hope that somebody else does something, the second verb changes its form.",
+      "examples": [
+        {
+          "target": "Quiero que vengas.",
+          "known": "I want you to come."
+        },
+        {
+          "target": "Espero que estés bien.",
+          "known": "I hope you are well."
+        }
+      ]
+    },
+    {
+      "heading": "How to make it",
+      "body": "Take the \"yo\" form, drop the -o and swap the vowel: -ar verbs get e, -er and -ir verbs get a.",
+      "examples": [
+        {
+          "target": "hablo: hable, hables, hable, hablemos, hablen",
+          "known": "I speak: that I speak, that you speak ..."
+        },
+        {
+          "target": "tengo: tenga, tengas, tenga, tengamos, tengan",
+          "known": "I have: that I have, that you have ..."
+        }
+      ]
+    },
+    {
+      "heading": "Six irregular ones",
+      "body": "ser – sea, estar – esté, ir – vaya, saber – sepa, dar – dé, haber – haya.",
+      "examples": [
+        {
+          "target": "Espero que sea fácil.",
+          "known": "I hope it is easy."
+        }
+      ]
+    },
+    {
+      "heading": "Same person: infinitive",
+      "body": "Without a second person there is no \"que\".",
+      "examples": [
+        {
+          "target": "Quiero ir.",
+          "known": "I want to go."
+        },
+        {
+          "target": "Quiero que vayas.",
+          "known": "I want you to go."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Quiero que tú ___ conmigo.",
+      "options": [
+        "vengas",
+        "venir",
+        "vienes"
+      ],
+      "correct_index": 0,
+      "explanation": "You want somebody else to do it: subjunctive."
+    },
+    {
+      "prompt": "Espero que ustedes ___ bien.",
+      "options": [
+        "están",
+        "estar",
+        "estén"
+      ],
+      "correct_index": 2,
+      "explanation": "After \"espero que\" comes the subjunctive."
+    },
+    {
+      "prompt": "Ella quiere ___ médica.",
+      "options": [
+        "ser",
+        "es",
+        "sea"
+      ],
+      "correct_index": 0,
+      "explanation": "She wants it for herself, so the infinitive."
+    },
+    {
+      "prompt": "Mi madre quiere que yo ___ más.",
+      "options": [
+        "estudia",
+        "estudio",
+        "estudie"
+      ],
+      "correct_index": 2,
+      "explanation": "She wants somebody else to do it, and -ar verbs get e."
+    },
+    {
+      "prompt": "Te pido que no ___ tarde.",
+      "options": [
+        "llegar",
+        "llegues",
+        "llegas"
+      ],
+      "correct_index": 1,
+      "explanation": "After asking somebody to do something: subjunctive."
+    },
+    {
+      "prompt": "Ojalá ___ sol mañana.",
+      "options": [
+        "haga",
+        "hace",
+        "hacer"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ojalá\" always takes the subjunctive."
+    },
+    {
+      "prompt": "Espero que la prueba ___ fácil.",
+      "options": [
+        "sea",
+        "ser",
+        "es"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"espero que\": sea."
+    },
+    {
+      "prompt": "Prefiero que nosotros ___ en casa.",
+      "options": [
+        "comer",
+        "comemos",
+        "comamos"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Prefer that\": subjunctive, and -er verbs get a."
+    },
+    {
+      "prompt": "Quiero ___ al cine esta noche.",
+      "options": [
+        "que voy",
+        "ir",
+        "vaya"
+      ],
+      "correct_index": 1,
+      "explanation": "You want it for yourself, so the infinitive."
+    },
+    {
+      "prompt": "El médico recomienda que ella ___ más.",
+      "options": [
+        "duerma",
+        "duerme",
+        "dormir"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"recommend that\": subjunctive."
+    },
+    {
+      "prompt": "Necesito que tú me ___.",
+      "options": [
+        "ayudes",
+        "ayudas",
+        "ayudar"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Need that\" somebody else does it: subjunctive."
+    },
+    {
+      "prompt": "Mis padres esperan que yo ___ pronto.",
+      "options": [
+        "volver",
+        "vuelva",
+        "vuelvo"
+      ],
+      "correct_index": 1,
+      "explanation": "They hope it of somebody else: subjunctive."
+    },
+    {
+      "prompt": "Queremos que ustedes ___ la verdad.",
+      "options": [
+        "saben",
+        "saber",
+        "sepan"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Saber\" is irregular: sepan."
+    },
+    {
+      "prompt": "Que ___ un buen día, señora. (have)",
+      "options": [
+        "tiene",
+        "tenga",
+        "tener"
+      ],
+      "correct_index": 1,
+      "explanation": "A wish starts with \"que\" and takes the subjunctive."
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "id": "if_sentences",
+  "title": "Si tuviera tiempo",
+  "subtitle": "If and would",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "It may well happen",
+      "body": "\"Si\" with the present, then the present or the future. Never the present subjunctive after \"si\".",
+      "examples": [
+        {
+          "target": "Si llueve, nos quedamos en casa.",
+          "known": "If it rains, we stay at home."
+        }
+      ]
+    },
+    {
+      "heading": "It is only a dream",
+      "body": "\"Si\" with the past subjunctive, then \"would\".",
+      "examples": [
+        {
+          "target": "Si tuviera tiempo, viajaría más.",
+          "known": "If I had time, I would travel more."
+        }
+      ]
+    },
+    {
+      "heading": "How to make it",
+      "body": "Take the \"they\" form of the past and turn -ron into -ra: tuvieron – tuviera, fueron – fuera, hablaron – hablara.",
+      "examples": [
+        {
+          "target": "Si fuera rico, compraría una isla.",
+          "known": "If I were rich, I would buy an island."
+        }
+      ]
+    },
+    {
+      "heading": "Too late",
+      "body": "\"Si hubiera\" and the -do word, then \"habría\" and the -do word.",
+      "examples": [
+        {
+          "target": "Si hubiera sabido, habría venido.",
+          "known": "If I had known, I would have come."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Si ___ mañana, no vamos a la playa. (it rains)",
+      "options": [
+        "llueva",
+        "llueve",
+        "lloverá"
+      ],
+      "correct_index": 1,
+      "explanation": "It may well happen: the present after \"si\"."
+    },
+    {
+      "prompt": "Si yo ___ rico, viajaría por el mundo.",
+      "options": [
+        "seré",
+        "sería",
+        "fuera"
+      ],
+      "correct_index": 2,
+      "explanation": "A dream: the past subjunctive after \"si\"."
+    },
+    {
+      "prompt": "Si tuviera dinero, ___ un carro. (I would buy)",
+      "options": [
+        "compraría",
+        "compro",
+        "compraré"
+      ],
+      "correct_index": 0,
+      "explanation": "After a dream comes \"would\"."
+    },
+    {
+      "prompt": "Si ___ tiempo, te llamo esta noche. (I have)",
+      "options": [
+        "tengo",
+        "tenga",
+        "tendría"
+      ],
+      "correct_index": 0,
+      "explanation": "It may well happen: the present after \"si\"."
+    },
+    {
+      "prompt": "¿Qué harías si ___ la lotería? (you won)",
+      "options": [
+        "ganarías",
+        "ganas",
+        "ganaras"
+      ],
+      "correct_index": 2,
+      "explanation": "A dream: the past subjunctive after \"si\", never \"would\"."
+    },
+    {
+      "prompt": "Si ella ___ aquí, estaría contenta. (were)",
+      "options": [
+        "está",
+        "estaría",
+        "estuviera"
+      ],
+      "correct_index": 2,
+      "explanation": "A dream: estuvieron becomes estuviera."
+    },
+    {
+      "prompt": "Si estudias, ___ el examen. (you will pass)",
+      "options": [
+        "aprobaras",
+        "aprobarás",
+        "aprobarías"
+      ],
+      "correct_index": 1,
+      "explanation": "It may well happen: present, then future."
+    },
+    {
+      "prompt": "Si hubiera sabido, te ___ llamado.",
+      "options": [
+        "he",
+        "habría",
+        "haya"
+      ],
+      "correct_index": 1,
+      "explanation": "It is too late: \"would have\" is \"habría\"."
+    },
+    {
+      "prompt": "Si yo ___ tú, hablaría con ella.",
+      "options": [
+        "fuera",
+        "era",
+        "soy"
+      ],
+      "correct_index": 0,
+      "explanation": "\"If I were you\" is a dream: si yo fuera tú."
+    },
+    {
+      "prompt": "Si ___ más, dormirías mejor. (if you ran)",
+      "options": [
+        "corres",
+        "corrieras",
+        "correrías"
+      ],
+      "correct_index": 1,
+      "explanation": "A dream: corrieron becomes corrieras."
+    },
+    {
+      "prompt": "Si no ___ prisa, vamos a llegar tarde. (we hurry)",
+      "options": [
+        "nos demos",
+        "nos daríamos",
+        "nos damos"
+      ],
+      "correct_index": 2,
+      "explanation": "It may well happen: the present after \"si\"."
+    },
+    {
+      "prompt": "Si pudiera, ___ en el campo. (I would live)",
+      "options": [
+        "viviría",
+        "vivo",
+        "viviré"
+      ],
+      "correct_index": 0,
+      "explanation": "After a dream comes \"would\"."
+    },
+    {
+      "prompt": "Si ___ llegado antes, habríamos comido juntos. (you had)",
+      "options": [
+        "habías",
+        "hubieras",
+        "habrías"
+      ],
+      "correct_index": 1,
+      "explanation": "It is too late: \"si hubieras\" and the -do word."
+    },
+    {
+      "prompt": "Compraría la casa si ___ más barata.",
+      "options": [
+        "será",
+        "sería",
+        "fuera"
+      ],
+      "correct_index": 2,
+      "explanation": "A dream: the past subjunctive after \"si\", never \"would\"."
+    }
+  ]
+}

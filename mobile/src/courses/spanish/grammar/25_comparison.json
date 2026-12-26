@@ -1,0 +1,198 @@
+{
+  "id": "comparison",
+  "title": "Más que, tan como",
+  "subtitle": "Comparing things",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "More and less",
+      "body": "\"Más ... que\" and \"menos ... que\".",
+      "examples": [
+        {
+          "target": "Ana es más alta que Luis.",
+          "known": "Ana is taller than Luis."
+        },
+        {
+          "target": "Este hotel es menos caro que el otro.",
+          "known": "This hotel is less expensive than the other one."
+        }
+      ]
+    },
+    {
+      "heading": "As ... as",
+      "body": "\"Tan ... como\" with an adjective, \"tanto ... como\" with a noun. \"Tanto\" agrees.",
+      "examples": [
+        {
+          "target": "Soy tan alto como mi padre.",
+          "known": "I am as tall as my father."
+        },
+        {
+          "target": "Tengo tantos libros como tú.",
+          "known": "I have as many books as you."
+        }
+      ]
+    },
+    {
+      "heading": "Four irregular ones",
+      "body": "bueno – mejor, malo – peor, mayor (older), menor (younger).",
+      "examples": [
+        {
+          "target": "Mi hermano mayor",
+          "known": "my older brother"
+        }
+      ]
+    },
+    {
+      "heading": "The most",
+      "body": "Add the article. \"In\" is \"de\".",
+      "examples": [
+        {
+          "target": "Es la ciudad más grande del país.",
+          "known": "It is the biggest city in the country."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Mi casa es más pequeña ___ tu casa.",
+      "options": [
+        "que",
+        "de",
+        "como"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Than\" is \"que\"."
+    },
+    {
+      "prompt": "Soy tan alto ___ mi hermano.",
+      "options": [
+        "como",
+        "de",
+        "que"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Tan\" goes with \"como\"."
+    },
+    {
+      "prompt": "Este café es ___ que el otro. (better)",
+      "options": [
+        "mejor",
+        "bueno",
+        "más bien"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Better\" is \"mejor\"."
+    },
+    {
+      "prompt": "Mi hermana ___ tiene quince años y yo veinte. (younger)",
+      "options": [
+        "mayor",
+        "menor",
+        "más pequeño"
+      ],
+      "correct_index": 1,
+      "explanation": "She has fewer years: menor."
+    },
+    {
+      "prompt": "El tren es ___ rápido que el autobús.",
+      "options": [
+        "tan",
+        "más",
+        "tanto"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Faster than\" is \"más rápido que\"."
+    },
+    {
+      "prompt": "Tengo ___ amigos como tú.",
+      "options": [
+        "tantos",
+        "tantas",
+        "tan"
+      ],
+      "correct_index": 0,
+      "explanation": "A noun follows, masculine plural: tantos."
+    },
+    {
+      "prompt": "Es el restaurante ___ caro de la ciudad.",
+      "options": [
+        "mayor",
+        "tan",
+        "más"
+      ],
+      "correct_index": 2,
+      "explanation": "\"The most expensive\" is \"el más caro\"."
+    },
+    {
+      "prompt": "Es la mejor película ___ mundo.",
+      "options": [
+        "al",
+        "del",
+        "que el"
+      ],
+      "correct_index": 1,
+      "explanation": "After \"the best\", \"in\" is \"de\": del mundo."
+    },
+    {
+      "prompt": "Hoy hace ___ frío que ayer. (less)",
+      "options": [
+        "menor",
+        "menos",
+        "más poco"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Less\" is \"menos\"."
+    },
+    {
+      "prompt": "Mi abuelo es ___ que mi abuela. (older)",
+      "options": [
+        "menor",
+        "mayor",
+        "mejor"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Older\" is \"mayor\"; \"mejor\" is \"better\"."
+    },
+    {
+      "prompt": "No tengo ___ dinero como ella.",
+      "options": [
+        "tan",
+        "tanto",
+        "tantos"
+      ],
+      "correct_index": 1,
+      "explanation": "A noun follows, masculine singular: tanto."
+    },
+    {
+      "prompt": "Este hotel es ___ que el otro. (worse)",
+      "options": [
+        "más mal",
+        "peor",
+        "mejor"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Worse\" is \"peor\"."
+    },
+    {
+      "prompt": "Ella habla ___ bien como tú.",
+      "options": [
+        "tan",
+        "tanto",
+        "más"
+      ],
+      "correct_index": 0,
+      "explanation": "Before \"bien\" it is \"tan ... como\"."
+    },
+    {
+      "prompt": "Ana es ___ más alta de la clase.",
+      "options": [
+        "una",
+        "el",
+        "la"
+      ],
+      "correct_index": 2,
+      "explanation": "\"The tallest\" with a girl: la más alta."
+    }
+  ]
+}

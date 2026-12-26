@@ -1,0 +1,188 @@
+{
+  "id": "imperfect",
+  "title": "Hablaba, comía",
+  "subtitle": "The past: it used to be so",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "The endings",
+      "body": "-ar: -aba, -abas, -aba, -ábamos, -aban. -er and -ir: -ía, -ías, -ía, -íamos, -ían.",
+      "examples": [
+        {
+          "target": "Vivíamos en el campo.",
+          "known": "We used to live in the countryside."
+        },
+        {
+          "target": "Ella trabajaba mucho.",
+          "known": "She used to work a lot."
+        }
+      ]
+    },
+    {
+      "heading": "Only three are irregular",
+      "body": "ser: era, eras, era, éramos, eran. ir: iba, ibas, iba, íbamos, iban. ver: veía, veías, veía, veíamos, veían.",
+      "examples": [
+        {
+          "target": "Cuando era niño, iba a la playa.",
+          "known": "When I was a child, I used to go to the beach."
+        }
+      ]
+    },
+    {
+      "heading": "When to use it",
+      "body": "For habits, descriptions, age and the time in the past, and for what was going on.",
+      "examples": [
+        {
+          "target": "Eran las diez.",
+          "known": "It was ten o'clock."
+        },
+        {
+          "target": "Llovía.",
+          "known": "It was raining."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "De niño, yo ___ en un pueblo.",
+      "options": [
+        "vivía",
+        "vivo",
+        "vivías"
+      ],
+      "correct_index": 0,
+      "explanation": "A situation in childhood: imperfect, vivía."
+    },
+    {
+      "prompt": "Antes ella ___ mucho. (used to smoke)",
+      "options": [
+        "fumaba",
+        "fumía",
+        "fuma"
+      ],
+      "correct_index": 0,
+      "explanation": "-ar verbs take -aba: fumaba."
+    },
+    {
+      "prompt": "Cuando ___ niños, jugábamos en la calle.",
+      "options": [
+        "era",
+        "éramos",
+        "somos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"When we were children\" is a background: éramos."
+    },
+    {
+      "prompt": "Cada verano nosotros ___ a la playa. (used to go)",
+      "options": [
+        "íbamos",
+        "iban",
+        "vamos"
+      ],
+      "correct_index": 0,
+      "explanation": "A habit in the past: \"ir\" is \"íbamos\" with \"we\"."
+    },
+    {
+      "prompt": "___ las tres de la mañana. (It was)",
+      "options": [
+        "Era",
+        "Eran",
+        "Son"
+      ],
+      "correct_index": 1,
+      "explanation": "The time in the past takes \"eran\" from two o'clock on."
+    },
+    {
+      "prompt": "Mi abuela ___ muy bien. (used to cook)",
+      "options": [
+        "cocinaba",
+        "cocinía",
+        "cocina"
+      ],
+      "correct_index": 0,
+      "explanation": "-ar verbs take -aba: cocinaba."
+    },
+    {
+      "prompt": "Yo ___ diez años en 2005.",
+      "options": [
+        "tengo",
+        "tenía",
+        "tuví"
+      ],
+      "correct_index": 1,
+      "explanation": "Age in the past takes the imperfect: tenía."
+    },
+    {
+      "prompt": "Ellos ___ español en casa. (used to speak)",
+      "options": [
+        "hablían",
+        "hablaban",
+        "hablan"
+      ],
+      "correct_index": 1,
+      "explanation": "-ar verbs take -aban: hablaban."
+    },
+    {
+      "prompt": "Antes tú ___ más. (used to read)",
+      "options": [
+        "lees",
+        "leabas",
+        "leías"
+      ],
+      "correct_index": 2,
+      "explanation": "-er verbs take -ías: leías."
+    },
+    {
+      "prompt": "La casa ___ grande y vieja, y nos gustaba mucho.",
+      "options": [
+        "eras",
+        "fui",
+        "era"
+      ],
+      "correct_index": 2,
+      "explanation": "Describing in the past takes the imperfect: era."
+    },
+    {
+      "prompt": "Mi abuelo ___ la televisión todas las noches. (used to watch)",
+      "options": [
+        "vía",
+        "ve",
+        "veía"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ver\" keeps its e: veía."
+    },
+    {
+      "prompt": "Nosotros ___ temprano los domingos. (used to eat)",
+      "options": [
+        "comemos",
+        "comábamos",
+        "comíamos"
+      ],
+      "correct_index": 2,
+      "explanation": "-er verbs take -íamos: comíamos."
+    },
+    {
+      "prompt": "En la foto antigua, él ___ el pelo largo.",
+      "options": [
+        "tenaba",
+        "tuvía",
+        "tenía"
+      ],
+      "correct_index": 2,
+      "explanation": "-er verbs take -ía on the regular stem: tenía."
+    },
+    {
+      "prompt": "¿Adónde ___ tú de vacaciones cuando eras niño?",
+      "options": [
+        "iba",
+        "ibas",
+        "vas"
+      ],
+      "correct_index": 1,
+      "explanation": "A habit in the past: \"ir\" is \"ibas\" with \"tú\"."
+    }
+  ]
+}

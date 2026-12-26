@@ -27,10 +27,14 @@ Because CEFR-J, wordfreq and Wiktionary are all CC BY-SA 4.0, the derived
   contributors.
 - **Order**: `wordfreq`, as above.
 
+### Spanish
+
+As Danish, from `tool/es/` and the Spanish entries of Wiktionary.
+
 ## Grammar lessons and speaking sentences
 
 Authored for this project from the standard A1–B1 syllabus. English is explained
-in Hungarian, Danish in English. Original content.
+in Hungarian, Danish and Spanish in English. Original content.
 
 ## Sounds and animations
 
@@ -51,4 +55,4 @@ in Hungarian, Danish in English. Original content.
     pip install mobi beautifulsoup4 wordfreq
     python tool/build_vocab.py --mobi "path/to/Hungarian-English Wiktionary dictionary.mobi"
 
-Danish: see `tool/da/`.
+Danish and Spanish: see `tool/da/` and `tool/es/`.

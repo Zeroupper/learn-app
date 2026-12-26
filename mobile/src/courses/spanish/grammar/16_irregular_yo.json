@@ -1,0 +1,194 @@
+{
+  "id": "irregular_yo",
+  "title": "Hago, salgo, conozco",
+  "subtitle": "Irregular only with \"I\"",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Verbs with -go",
+      "body": "hacer – hago, poner – pongo, salir – salgo, traer – traigo. \"Tener\", \"venir\" and \"decir\" have it too: tengo, vengo, digo.",
+      "examples": [
+        {
+          "target": "Hago la cena.",
+          "known": "I make dinner."
+        },
+        {
+          "target": "Salgo a las siete.",
+          "known": "I leave at seven."
+        }
+      ]
+    },
+    {
+      "heading": "Verbs with -zco",
+      "body": "conocer – conozco, conducir – conduzco, traducir – traduzco.",
+      "examples": [
+        {
+          "target": "Conozco a tu hermano.",
+          "known": "I know your brother."
+        }
+      ]
+    },
+    {
+      "heading": "Very short ones",
+      "body": "saber – sé, ver – veo, dar – doy.",
+      "examples": [
+        {
+          "target": "No sé.",
+          "known": "I don't know."
+        }
+      ]
+    },
+    {
+      "heading": "The other persons",
+      "body": "They are regular with most of these: haces, sale, conocemos.",
+      "examples": [
+        {
+          "target": "¿A qué hora sales?",
+          "known": "What time do you leave?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Yo ___ la cama por la mañana.",
+      "options": [
+        "hazo",
+        "hace",
+        "hago"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Hacer\" is \"hago\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo ___ de casa a las ocho.",
+      "options": [
+        "salo",
+        "salgo",
+        "sale"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Salir\" is \"salgo\" with \"yo\"."
+    },
+    {
+      "prompt": "No ___ la respuesta. (I)",
+      "options": [
+        "sé",
+        "sabo",
+        "sabe"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Saber\" is \"sé\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo ___ a María.",
+      "options": [
+        "conoco",
+        "conoce",
+        "conozco"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Conocer\" is \"conozco\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo ___ la televisión por la noche.",
+      "options": [
+        "veo",
+        "ve",
+        "vo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Ver\" is \"veo\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo te ___ un regalo.",
+      "options": [
+        "do",
+        "doy",
+        "da"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Dar\" is \"doy\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo ___ el libro en la mesa.",
+      "options": [
+        "pongo",
+        "pono",
+        "pone"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Poner\" is \"pongo\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo ___ el vino a la fiesta.",
+      "options": [
+        "trae",
+        "traigo",
+        "trao"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Traer\" is \"traigo\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo siempre ___ la verdad.",
+      "options": [
+        "digo",
+        "dice",
+        "dizo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Decir\" is \"digo\" with \"yo\"."
+    },
+    {
+      "prompt": "Yo ___ de mi oficina.",
+      "options": [
+        "viene",
+        "vengo",
+        "veno"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Venir\" is \"vengo\" with \"yo\"."
+    },
+    {
+      "prompt": "Ella ___ mucho ruido.",
+      "options": [
+        "hago",
+        "haces",
+        "hace"
+      ],
+      "correct_index": 2,
+      "explanation": "Only \"yo\" is irregular: ella hace."
+    },
+    {
+      "prompt": "¿Tú ___ con tus amigos?",
+      "options": [
+        "salgo",
+        "salges",
+        "sales"
+      ],
+      "correct_index": 2,
+      "explanation": "Only \"yo\" has the g: tú sales."
+    },
+    {
+      "prompt": "Nosotros ___ un buen restaurante.",
+      "options": [
+        "conocemos",
+        "conozcemos",
+        "conozco"
+      ],
+      "correct_index": 0,
+      "explanation": "Only \"yo\" has -zco: conocemos."
+    },
+    {
+      "prompt": "Yo ___ textos del inglés.",
+      "options": [
+        "traduco",
+        "traduzco",
+        "traduce"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Traducir\" is \"traduzco\" with \"yo\"."
+    }
+  ]
+}

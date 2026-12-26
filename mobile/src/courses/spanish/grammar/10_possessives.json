@@ -1,0 +1,200 @@
+{
+  "id": "possessives",
+  "title": "Mi, tu, su",
+  "subtitle": "My, your, his",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Short forms before the noun",
+      "body": "mi (my), tu (your), su (his, her, your, their), nuestro (our).",
+      "examples": [
+        {
+          "target": "mi casa",
+          "known": "my house"
+        },
+        {
+          "target": "tu hermano",
+          "known": "your brother"
+        },
+        {
+          "target": "su madre",
+          "known": "his mother / her mother / their mother"
+        }
+      ]
+    },
+    {
+      "heading": "They agree with the thing, not the owner",
+      "body": "Several things take -s. Only \"nuestro\" also has a feminine form.",
+      "examples": [
+        {
+          "target": "mis libros",
+          "known": "my books"
+        },
+        {
+          "target": "nuestra casa",
+          "known": "our house"
+        },
+        {
+          "target": "nuestros amigos",
+          "known": "our friends"
+        }
+      ]
+    },
+    {
+      "heading": "No 's",
+      "body": "\"Ana's car\" is \"the car of Ana\".",
+      "examples": [
+        {
+          "target": "el carro de Ana",
+          "known": "Ana's car"
+        },
+        {
+          "target": "la casa de mis padres",
+          "known": "my parents' house"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ casa es pequeña. (my)",
+      "options": [
+        "Mis",
+        "Yo",
+        "Mi"
+      ],
+      "correct_index": 2,
+      "explanation": "One house: mi."
+    },
+    {
+      "prompt": "___ hermanos viven en Miami. (my)",
+      "options": [
+        "Mi",
+        "Míos",
+        "Mis"
+      ],
+      "correct_index": 2,
+      "explanation": "Several brothers: mis."
+    },
+    {
+      "prompt": "¿Dónde está ___ carro? (your, a friend)",
+      "options": [
+        "tus",
+        "tu",
+        "tú"
+      ],
+      "correct_index": 1,
+      "explanation": "One car: tu, without an accent. \"Tú\" is \"you\"."
+    },
+    {
+      "prompt": "¿Son ___ llaves? (your, a friend)",
+      "options": [
+        "tus",
+        "tú",
+        "tu"
+      ],
+      "correct_index": 0,
+      "explanation": "Several keys: tus."
+    },
+    {
+      "prompt": "Ana vive con ___ madre.",
+      "options": [
+        "sus",
+        "su",
+        "ella"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Her\" with one thing or person is \"su\"."
+    },
+    {
+      "prompt": "Pedro busca ___ zapatos.",
+      "options": [
+        "sus",
+        "él",
+        "su"
+      ],
+      "correct_index": 0,
+      "explanation": "\"His\" with several things is \"sus\"."
+    },
+    {
+      "prompt": "___ escuela es grande. (our)",
+      "options": [
+        "Nuestro",
+        "Nuestra",
+        "Nuestras"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Escuela\" is feminine singular: nuestra."
+    },
+    {
+      "prompt": "___ amigos son de Perú. (our)",
+      "options": [
+        "Nuestro",
+        "Nuestras",
+        "Nuestros"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Amigos\" is masculine plural: nuestros."
+    },
+    {
+      "prompt": "\"Ana's book\" is ___.",
+      "options": [
+        "Ana's libro",
+        "el libro de Ana",
+        "el Ana libro"
+      ],
+      "correct_index": 1,
+      "explanation": "Spanish has no 's: the book of Ana."
+    },
+    {
+      "prompt": "Es la casa ___ mis padres.",
+      "options": [
+        "de",
+        "a",
+        "en"
+      ],
+      "correct_index": 0,
+      "explanation": "Whose something is takes \"de\"."
+    },
+    {
+      "prompt": "Mis padres venden ___ casa.",
+      "options": [
+        "nuestros",
+        "su",
+        "sus"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Their\" with one house is \"su\": it agrees with the thing."
+    },
+    {
+      "prompt": "___ hija es muy alta. (our)",
+      "options": [
+        "Nuestros",
+        "Nuestra",
+        "Nuestro"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hija\" is feminine singular: nuestra."
+    },
+    {
+      "prompt": "¿Cuál es ___ nombre, señora? (your, polite)",
+      "options": [
+        "sus",
+        "su",
+        "tu"
+      ],
+      "correct_index": 1,
+      "explanation": "To a stranger you say \"su\"; \"tu\" is for friends."
+    },
+    {
+      "prompt": "Luis y ___ esposa tienen dos hijos.",
+      "options": [
+        "él",
+        "su",
+        "sus"
+      ],
+      "correct_index": 1,
+      "explanation": "\"His\" with one person is \"su\"."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "irregular_preterite",
+  "title": "Fui, tuve, hice",
+  "subtitle": "The irregular past",
+  "level": "a2",
+  "sections": [
+    {
+      "heading": "Ser and ir are the same",
+      "body": "fui, fuiste, fue, fuimos, fueron. The sentence shows which one is meant.",
+      "examples": [
+        {
+          "target": "Fui al mercado.",
+          "known": "I went to the market."
+        },
+        {
+          "target": "Fue un buen día.",
+          "known": "It was a good day."
+        }
+      ]
+    },
+    {
+      "heading": "A new stem",
+      "body": "tener – tuve, estar – estuve, poder – pude, poner – puse, saber – supe, hacer – hice, querer – quise, venir – vine, decir – dije, traer – traje. The endings are -e, -iste, -o, -imos, -ieron, without accents.",
+      "examples": [
+        {
+          "target": "Tuve un problema.",
+          "known": "I had a problem."
+        },
+        {
+          "target": "Él hizo la cena.",
+          "known": "He made dinner."
+        }
+      ]
+    },
+    {
+      "heading": "Only -eron after j",
+      "body": "",
+      "examples": [
+        {
+          "target": "Dijeron la verdad.",
+          "known": "They told the truth."
+        }
+      ]
+    },
+    {
+      "heading": "Dar",
+      "body": "di, diste, dio, dimos, dieron.",
+      "examples": [
+        {
+          "target": "Me dio un beso.",
+          "known": "She gave me a kiss."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Ayer yo ___ al cine.",
+      "options": [
+        "fue",
+        "fui",
+        "voy"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ir\" is \"fui\" with \"yo\" in the past."
+    },
+    {
+      "prompt": "La fiesta ___ muy divertida anoche.",
+      "options": [
+        "es",
+        "fui",
+        "fue"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ser\" is \"fue\" for one thing in the past."
+    },
+    {
+      "prompt": "Yo ___ que trabajar ayer.",
+      "options": [
+        "tení",
+        "tuve",
+        "tuvo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tener\" has the stem tuv-, and \"yo\" ends in -e: tuve."
+    },
+    {
+      "prompt": "¿Qué ___ tú el sábado pasado?",
+      "options": [
+        "hizo",
+        "hiciste",
+        "haciste"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Hacer\" has the stem hic-, and \"tú\" ends in -iste."
+    },
+    {
+      "prompt": "Ella no ___ venir ayer.",
+      "options": [
+        "podió",
+        "pude",
+        "pudo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Poder\" has the stem pud-, and \"ella\" ends in -o: pudo."
+    },
+    {
+      "prompt": "Ellos me ___ la verdad.",
+      "options": [
+        "dijieron",
+        "decieron",
+        "dijeron"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Decir\" has the stem dij-, with -eron after the j."
+    },
+    {
+      "prompt": "Mi hermano ___ el pastel ayer.",
+      "options": [
+        "hizo",
+        "hice",
+        "hico"
+      ],
+      "correct_index": 0,
+      "explanation": "\"He made\" is written with z: hizo."
+    },
+    {
+      "prompt": "Nosotros ___ en Madrid el verano pasado.",
+      "options": [
+        "estuvimos",
+        "estamos",
+        "estuvieron"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Estar\" has the stem estuv-, and \"we\" ends in -imos."
+    },
+    {
+      "prompt": "Yo ___ las llaves en la mesa anoche.",
+      "options": [
+        "puso",
+        "poní",
+        "puse"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Poner\" has the stem pus-, and \"yo\" ends in -e: puse."
+    },
+    {
+      "prompt": "¿Quién ___ el vino?",
+      "options": [
+        "trajo",
+        "traje",
+        "trayó"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Traer\" has the stem traj-, and \"who\" ends in -o: trajo."
+    },
+    {
+      "prompt": "Mis amigos ___ a mi casa el domingo pasado.",
+      "options": [
+        "vinieron",
+        "venieron",
+        "vino"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Venir\" has the stem vin-, and \"they\" ends in -ieron."
+    },
+    {
+      "prompt": "Ella me ___ un libro ayer.",
+      "options": [
+        "dio",
+        "dió",
+        "di"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Dio\" is one syllable and has no accent; \"di\" is \"I gave\"."
+    },
+    {
+      "prompt": "Ellos ___ a Perú en 2019.",
+      "options": [
+        "van",
+        "fueron",
+        "fuimos"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ir\" is \"fueron\" with \"they\" in the past."
+    },
+    {
+      "prompt": "Yo ___ un ruido y salí.",
+      "options": [
+        "oyó",
+        "oí",
+        "oigo"
+      ],
+      "correct_index": 1,
+      "explanation": "The past with \"yo\": oí. \"Oyó\" is \"he heard\"."
+    }
+  ]
+}

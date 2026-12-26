@@ -1,0 +1,202 @@
+{
+  "id": "se",
+  "title": "Se habla español",
+  "subtitle": "When nobody in particular does it",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "People do it",
+      "body": "\"Se\" and the verb is \"one does\", \"people do\" or \"it is done\".",
+      "examples": [
+        {
+          "target": "Aquí se habla español.",
+          "known": "Spanish is spoken here."
+        },
+        {
+          "target": "¿Cómo se dice?",
+          "known": "How do you say it?"
+        }
+      ]
+    },
+    {
+      "heading": "One thing or several",
+      "body": "The verb follows the thing.",
+      "examples": [
+        {
+          "target": "Se vende casa.",
+          "known": "House for sale."
+        },
+        {
+          "target": "Se venden libros.",
+          "known": "Books for sale."
+        }
+      ]
+    },
+    {
+      "heading": "It just happened",
+      "body": "With \"me\", \"te\", \"le\" it is an accident and nobody's fault.",
+      "examples": [
+        {
+          "target": "Se me olvidó.",
+          "known": "I forgot."
+        },
+        {
+          "target": "Se me cayó el vaso.",
+          "known": "I dropped the glass."
+        }
+      ]
+    },
+    {
+      "heading": "The passive with \"ser\"",
+      "body": "Mostly written: \"ser\" and the -do word, which agrees. The person comes after \"por\".",
+      "examples": [
+        {
+          "target": "La casa fue construida en 1920.",
+          "known": "The house was built in 1920."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Aquí se ___ español.",
+      "options": [
+        "hablan",
+        "hablar",
+        "habla"
+      ],
+      "correct_index": 2,
+      "explanation": "One language: the verb is singular."
+    },
+    {
+      "prompt": "Se ___ apartamentos.",
+      "options": [
+        "alquilan",
+        "alquilar",
+        "alquila"
+      ],
+      "correct_index": 0,
+      "explanation": "Several flats: the verb is plural."
+    },
+    {
+      "prompt": "¿Cómo ___ dice \"house\" en español? (how does one say)",
+      "options": [
+        "lo",
+        "le",
+        "se"
+      ],
+      "correct_index": 2,
+      "explanation": "\"How does one say\" is \"cómo se dice\"."
+    },
+    {
+      "prompt": "No ___ puede fumar aquí.",
+      "options": [
+        "le",
+        "te",
+        "se"
+      ],
+      "correct_index": 2,
+      "explanation": "\"One can't\" is \"no se puede\"."
+    },
+    {
+      "prompt": "El puente fue ___ en 1900.",
+      "options": [
+        "construyó",
+        "construida",
+        "construido"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Puente\" is masculine, and the word agrees."
+    },
+    {
+      "prompt": "La carta fue ___ por mi abuela.",
+      "options": [
+        "escrito",
+        "escrita",
+        "escribió"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Carta\" is feminine, and the word agrees."
+    },
+    {
+      "prompt": "Se me ___ las llaves. (I forgot)",
+      "options": [
+        "olvidaron",
+        "olvidé",
+        "olvidó"
+      ],
+      "correct_index": 0,
+      "explanation": "The keys are several, and the verb follows them."
+    },
+    {
+      "prompt": "Se me ___ el vaso. (I dropped)",
+      "options": [
+        "cayó",
+        "cayeron",
+        "caí"
+      ],
+      "correct_index": 0,
+      "explanation": "One glass, and the verb follows it."
+    },
+    {
+      "prompt": "Se ___ que va a llover. (people say)",
+      "options": [
+        "decir",
+        "dice",
+        "digo"
+      ],
+      "correct_index": 1,
+      "explanation": "\"People say\" is \"se dice\"."
+    },
+    {
+      "prompt": "El libro fue escrito ___ un médico. (by)",
+      "options": [
+        "para",
+        "por",
+        "de"
+      ],
+      "correct_index": 1,
+      "explanation": "The person who did it comes after \"por\"."
+    },
+    {
+      "prompt": "En México se ___ muchas tortillas.",
+      "options": [
+        "comen",
+        "comer",
+        "comemos"
+      ],
+      "correct_index": 0,
+      "explanation": "Several things: the verb is plural."
+    },
+    {
+      "prompt": "¿A qué hora se ___ el banco?",
+      "options": [
+        "abrir",
+        "abren",
+        "abre"
+      ],
+      "correct_index": 2,
+      "explanation": "One bank: the verb is singular."
+    },
+    {
+      "prompt": "Las ventanas ___ abiertas por el viento.",
+      "options": [
+        "fueron",
+        "se",
+        "fue"
+      ],
+      "correct_index": 0,
+      "explanation": "Several windows: \"were\" is \"fueron\"."
+    },
+    {
+      "prompt": "¿Por dónde se ___ al museo? (how does one get)",
+      "options": [
+        "ir",
+        "van",
+        "va"
+      ],
+      "correct_index": 2,
+      "explanation": "Nobody in particular: \"se\" and the singular."
+    }
+  ]
+}

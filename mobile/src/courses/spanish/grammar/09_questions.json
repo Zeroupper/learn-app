@@ -1,0 +1,202 @@
+{
+  "id": "questions",
+  "title": "¿Dónde, qué, cuándo?",
+  "subtitle": "Asking questions",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Yes or no",
+      "body": "The words often stay as they are; the voice goes up. In writing there is a mark on both sides.",
+      "examples": [
+        {
+          "target": "¿Hablas inglés?",
+          "known": "Do you speak English?"
+        },
+        {
+          "target": "¿Está abierto?",
+          "known": "Is it open?"
+        }
+      ]
+    },
+    {
+      "heading": "Question words",
+      "body": "qué (what), quién (who), dónde (where), cuándo (when), cómo (how), por qué (why), cuánto (how much), cuál (which). They all have an accent.",
+      "examples": [
+        {
+          "target": "¿Dónde vives?",
+          "known": "Where do you live?"
+        },
+        {
+          "target": "¿Cuánto cuesta?",
+          "known": "How much does it cost?"
+        }
+      ]
+    },
+    {
+      "heading": "Cuánto changes",
+      "body": "In front of a noun it agrees: cuánto dinero, cuánta agua, cuántos libros, cuántas mesas.",
+      "examples": [
+        {
+          "target": "¿Cuántas personas hay?",
+          "known": "How many people are there?"
+        }
+      ]
+    },
+    {
+      "heading": "Small words go first",
+      "body": "English leaves them at the end, Spanish puts them in front.",
+      "examples": [
+        {
+          "target": "¿De dónde eres?",
+          "known": "Where are you from?"
+        },
+        {
+          "target": "¿Con quién hablas?",
+          "known": "Who are you talking to?"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "¿___ vives? — En Bogotá.",
+      "options": [
+        "Dónde",
+        "Cuándo",
+        "Quién"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a place: dónde."
+    },
+    {
+      "prompt": "¿___ es tu cumpleaños? — En mayo.",
+      "options": [
+        "Dónde",
+        "Cuánto",
+        "Cuándo"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer is a time: cuándo."
+    },
+    {
+      "prompt": "¿___ es ella? — Es mi hermana.",
+      "options": [
+        "Quién",
+        "Dónde",
+        "Cuándo"
+      ],
+      "correct_index": 0,
+      "explanation": "The answer is a person: quién."
+    },
+    {
+      "prompt": "¿___ cuesta la camisa? — Veinte dólares.",
+      "options": [
+        "Cuántos",
+        "Cuándo",
+        "Cuánto"
+      ],
+      "correct_index": 2,
+      "explanation": "A price is \"cuánto\"; it does not change in front of a verb."
+    },
+    {
+      "prompt": "¿___ estás? — Muy bien.",
+      "options": [
+        "Cómo",
+        "Quién",
+        "Cuál"
+      ],
+      "correct_index": 0,
+      "explanation": "\"How\" is \"cómo\"."
+    },
+    {
+      "prompt": "¿___ estudias español? — Porque me gusta.",
+      "options": [
+        "Cuándo",
+        "Porque",
+        "Por qué"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Why\" is two words with an accent; \"porque\" is \"because\"."
+    },
+    {
+      "prompt": "¿___ hermanos tienes? — Dos.",
+      "options": [
+        "Cuántos",
+        "Cuánto",
+        "Cuántas"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Hermanos\" is masculine plural: cuántos."
+    },
+    {
+      "prompt": "¿___ horas trabajas? — Ocho.",
+      "options": [
+        "Cuántos",
+        "Cuántas",
+        "Cuánto"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Horas\" is feminine plural: cuántas."
+    },
+    {
+      "prompt": "¿___ dónde eres? — De Cuba.",
+      "options": [
+        "De",
+        "En",
+        "A"
+      ],
+      "correct_index": 0,
+      "explanation": "\"From\" goes in front in Spanish: ¿de dónde?"
+    },
+    {
+      "prompt": "¿___ haces? — Leo un libro.",
+      "options": [
+        "Quién",
+        "Qué",
+        "Dónde"
+      ],
+      "correct_index": 1,
+      "explanation": "The answer is a thing or an action: qué."
+    },
+    {
+      "prompt": "¿Con ___ vives? — Con mi hermano.",
+      "options": [
+        "dónde",
+        "qué",
+        "quién"
+      ],
+      "correct_index": 2,
+      "explanation": "The answer is a person: con quién."
+    },
+    {
+      "prompt": "\"Do you eat meat?\" is ___",
+      "options": [
+        "¿Eres comer carne?",
+        "¿Comes carne?",
+        "¿Haces comer carne?"
+      ],
+      "correct_index": 1,
+      "explanation": "Spanish has no word for \"do\": the verb alone is enough."
+    },
+    {
+      "prompt": "¿___ agua quieres? — Un litro.",
+      "options": [
+        "Cuánto",
+        "Cuántas",
+        "Cuánta"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Agua\" is feminine: cuánta."
+    },
+    {
+      "prompt": "¿A qué ___ empieza la clase? — A las diez.",
+      "options": [
+        "vez",
+        "hora",
+        "tiempo"
+      ],
+      "correct_index": 1,
+      "explanation": "You ask for the time of day with \"hora\"."
+    }
+  ]
+}

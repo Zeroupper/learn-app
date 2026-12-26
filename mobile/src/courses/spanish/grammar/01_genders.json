@@ -1,0 +1,203 @@
+{
+  "id": "genders",
+  "title": "El o la",
+  "subtitle": "Every noun has a gender",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Two words for \"the\"",
+      "body": "English has one \"the\". Spanish has \"el\" for masculine nouns and \"la\" for feminine ones. It is not about people only: a book is masculine, a table is feminine. Learn the article together with the word.",
+      "examples": [
+        {
+          "target": "el libro",
+          "known": "the book"
+        },
+        {
+          "target": "la mesa",
+          "known": "the table"
+        },
+        {
+          "target": "el hombre",
+          "known": "the man"
+        },
+        {
+          "target": "la mujer",
+          "known": "the woman"
+        }
+      ]
+    },
+    {
+      "heading": "The ending helps",
+      "body": "Nouns in -o are mostly masculine, nouns in -a mostly feminine. Nouns in -ción, -sión, -dad and -tad are feminine.",
+      "examples": [
+        {
+          "target": "el vaso",
+          "known": "the glass"
+        },
+        {
+          "target": "la casa",
+          "known": "the house"
+        },
+        {
+          "target": "la canción",
+          "known": "the song"
+        },
+        {
+          "target": "la ciudad",
+          "known": "the city"
+        }
+      ]
+    },
+    {
+      "heading": "The exceptions you meet first",
+      "body": "\"El día\", \"el problema\", \"el idioma\" and \"el mapa\" end in -a but are masculine. \"La mano\" and \"la foto\" end in -o but are feminine.",
+      "examples": [
+        {
+          "target": "el día",
+          "known": "the day"
+        },
+        {
+          "target": "la mano",
+          "known": "the hand"
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "___ libro está en la mesa.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Libro\" ends in -o and is masculine: el libro."
+    },
+    {
+      "prompt": "___ casa es grande.",
+      "options": [
+        "La",
+        "El"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Casa\" ends in -a and is feminine: la casa."
+    },
+    {
+      "prompt": "___ día es largo.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Día\" ends in -a but is masculine: el día."
+    },
+    {
+      "prompt": "___ mano derecha",
+      "options": [
+        "el",
+        "la"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Mano\" ends in -o but is feminine: la mano."
+    },
+    {
+      "prompt": "___ ciudad es bonita.",
+      "options": [
+        "La",
+        "El"
+      ],
+      "correct_index": 0,
+      "explanation": "Nouns in -dad are feminine: la ciudad."
+    },
+    {
+      "prompt": "___ canción es nueva.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "Nouns in -ción are feminine: la canción."
+    },
+    {
+      "prompt": "___ problema es serio.",
+      "options": [
+        "La",
+        "El"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Problema\" ends in -a but is masculine: el problema."
+    },
+    {
+      "prompt": "___ foto es bonita.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Foto\" is short for \"fotografía\", so it is feminine: la foto."
+    },
+    {
+      "prompt": "___ mujer habla español.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "A woman is feminine: la mujer."
+    },
+    {
+      "prompt": "___ vaso está vacío.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Vaso\" ends in -o and is masculine: el vaso."
+    },
+    {
+      "prompt": "___ leche está fría.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Leche\" is feminine, as \"fría\" also shows: la leche."
+    },
+    {
+      "prompt": "___ idioma es fácil.",
+      "options": [
+        "La",
+        "El"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Idioma\" ends in -a but is masculine: el idioma."
+    },
+    {
+      "prompt": "___ universidad es famosa.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "Nouns in -dad are feminine: la universidad."
+    },
+    {
+      "prompt": "___ mapa es viejo.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mapa\" ends in -a but is masculine: el mapa."
+    },
+    {
+      "prompt": "___ ventana está abierta.",
+      "options": [
+        "El",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Ventana\" ends in -a and is feminine: la ventana."
+    }
+  ]
+}

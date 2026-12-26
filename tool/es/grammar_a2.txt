@@ -1,0 +1,376 @@
+## stem_change | Quiero, puedo, pido | Verbs that change in the middle
+# Three changes
+In the present the vowel before the ending changes: e to ie, o to ue, or e to i.
+- querer: quiero, quieres, quiere, queremos, quieren = to want
+- poder: puedo, puedes, puede, podemos, pueden = to be able to
+- pedir: pido, pides, pide, pedimos, piden = to ask for
+# Not with "nosotros"
+"We" keeps the vowel of the infinitive.
+- Queremos comer. = We want to eat.
+- Podemos esperar. = We can wait.
+# More of them
+e – ie: pensar, empezar, cerrar, entender, preferir. o – ue: dormir, volver, encontrar, costar. e – i: servir, repetir. "Jugar" is the only one with u – ue.
+- La clase empieza a las nueve. = The class starts at nine.
+- Juego al tenis. = I play tennis.
+? Yo ___ un café. | quiero | quero | quiere | "Querer" changes e to ie, and "yo" ends in -o: quiero.
+? ¿___ ayudarme? (you, a friend) | Puedes | Podes | Puede | "Poder" changes o to ue, and "tú" ends in -es: puedes.
+? Nosotros ___ salir ahora. | podemos | puedemos | pueden | "Nosotros" keeps the vowel of the infinitive: podemos.
+? La película ___ a las ocho. | empieza | empeza | empiezan | "Empezar" changes e to ie: empieza.
+? Ella ___ ocho horas. | duerme | dorme | duermen | "Dormir" changes o to ue: duerme.
+? Yo siempre ___ sopa. | pido | pedo | piedo | "Pedir" changes e to i, not to ie: pido.
+? ¿Cuánto ___ los zapatos? | cuestan | cuesta | costan | Several shoes, and "costar" changes o to ue: cuestan.
+? Nosotros ___ el español. | entendemos | entiendemos | entienden | "Nosotros" keeps the vowel of the infinitive: entendemos.
+? Los niños ___ en el parque. | juegan | jugan | juega | "Jugar" changes u to ue: juegan.
+? Ellos ___ mañana. | vuelven | volven | vuelve | "Volver" changes o to ue: vuelven.
+? ¿Qué ___ tú, té o café? | prefieres | preferes | prefiere | "Preferir" changes e to ie: prefieres.
+? El mesero ___ la comida. | sirve | serve | sierve | "Servir" changes e to i, not to ie: sirve.
+? Yo no ___ mis llaves. | encuentro | encontro | encuentra | "Encontrar" changes o to ue, and "yo" ends in -o: encuentro.
+? Nosotros ___ la puerta. | cerramos | cierramos | cierran | "Nosotros" keeps the vowel of the infinitive: cerramos.
+
+## irregular_yo | Hago, salgo, conozco | Irregular only with "I"
+# Verbs with -go
+hacer – hago, poner – pongo, salir – salgo, traer – traigo. "Tener", "venir" and "decir" have it too: tengo, vengo, digo.
+- Hago la cena. = I make dinner.
+- Salgo a las siete. = I leave at seven.
+# Verbs with -zco
+conocer – conozco, conducir – conduzco, traducir – traduzco.
+- Conozco a tu hermano. = I know your brother.
+# Very short ones
+saber – sé, ver – veo, dar – doy.
+- No sé. = I don't know.
+# The other persons
+They are regular with most of these: haces, sale, conocemos.
+- ¿A qué hora sales? = What time do you leave?
+? Yo ___ la cama por la mañana. | hago | hace | hazo | "Hacer" is "hago" with "yo".
+? Yo ___ de casa a las ocho. | salgo | salo | sale | "Salir" is "salgo" with "yo".
+? No ___ la respuesta. (I) | sé | sabo | sabe | "Saber" is "sé" with "yo".
+? Yo ___ a María. | conozco | conoco | conoce | "Conocer" is "conozco" with "yo".
+? Yo ___ la televisión por la noche. | veo | vo | ve | "Ver" is "veo" with "yo".
+? Yo te ___ un regalo. | doy | do | da | "Dar" is "doy" with "yo".
+? Yo ___ el libro en la mesa. | pongo | pono | pone | "Poner" is "pongo" with "yo".
+? Yo ___ el vino a la fiesta. | traigo | trao | trae | "Traer" is "traigo" with "yo".
+? Yo siempre ___ la verdad. | digo | dizo | dice | "Decir" is "digo" with "yo".
+? Yo ___ de mi oficina. | vengo | veno | viene | "Venir" is "vengo" with "yo".
+? Ella ___ mucho ruido. | hace | hago | haces | Only "yo" is irregular: ella hace.
+? ¿Tú ___ con tus amigos? | sales | salges | salgo | Only "yo" has the g: tú sales.
+? Nosotros ___ un buen restaurante. | conocemos | conozcemos | conozco | Only "yo" has -zco: conocemos.
+? Yo ___ textos del inglés. | traduzco | traduco | traduce | "Traducir" is "traduzco" with "yo".
+
+## reflexive | Me levanto | Verbs with "myself"
+# The extra word
+Many verbs of the daily routine carry me, te, se, nos, se.
+- me levanto, te levantas, se levanta, nos levantamos, se levantan = I get up, you get up ...
+# In front of the verb
+- Me ducho por la mañana. = I take a shower in the morning.
+- No se acuesta tarde. = She doesn't go to bed late.
+# After an infinitive
+It may also hang on to the infinitive. Both are right.
+- Voy a acostarme. / Me voy a acostar. = I am going to go to bed.
+# "The" hands, not "my" hands
+- Me lavo las manos. = I wash my hands.
+# A change of meaning
+ir – go, irse – leave. dormir – sleep, dormirse – fall asleep.
+- Me voy. = I'm leaving.
+? Yo ___ levanto a las siete. | me | mi | se | "Yo" goes with "me".
+? Ella ___ ducha por la noche. (takes a shower) | se | le | la | "Ella" goes with "se".
+? ¿A qué hora ___ acuestas? | te | tú | se | "Tú" goes with "te".
+? Nosotros ___ despertamos temprano. | nos | nosotros | se | "Nosotros" goes with "nos".
+? Los niños ___ visten solos. (get dressed) | se | les | los | "They" goes with "se".
+? Voy a ___. (wash myself) | lavarme | me lavar | lavarse | With "yo" it is "me", and it hangs on to the end of the infinitive.
+? Me lavo ___ manos. | las | mis | los | With your own body Spanish says "the": las manos.
+? ¿Cómo te ___? — Me llamo Ana. | llamas | llama | llamo | "Tú" ends in -as: te llamas.
+? Es tarde. ___ voy. (I'm leaving) | Me | Yo | Mi | "To leave" is "irse": me voy.
+? Mi padre ___ todos los días. (shaves himself) | se afeita | afeita se | le afeita | "Se" goes in front of the verb with its ending.
+? "I don't get up early" is ___. | no me levanto temprano | me no levanto temprano | no levanto me temprano | "No" comes first, then "me", then the verb.
+? ¿Ustedes ___ quedan en casa? | se | les | te | "Ustedes" goes with "se".
+? Siempre ___ en el sofá. (I fall asleep) | me duermo | duermo me | se duerme | "To fall asleep" is "dormirse": me duermo.
+? Tenemos que ___ ahora. | irnos | nos ir | irse | With "nosotros" it is "nos", at the end of the infinitive.
+
+## preterite | Hablé, comí, viví | The past: it happened once
+# The endings
+-ar: -é, -aste, -ó, -amos, -aron. -er and -ir share theirs: -í, -iste, -ió, -imos, -ieron.
+- Ayer hablé con Ana. = Yesterday I spoke with Ana.
+- Comimos a las dos. = We ate at two.
+# The accent matters
+"Hablo" is "I speak", "habló" is "he spoke".
+- Ella trabajó ayer. = She worked yesterday.
+# Small spelling changes with "yo"
+buscar – busqué, llegar – llegué, empezar – empecé.
+- Llegué tarde. = I arrived late.
+# When to use it
+For something finished: ayer, anoche, la semana pasada, en 2020.
+- Viví dos años en Chile. = I lived in Chile for two years.
+? Ayer yo ___ con mi madre. | hablé | hablo | habló | "Yesterday" needs the past, and "yo" ends in -é: hablé.
+? Anoche ella ___ pizza. | comió | come | comí | "Last night" needs the past, and "ella" ends in -ió: comió.
+? Ellos ___ una casa el año pasado. | compraron | compran | compraran | A finished past with "ellos" in an -ar verb: compraron.
+? ¿Tú ___ la carta ayer? | escribiste | escribes | escribió | "Yesterday" needs the past, and "tú" ends in -iste.
+? Nosotros ___ en México en 2010. | vivimos | vivemos | vivieron | -ir verbs end in -imos with "nosotros", in the present and in the past.
+? Él ___ ayer hasta las diez. | trabajó | trabajo | trabaja | "Trabajó" with an accent is "he worked"; "trabajo" is "I work".
+? Yo ___ tarde a la clase ayer. | llegué | llegé | llegó | "Llegar" is written with gu before é: llegué.
+? Yo ___ mis llaves toda la mañana. | busqué | buscé | buscó | "Buscar" is written with qu before é: busqué.
+? Mis abuelos ___ de Italia en 1950. | salieron | salen | salió | A finished past with "they": salieron.
+? La tienda ___ a las seis ayer. | cerró | cierra | cierró | "Cerrar" does not change its vowel in the past: cerró.
+? Yo ___ un buen libro la semana pasada. | leí | leo | leyó | "Last week" needs the past, and "yo" ends in -í: leí.
+? Ana y yo ___ mucho anoche. | bailamos | bailaron | bailemos | Ana and I are "we": bailamos.
+? ¿Ustedes ___ la película anoche? | vieron | ven | vio | "Last night" needs the past, and "ustedes" ends in -ieron: vieron.
+? El tren ___ hace diez minutos. | salió | sale | salí | "Ten minutes ago" is finished, and the train is "it": salió.
+
+## irregular_preterite | Fui, tuve, hice | The irregular past
+# Ser and ir are the same
+fui, fuiste, fue, fuimos, fueron. The sentence shows which one is meant.
+- Fui al mercado. = I went to the market.
+- Fue un buen día. = It was a good day.
+# A new stem
+tener – tuve, estar – estuve, poder – pude, poner – puse, saber – supe, hacer – hice, querer – quise, venir – vine, decir – dije, traer – traje. The endings are -e, -iste, -o, -imos, -ieron, without accents.
+- Tuve un problema. = I had a problem.
+- Él hizo la cena. = He made dinner.
+# Only -eron after j
+- Dijeron la verdad. = They told the truth.
+# Dar
+di, diste, dio, dimos, dieron.
+- Me dio un beso. = She gave me a kiss.
+? Ayer yo ___ al cine. | fui | fue | voy | "Ir" is "fui" with "yo" in the past.
+? La fiesta ___ muy divertida anoche. | fue | fui | es | "Ser" is "fue" for one thing in the past.
+? Yo ___ que trabajar ayer. | tuve | tení | tuvo | "Tener" has the stem tuv-, and "yo" ends in -e: tuve.
+? ¿Qué ___ tú el sábado pasado? | hiciste | haciste | hizo | "Hacer" has the stem hic-, and "tú" ends in -iste.
+? Ella no ___ venir ayer. | pudo | podió | pude | "Poder" has the stem pud-, and "ella" ends in -o: pudo.
+? Ellos me ___ la verdad. | dijeron | dijieron | decieron | "Decir" has the stem dij-, with -eron after the j.
+? Mi hermano ___ el pastel ayer. | hizo | hico | hice | "He made" is written with z: hizo.
+? Nosotros ___ en Madrid el verano pasado. | estuvimos | estamos | estuvieron | "Estar" has the stem estuv-, and "we" ends in -imos.
+? Yo ___ las llaves en la mesa anoche. | puse | poní | puso | "Poner" has the stem pus-, and "yo" ends in -e: puse.
+? ¿Quién ___ el vino? | trajo | trayó | traje | "Traer" has the stem traj-, and "who" ends in -o: trajo.
+? Mis amigos ___ a mi casa el domingo pasado. | vinieron | venieron | vino | "Venir" has the stem vin-, and "they" ends in -ieron.
+? Ella me ___ un libro ayer. | dio | dió | di | "Dio" is one syllable and has no accent; "di" is "I gave".
+? Ellos ___ a Perú en 2019. | fueron | fuimos | van | "Ir" is "fueron" with "they" in the past.
+? Yo ___ un ruido y salí. | oí | oigo | oyó | The past with "yo": oí. "Oyó" is "he heard".
+
+## imperfect | Hablaba, comía | The past: it used to be so
+# The endings
+-ar: -aba, -abas, -aba, -ábamos, -aban. -er and -ir: -ía, -ías, -ía, -íamos, -ían.
+- Vivíamos en el campo. = We used to live in the countryside.
+- Ella trabajaba mucho. = She used to work a lot.
+# Only three are irregular
+ser: era, eras, era, éramos, eran. ir: iba, ibas, iba, íbamos, iban. ver: veía, veías, veía, veíamos, veían.
+- Cuando era niño, iba a la playa. = When I was a child, I used to go to the beach.
+# When to use it
+For habits, descriptions, age and the time in the past, and for what was going on.
+- Eran las diez. = It was ten o'clock.
+- Llovía. = It was raining.
+? De niño, yo ___ en un pueblo. | vivía | vivías | vivo | A situation in childhood: imperfect, vivía.
+? Antes ella ___ mucho. (used to smoke) | fumaba | fumía | fuma | -ar verbs take -aba: fumaba.
+? Cuando ___ niños, jugábamos en la calle. | éramos | era | somos | "When we were children" is a background: éramos.
+? Cada verano nosotros ___ a la playa. (used to go) | íbamos | iban | vamos | A habit in the past: "ir" is "íbamos" with "we".
+? ___ las tres de la mañana. (It was) | Eran | Era | Son | The time in the past takes "eran" from two o'clock on.
+? Mi abuela ___ muy bien. (used to cook) | cocinaba | cocinía | cocina | -ar verbs take -aba: cocinaba.
+? Yo ___ diez años en 2005. | tenía | tuví | tengo | Age in the past takes the imperfect: tenía.
+? Ellos ___ español en casa. (used to speak) | hablaban | hablían | hablan | -ar verbs take -aban: hablaban.
+? Antes tú ___ más. (used to read) | leías | leabas | lees | -er verbs take -ías: leías.
+? La casa ___ grande y vieja, y nos gustaba mucho. | era | eras | fui | Describing in the past takes the imperfect: era.
+? Mi abuelo ___ la televisión todas las noches. (used to watch) | veía | vía | ve | "Ver" keeps its e: veía.
+? Nosotros ___ temprano los domingos. (used to eat) | comíamos | comábamos | comemos | -er verbs take -íamos: comíamos.
+? En la foto antigua, él ___ el pelo largo. | tenía | tenaba | tuvía | -er verbs take -ía on the regular stem: tenía.
+? ¿Adónde ___ tú de vacaciones cuando eras niño? | ibas | iba | vas | A habit in the past: "ir" is "ibas" with "tú".
+
+## two_pasts | Comía cuando llegaste | Which past?
+# A film and a photo
+The imperfect is the film running in the background, the preterite is the click of the camera.
+- Dormía cuando sonó el teléfono. = I was sleeping when the phone rang.
+- Llovía y entramos en un café. = It was raining and we went into a café.
+# Words that help
+Preterite: ayer, anoche, de repente, una vez, el lunes pasado. Imperfect: siempre, antes, todos los días, mientras, de niño.
+- De repente empezó a llover. = Suddenly it started to rain.
+- Todos los días caminaba al trabajo. = Every day I used to walk to work.
+? Yo dormía cuando de repente ___ el teléfono. | sonó | sonaba | suena | The ring interrupts the sleep: preterite.
+? Cuando llegué, ellos ___. (were eating) | comían | comieron | comen | It was going on when I arrived: imperfect.
+? De repente ___ un ruido fuerte. (we heard) | oímos | oíamos | oyen | "Suddenly" is one moment: preterite.
+? Todos los veranos mi familia ___ a la costa. (used to go) | iba | fue | va | A habit: imperfect.
+? Ayer ___ un correo de Ana. (I received) | recibí | recibía | recibo | "Yesterday" and once: preterite.
+? Mientras yo ___, él leía. (was cooking) | cocinaba | cociné | cocino | Two things going on side by side: imperfect.
+? ___ sol y los niños jugaban cuando llegamos. (It was sunny) | Hacía | Hará | Hace | The background of a story: imperfect.
+? Anoche Juan ___ a las once y no volvió. (went out) | salió | salía | sale | One finished event last night: preterite.
+? Mi primer carro ___ rojo. (was) | era | eras | es | A description in the past: imperfect.
+? Una vez ___ a un actor famoso. (I saw) | vi | veía | veo | "Once" is a single event: preterite.
+? Yo ___ en el parque cuando te vi. (was walking) | caminaba | caminé | camino | It was going on when I saw you: imperfect.
+? De repente, a las ocho en punto, ___ a llover y corrimos a casa. | empezó | empezaba | empezará | It started at one exact moment: preterite.
+? Cuando yo ___ joven, no había internet. (was) | era | fui | soy | A background situation: imperfect.
+? El lunes pasado mi hermana ___ un bebé. (gave birth to) | tuvo | tenía | tiene | A birth is one event with a date: preterite.
+
+## direct_object | Lo, la, los, las | Him, her, it, them
+# The forms
+me (me), te (you), lo (him, it), la (her, it), nos (us), los, las (them).
+- ¿El libro? Lo tengo. = The book? I have it.
+- ¿Las llaves? No las veo. = The keys? I don't see them.
+# In front of the verb
+- La conozco. = I know her.
+- No te entiendo. = I don't understand you.
+# After an infinitive
+It may also hang on to the end. Both are right.
+- Quiero comprarlo. / Lo quiero comprar. = I want to buy it.
+# "A" in front of people
+When the object is a person, Spanish puts "a" before it.
+- Veo a María. = I see María.
+- Busco a mi hermano. = I am looking for my brother.
+? ¿Tienes el boleto? — Sí, ___ tengo. | lo | la | le | "El boleto" is masculine: lo.
+? ¿Dónde está la leche? — No ___ veo. | la | lo | le | "La leche" is feminine: la.
+? ¿Compras los tomates? — Sí, ___ compro. | los | las | lo | "Los tomates" is masculine plural: los.
+? ¿Conoces a mis hermanas? — No, no ___ conozco. | las | los | la | "Mis hermanas" is feminine plural: las.
+? Ana, no ___ entiendo. (you) | te | tú | ti | "You" as the object is "te".
+? ¿___ ayudas, por favor? (me) | Me | Mi | Yo | "Me" as the object is "me".
+? Veo ___ Pedro en la calle. | a | de | en | A person as the object takes "a".
+? "I have it" (el libro) is ___. | lo tengo | tengo lo | lo tener | The pronoun goes in front of the verb with its ending.
+? Quiero ___. (buy it, el carro) | comprarlo | lo comprar | comprarla | At the end of the infinitive, and "carro" is masculine.
+? "I don't see her" is ___. | no la veo | la no veo | no veo la | First "no", then the pronoun, then the verb.
+? Nuestros padres ___ llaman los domingos. (us) | nos | nosotros | se | "Us" is "nos".
+? ¿Las flores? Voy a ___. (buy them) | comprarlas | comprarlos | las comprar | "Las flores" is feminine plural, at the end of the infinitive.
+? Busco ___ mi perro. ¡Es de la familia! | a | en | de | A pet you love is treated like a person: a mi perro.
+? ¿La película? Ya ___ vi. | la | lo | le | "La película" is feminine: la.
+
+## indirect_object | Me, te, le | To me, to you, to her
+# The forms
+me, te, le (to him, to her, to you polite), nos, les (to them, to you all).
+- Le doy el libro. = I give him the book.
+- ¿Me traes un café? = Will you bring me a coffee?
+# "Le" stays with the name
+Spanish says it twice.
+- Le escribo a Ana. = I am writing to Ana.
+- Les compro un regalo a mis padres. = I am buying my parents a present.
+# Verbs that love it
+dar, decir, escribir, enviar, preguntar, contar, enseñar, prestar. And those like gustar: doler, encantar, interesar, parecer.
+- Me duele la cabeza. = My head hurts.
+- Nos interesa la historia. = We are interested in history.
+? ___ doy un regalo a mi madre. | Le | La | Se | "To my mother" is "le", also with the name there.
+? ¿___ prestas tu bolígrafo? (to me) | Me | Yo | Mi | "To me" is "me".
+? ___ escribo a mis amigos cada semana. | Les | Los | Le | "To my friends" is several people: les.
+? Ella ___ dijo la verdad a nosotros. | nos | les | se | "To us" is "nos".
+? Me ___ la cabeza. | duele | duelen | duelo | One head: the verb is singular.
+? Me ___ los pies. | duelen | duele | duelo | Several feet: the verb is plural.
+? A Luis ___ duele la espalda. | le | lo | se | "To Luis" is "le".
+? ¿Qué ___ parece la casa? (to you, a friend) | te | tú | ti | "To you" is "te".
+? ___ mandé un mensaje a Pedro. | Le | Lo | La | The message goes to Pedro: le.
+? A mí ___ encanta el chocolate. | me | mi | yo | "To me" is "me", also after "a mí".
+? El maestro ___ enseña español a los niños. | les | los | le | "To the children" is several people: les.
+? Voy a ___ a mi jefe. (tell him) | decirle | decirles | le decir | "To him" is "le", hung on to the end of the infinitive.
+? A nosotros nos ___ las películas viejas. | interesan | interesa | interesamos | Several films interest us: plural.
+? A ustedes ___ traigo la cuenta ahora. | les | los | se | "To you all" is "les".
+
+## por_para | Por o para | Two words for "for"
+# Para looks forward
+A goal, a person who gets it, a deadline, a destination, an opinion.
+- Es para ti. = It is for you.
+- Estudio para aprender. = I study in order to learn.
+- Es para mañana. = It is for tomorrow.
+# Por looks back or passes through
+A reason, an exchange, a duration, a way through, a means.
+- Gracias por la ayuda. = Thanks for the help.
+- Pagué diez dólares por el libro. = I paid ten dollars for the book.
+- Caminamos por el parque. = We walked through the park.
+- Hablamos por teléfono. = We talked on the phone.
+# Fixed phrases
+por favor, por ejemplo, por fin, por eso, por la mañana.
+- Trabajo por la mañana. = I work in the morning.
+? Este regalo es ___ mi madre. | para | por | The person who gets it: para.
+? Gracias ___ todo. | por | para | You thank for a reason: por.
+? Estudio español ___ viajar. | para | por | "In order to" is "para".
+? Pagué veinte dólares ___ la camisa. | por | para | An exchange, money for a thing: por.
+? Caminamos ___ la playa. (along) | por | para | Moving along or through a place: por.
+? La tarea es ___ el lunes. | para | por | A deadline: para.
+? Hablamos ___ teléfono. | por | para | The means you use: por.
+? Mañana salimos ___ Lima. (our destination) | para | por | Where you are heading: para.
+? ___ Ana, es una buena idea. (in her opinion) | Para | Por | Somebody's opinion: para Ana.
+? Trabajo ___ la mañana. | por | para | Parts of the day take "por".
+? Llegamos tarde ___ la lluvia. | por | para | The reason: por.
+? Necesito un vaso ___ el agua. | para | por | The use of a thing: para.
+? Viajamos en tren ___ tres horas. | por | para | How long it lasts: por.
+? Hay que comer ___ vivir. | para | por | "In order to" is "para".
+
+## comparison | Más que, tan como | Comparing things
+# More and less
+"Más ... que" and "menos ... que".
+- Ana es más alta que Luis. = Ana is taller than Luis.
+- Este hotel es menos caro que el otro. = This hotel is less expensive than the other one.
+# As ... as
+"Tan ... como" with an adjective, "tanto ... como" with a noun. "Tanto" agrees.
+- Soy tan alto como mi padre. = I am as tall as my father.
+- Tengo tantos libros como tú. = I have as many books as you.
+# Four irregular ones
+bueno – mejor, malo – peor, mayor (older), menor (younger).
+- Mi hermano mayor = my older brother
+# The most
+Add the article. "In" is "de".
+- Es la ciudad más grande del país. = It is the biggest city in the country.
+? Mi casa es más pequeña ___ tu casa. | que | como | de | "Than" is "que".
+? Soy tan alto ___ mi hermano. | como | que | de | "Tan" goes with "como".
+? Este café es ___ que el otro. (better) | mejor | más bien | bueno | "Better" is "mejor".
+? Mi hermana ___ tiene quince años y yo veinte. (younger) | menor | más pequeño | mayor | She has fewer years: menor.
+? El tren es ___ rápido que el autobús. | más | tan | tanto | "Faster than" is "más rápido que".
+? Tengo ___ amigos como tú. | tantos | tan | tantas | A noun follows, masculine plural: tantos.
+? Es el restaurante ___ caro de la ciudad. | más | mayor | tan | "The most expensive" is "el más caro".
+? Es la mejor película ___ mundo. | del | que el | al | After "the best", "in" is "de": del mundo.
+? Hoy hace ___ frío que ayer. (less) | menos | menor | más poco | "Less" is "menos".
+? Mi abuelo es ___ que mi abuela. (older) | mayor | mejor | menor | "Older" is "mayor"; "mejor" is "better".
+? No tengo ___ dinero como ella. | tanto | tan | tantos | A noun follows, masculine singular: tanto.
+? Este hotel es ___ que el otro. (worse) | peor | más mal | mejor | "Worse" is "peor".
+? Ella habla ___ bien como tú. | tan | tanto | más | Before "bien" it is "tan ... como".
+? Ana es ___ más alta de la clase. | la | el | una | "The tallest" with a girl: la más alta.
+
+## progressive | Estoy comiendo | Doing it right now
+# Estar and -ndo
+-ar verbs take -ando, -er and -ir verbs take -iendo.
+- Estoy trabajando. = I am working.
+- Están comiendo. = They are eating.
+# Spelling
+leer – leyendo, oír – oyendo. e – i: pedir – pidiendo, decir – diciendo. o – u: dormir – durmiendo.
+- El bebé está durmiendo. = The baby is sleeping.
+# Only for right now
+For plans Spanish uses the present or "ir a", not this form.
+- Mañana trabajo. = I am working tomorrow.
+# Where the pronoun goes
+- Lo estoy leyendo. / Estoy leyéndolo. = I am reading it.
+? Estoy ___ una carta. | escribiendo | escribir | escribando | -ir verbs take -iendo.
+? Ella está ___ por teléfono. | hablando | habliendo | hablar | -ar verbs take -ando.
+? ¿Qué ___ haciendo tú? | estás | eres | está | This form is made with "estar", and "tú" takes "estás".
+? Los niños están ___. (sleeping) | durmiendo | dormiendo | dormir | "Dormir" changes o to u: durmiendo.
+? Estoy ___ un libro muy bueno. | leyendo | leiendo | leer | Between two vowels the i becomes y: leyendo.
+? Nosotros ___ cocinando. | estamos | somos | están | "Estar", and "we" takes "estamos".
+? "I am working tomorrow" is ___. | mañana trabajo | mañana estoy trabajar | mañana soy trabajando | For a plan Spanish uses the plain present.
+? ¿El correo? Lo estoy ___. | escribiendo | escribo | escribiéndo | "Lo" stands in front already, and the plain form has no accent.
+? Ana está ___ la cena. | preparando | prepariendo | prepara | -ar verbs take -ando.
+? Ellos están ___ agua. | bebiendo | bebando | beber | -er verbs take -iendo.
+? ¿Qué estás ___? No te oigo. | diciendo | deciendo | decir | "Decir" changes e to i: diciendo.
+? Ahora mismo ___ lloviendo. | está | es | hay | "Estar" for what is going on: está lloviendo.
+? El mesero está ___ la comida. | sirviendo | serviendo | servir | "Servir" changes e to i: sirviendo.
+? ¿Ustedes ___ esperando el autobús? | están | son | estás | "Ustedes" takes "están".
+
+## commands | Habla, come, ven | Telling a friend what to do
+# The simple form
+For a friend, take the form of he and she.
+- ¡Habla más despacio! = Speak more slowly!
+- ¡Come la sopa! = Eat the soup!
+# Eight short ones
+decir – di, hacer – haz, ir – ve, poner – pon, salir – sal, ser – sé, tener – ten, venir – ven.
+- ¡Ven aquí! = Come here!
+- ¡Ten cuidado! = Be careful!
+# Don't!
+With "no" the vowel changes: -ar verbs take -es, -er and -ir verbs take -as.
+- ¡No hables! = Don't speak!
+- ¡No comas eso! = Don't eat that!
+# Polite and to several people
+The same changed vowel: hable, coma (usted), hablen, coman (ustedes).
+- Espere un momento, por favor. = Wait a moment, please.
+# Pronouns
+They hang on to the end, but stand in front after "no".
+- ¡Llámame! ¡No me llames! = Call me! Don't call me!
+? ¡___ aquí, Ana! (come) | Ven | Viene | Vienes | "Venir" is short for a friend: ven.
+? ¡___ la ventana, Luis! (open) | Abre | Abres | Abras | To a friend, take the form of he and she: abre.
+? ¡No ___ tan rápido, Ana! (speak) | hables | habla | hablas | After "no", -ar verbs take -es.
+? ¡No ___ eso, hijo! (eat) | comas | come | comes | After "no", -er verbs take -as.
+? ¡___ tu tarea, Pedro! (do) | Haz | Hace | Haces | "Hacer" is short for a friend: haz.
+? ¡___ la verdad, Ana! (tell) | Di | Dice | Dé | "Decir" is short for a friend: di.
+? ___ un momento, señor. (wait) | Espere | Espera | Esperes | To "usted" the vowel changes: espere.
+? ¡___ mañana, Ana! (call me) | Llámame | Me llama | Llamarme | The pronoun hangs on to the end, and the accent keeps the stress.
+? ¡No ___ ahora, Ana! (call me) | me llames | llámame | llamesme | After "no" the pronoun stands in front.
+? ¡___ cuidado, Luis! (be careful) | Ten | Tiene | Tienes | "Tener" is short for a friend: ten.
+? Niños, ___ las manos. (wash) | lávense | lávate | lávese | To several people: laven, with "se" at the end.
+? ¡No ___ sin mí, Ana! (go) | vayas | ve | vas | "Ir" is irregular after "no": no vayas.
+? ¡___ de aquí, perro! (get out) | Sal | Sale | Salgas | "Salir" is short: sal.
+? Señores, ___ por aquí, por favor. (come this way) | pasen | pasan | pasa | To several people the vowel changes: pasen.

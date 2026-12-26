@@ -1,0 +1,216 @@
+{
+  "id": "articles",
+  "title": "Un, una, los, las",
+  "subtitle": "\"A\", \"the\" and more than one",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "\"A\" and \"some\"",
+      "body": "\"A\" is \"un\" for masculine and \"una\" for feminine nouns. In the plural, \"unos\" and \"unas\" mean \"some\".",
+      "examples": [
+        {
+          "target": "un perro",
+          "known": "a dog"
+        },
+        {
+          "target": "una silla",
+          "known": "a chair"
+        },
+        {
+          "target": "unos libros",
+          "known": "some books"
+        }
+      ]
+    },
+    {
+      "heading": "\"The\" for several things",
+      "body": "\"El\" becomes \"los\", \"la\" becomes \"las\".",
+      "examples": [
+        {
+          "target": "los perros",
+          "known": "the dogs"
+        },
+        {
+          "target": "las sillas",
+          "known": "the chairs"
+        }
+      ]
+    },
+    {
+      "heading": "Making the plural",
+      "body": "Add -s after a vowel and -es after a consonant. A final -z becomes -ces.",
+      "examples": [
+        {
+          "target": "la flor – las flores",
+          "known": "the flower – the flowers"
+        },
+        {
+          "target": "el lápiz – los lápices",
+          "known": "the pencil – the pencils"
+        }
+      ]
+    },
+    {
+      "heading": "No \"a\" with jobs",
+      "body": "After \"to be\", Spanish drops the \"a\" in front of a job.",
+      "examples": [
+        {
+          "target": "Ella es maestra.",
+          "known": "She is a teacher."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Tengo ___ perro.",
+      "options": [
+        "una",
+        "unos",
+        "un"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Perro\" is masculine and it is one dog: un perro."
+    },
+    {
+      "prompt": "Compro ___ camisa.",
+      "options": [
+        "un",
+        "una",
+        "unas"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Camisa\" is feminine and it is one shirt: una camisa."
+    },
+    {
+      "prompt": "___ niños juegan en el parque.",
+      "options": [
+        "Los",
+        "El",
+        "Las"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Niños\" is masculine plural: los niños."
+    },
+    {
+      "prompt": "___ sillas son nuevas.",
+      "options": [
+        "Los",
+        "Las",
+        "La"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Sillas\" is feminine plural: las sillas."
+    },
+    {
+      "prompt": "The plural of \"flor\" is ___.",
+      "options": [
+        "flors",
+        "floras",
+        "flores"
+      ],
+      "correct_index": 2,
+      "explanation": "After a consonant add -es: flores."
+    },
+    {
+      "prompt": "The plural of \"lápiz\" is ___.",
+      "options": [
+        "lápices",
+        "lápizes",
+        "lápizs"
+      ],
+      "correct_index": 0,
+      "explanation": "A final -z becomes -ces: lápices."
+    },
+    {
+      "prompt": "The plural of \"casa\" is ___.",
+      "options": [
+        "casa",
+        "casaes",
+        "casas"
+      ],
+      "correct_index": 2,
+      "explanation": "After a vowel add only -s: casas."
+    },
+    {
+      "prompt": "The plural of \"ciudad\" is ___.",
+      "options": [
+        "ciudades",
+        "ciudadas",
+        "ciudads"
+      ],
+      "correct_index": 0,
+      "explanation": "After a consonant add -es: ciudades."
+    },
+    {
+      "prompt": "Mi hermana es ___. (a doctor, just the job)",
+      "options": [
+        "la doctora",
+        "una doctora",
+        "doctora"
+      ],
+      "correct_index": 2,
+      "explanation": "Spanish has no article in front of a job on its own."
+    },
+    {
+      "prompt": "Hay ___ mesa en la cocina.",
+      "options": [
+        "una",
+        "unas",
+        "un"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mesa\" is feminine and it is one table: una mesa."
+    },
+    {
+      "prompt": "___ días son largos.",
+      "options": [
+        "Las",
+        "El",
+        "Los"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Día\" is masculine, so in the plural: los días."
+    },
+    {
+      "prompt": "___ manos están limpias.",
+      "options": [
+        "Las",
+        "La",
+        "Los"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Mano\" is feminine, so in the plural: las manos."
+    },
+    {
+      "prompt": "Quiero ___ café, por favor.",
+      "options": [
+        "unas",
+        "un",
+        "una"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Café\" is masculine: un café."
+    },
+    {
+      "prompt": "The plural of \"el tren\" is ___.",
+      "options": [
+        "las trenes",
+        "los trenes",
+        "los trens"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Tren\" is masculine and ends in a consonant: los trenes."
+    },
+    {
+      "prompt": "Tengo ___ amigos en México. (some)",
+      "options": [
+        "unas",
+        "unos",
+        "un"
+      ],
+      "correct_index": 1,
+      "explanation": "\"Amigos\" is masculine plural: unos amigos."
+    }
+  ]
+}

@@ -1,0 +1,198 @@
+{
+  "id": "know",
+  "title": "Saber o conocer",
+  "subtitle": "Two words for \"know\"",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "Saber: facts and skills",
+      "body": "You know something you could say, or how to do something.",
+      "examples": [
+        {
+          "target": "Sé dónde vive.",
+          "known": "I know where he lives."
+        },
+        {
+          "target": "¿Sabes nadar?",
+          "known": "Can you swim?"
+        }
+      ]
+    },
+    {
+      "heading": "Conocer: people and places",
+      "body": "You have met them or been there.",
+      "examples": [
+        {
+          "target": "Conozco a tu jefe.",
+          "known": "I know your boss."
+        },
+        {
+          "target": "No conocemos Madrid.",
+          "known": "We don't know Madrid."
+        }
+      ]
+    },
+    {
+      "heading": "In the past",
+      "body": "\"Supe\" is \"I found out\", \"conocí\" is \"I met\" for the first time.",
+      "examples": [
+        {
+          "target": "Conocí a mi esposa en Lima.",
+          "known": "I met my wife in Lima."
+        }
+      ]
+    },
+    {
+      "heading": "Can: saber or poder?",
+      "body": "\"Saber\" is having learnt it, \"poder\" is being able to at the moment.",
+      "examples": [
+        {
+          "target": "Sé cocinar, pero hoy no puedo.",
+          "known": "I can cook, but today I can't."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "¿___ a mi hermana? (do you know)",
+      "options": [
+        "Puedes",
+        "Sabes",
+        "Conoces"
+      ],
+      "correct_index": 2,
+      "explanation": "A person takes \"conocer\"."
+    },
+    {
+      "prompt": "No ___ dónde está el hotel. (I know)",
+      "options": [
+        "puedo",
+        "sé",
+        "conozco"
+      ],
+      "correct_index": 1,
+      "explanation": "A fact you could say takes \"saber\"."
+    },
+    {
+      "prompt": "Mi hijo ya ___ leer. (can)",
+      "options": [
+        "sabe",
+        "está",
+        "conoce"
+      ],
+      "correct_index": 0,
+      "explanation": "Something you have learnt to do takes \"saber\"."
+    },
+    {
+      "prompt": "Nosotros ___ bien esta ciudad.",
+      "options": [
+        "podemos",
+        "conocemos",
+        "sabemos"
+      ],
+      "correct_index": 1,
+      "explanation": "A place takes \"conocer\"."
+    },
+    {
+      "prompt": "¿___ qué hora es?",
+      "options": [
+        "Conoces",
+        "Puedes",
+        "Sabes"
+      ],
+      "correct_index": 2,
+      "explanation": "A fact takes \"saber\"."
+    },
+    {
+      "prompt": "Ayer ___ a la madre de Ana. (I met)",
+      "options": [
+        "conocí",
+        "conocía",
+        "supe"
+      ],
+      "correct_index": 0,
+      "explanation": "To meet for the first time is the preterite of \"conocer\"."
+    },
+    {
+      "prompt": "Ella ___ tocar la guitarra. (can)",
+      "options": [
+        "está",
+        "conoce",
+        "sabe"
+      ],
+      "correct_index": 2,
+      "explanation": "A skill takes \"saber\"."
+    },
+    {
+      "prompt": "¿___ un buen restaurante por aquí? (do you know)",
+      "options": [
+        "Sabes",
+        "Conoces",
+        "Eres"
+      ],
+      "correct_index": 1,
+      "explanation": "A place takes \"conocer\"."
+    },
+    {
+      "prompt": "No ___ si viene mañana. (I know)",
+      "options": [
+        "sé",
+        "conozco",
+        "soy"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Whether he is coming\" is a fact: saber."
+    },
+    {
+      "prompt": "Hoy no ___ nadar: me duele el brazo. (I can)",
+      "options": [
+        "puedo",
+        "conozco",
+        "sé"
+      ],
+      "correct_index": 0,
+      "explanation": "You have learnt it, but today you are not able to: poder."
+    },
+    {
+      "prompt": "Ayer ___ que están casados. (I found out)",
+      "options": [
+        "sabía",
+        "supe",
+        "conocí"
+      ],
+      "correct_index": 1,
+      "explanation": "To find out is the preterite of \"saber\"."
+    },
+    {
+      "prompt": "¿Alguien ___ la respuesta?",
+      "options": [
+        "puede",
+        "está",
+        "sabe"
+      ],
+      "correct_index": 2,
+      "explanation": "An answer is something you can say: saber."
+    },
+    {
+      "prompt": "Mis padres no ___ a mi novio.",
+      "options": [
+        "pueden",
+        "saben",
+        "conocen"
+      ],
+      "correct_index": 2,
+      "explanation": "A person takes \"conocer\"."
+    },
+    {
+      "prompt": "Yo ___ hablar tres idiomas. (I can)",
+      "options": [
+        "estoy",
+        "conozco",
+        "sé"
+      ],
+      "correct_index": 2,
+      "explanation": "A skill takes \"saber\"."
+    }
+  ]
+}

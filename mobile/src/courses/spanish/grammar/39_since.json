@@ -1,0 +1,208 @@
+{
+  "id": "since",
+  "title": "Hace dos años que",
+  "subtitle": "For how long, how long ago",
+  "level": "b1",
+  "sections": [
+    {
+      "heading": "It is still going on",
+      "body": "\"Hace\", the time, \"que\" and the present. Or the present with \"desde hace\".",
+      "examples": [
+        {
+          "target": "Hace dos años que vivo aquí.",
+          "known": "I have lived here for two years."
+        },
+        {
+          "target": "Vivo aquí desde hace dos años.",
+          "known": "I have lived here for two years."
+        }
+      ]
+    },
+    {
+      "heading": "How long ago",
+      "body": "With the past, \"hace\" means \"ago\".",
+      "examples": [
+        {
+          "target": "Llegué hace una semana.",
+          "known": "I arrived a week ago."
+        }
+      ]
+    },
+    {
+      "heading": "Since a date",
+      "body": "\"Desde\" with a point in time.",
+      "examples": [
+        {
+          "target": "Trabajo aquí desde 2020.",
+          "known": "I have worked here since 2020."
+        }
+      ]
+    },
+    {
+      "heading": "Llevar",
+      "body": "Very common: \"llevar\", the time and -ndo.",
+      "examples": [
+        {
+          "target": "Llevo dos años estudiando español.",
+          "known": "I have been studying Spanish for two years."
+        }
+      ]
+    },
+    {
+      "heading": "Just done, again, no longer",
+      "body": "acabar de (have just), volver a (again), dejar de (stop), seguir and -ndo (still).",
+      "examples": [
+        {
+          "target": "Acabo de comer.",
+          "known": "I have just eaten."
+        },
+        {
+          "target": "Volvió a llamar.",
+          "known": "He called again."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Hace tres años que ___ aquí. (I have lived)",
+      "options": [
+        "viví",
+        "vivo",
+        "viviré"
+      ],
+      "correct_index": 1,
+      "explanation": "It is still going on: the present."
+    },
+    {
+      "prompt": "Llegué ___ una semana. (ago)",
+      "options": [
+        "desde",
+        "hace",
+        "por"
+      ],
+      "correct_index": 1,
+      "explanation": "\"A week ago\" is \"hace una semana\"."
+    },
+    {
+      "prompt": "Trabajo aquí ___ 2019.",
+      "options": [
+        "desde",
+        "hace",
+        "para"
+      ],
+      "correct_index": 0,
+      "explanation": "A point in time takes \"desde\"."
+    },
+    {
+      "prompt": "___ dos años estudiando español. (I have been)",
+      "options": [
+        "Soy",
+        "Estoy",
+        "Llevo"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Llevar\", the time and -ndo."
+    },
+    {
+      "prompt": "Vivo en Quito ___ cinco años.",
+      "options": [
+        "desde hace",
+        "desde",
+        "hace que"
+      ],
+      "correct_index": 0,
+      "explanation": "A length of time takes \"desde hace\"."
+    },
+    {
+      "prompt": "Acabo ___ comer.",
+      "options": [
+        "de",
+        "a",
+        "que"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Have just\" is \"acabar de\"."
+    },
+    {
+      "prompt": "Ella volvió ___ llamar. (again)",
+      "options": [
+        "de",
+        "a",
+        "en"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To do again\" is \"volver a\"."
+    },
+    {
+      "prompt": "Mi padre dejó ___ fumar.",
+      "options": [
+        "de",
+        "que",
+        "a"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To stop doing\" is \"dejar de\"."
+    },
+    {
+      "prompt": "¿Cuánto tiempo ___ que me esperas?",
+      "options": [
+        "es",
+        "desde",
+        "hace"
+      ],
+      "correct_index": 2,
+      "explanation": "\"How long\" is \"¿cuánto tiempo hace que ...?\""
+    },
+    {
+      "prompt": "Todavía sigo ___ en el banco.",
+      "options": [
+        "trabajando",
+        "trabajar",
+        "trabajado"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Still doing\" is \"seguir\" and -ndo."
+    },
+    {
+      "prompt": "Llevamos una hora ___.",
+      "options": [
+        "esperar",
+        "esperado",
+        "esperando"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Llevar\", the time and -ndo."
+    },
+    {
+      "prompt": "Nos conocimos ___ muchos años. (ago)",
+      "options": [
+        "desde hace",
+        "desde",
+        "hace"
+      ],
+      "correct_index": 2,
+      "explanation": "\"Ago\" is \"hace\", with the past."
+    },
+    {
+      "prompt": "No la veo ___ el lunes.",
+      "options": [
+        "desde hace",
+        "desde",
+        "hace"
+      ],
+      "correct_index": 1,
+      "explanation": "Monday is a point in time: desde."
+    },
+    {
+      "prompt": "El tren ___ de salir. (has just)",
+      "options": [
+        "acaba",
+        "deja",
+        "vuelve"
+      ],
+      "correct_index": 0,
+      "explanation": "\"Has just\" is the present of \"acabar de\"."
+    }
+  ]
+}

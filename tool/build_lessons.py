@@ -1,23 +1,28 @@
-"""Builds the grammar lessons and speaking sentences of mobile/src/courses/danish/ from
-grammar_{a1,a2,b1}.txt and speaking.txt next to this file.
+"""Builds the grammar lessons and speaking sentences of a course in
+mobile/src/courses/ from grammar_{a1,a2,b1}.txt and speaking.txt in a folder
+next to this file.
 
-    python3 tool/da/build_lessons.py
+    python3 tool/build_lessons.py es spanish
 
 ## id | title | subtitle        a lesson
 # heading                       a section, then its text
-- dansk = english               an example
+- target = english               an example
 ? question | right | wrong | [wrong] | why
 """
 import json
 import random
+import sys
 from pathlib import Path
 
-HERE = Path(__file__).parent
-OUT = HERE.parent.parent / 'mobile/src/courses/danish/grammar'
+folder, course = sys.argv[1:]
+ROOT = Path(__file__).parent
+HERE = ROOT / folder
+OUT = ROOT.parent / 'mobile/src/courses' / course / 'grammar'
+OUT.mkdir(parents=True, exist_ok=True)
 
 for old in OUT.glob('*.json'):
     old.unlink()
-index = []
+count = 0
 for level in ('a1', 'a2', 'b1'):
     for block in (HERE / f'grammar_{level}.txt').read_text().split('## ')[1:]:
         head, *lines = block.strip().split('\n')
@@ -44,15 +49,11 @@ for level in ('a1', 'a2', 'b1'):
                 section = sections[-1]
                 section['body'] = f"{section['body']}\n{line}".strip()
         lesson = {'id': id, 'title': title, 'subtitle': subtitle, 'level': level}
-        file = f'{len(index) + 1:02}_{id}.json'
-        index.append({'id': id, 'file': file, 'title': title,
-                      'subtitle': subtitle, 'level': level})
-        (OUT / file).write_text(json.dumps(
+        count += 1
+        (OUT / f'{count:02}_{id}.json').write_text(json.dumps(
             {**lesson, 'sections': sections, 'exercises': exercises},
             ensure_ascii=False, indent=2) + '\n')
-(OUT / 'index.json').write_text(
-    json.dumps(index, ensure_ascii=False, indent=2) + '\n')
-print(len(index), 'lessons')
+print(count, 'lessons')
 
 sentences = []
 for line in (HERE / 'speaking.txt').read_text().splitlines():

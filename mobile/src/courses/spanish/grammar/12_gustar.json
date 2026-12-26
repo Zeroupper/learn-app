@@ -1,0 +1,198 @@
+{
+  "id": "gustar",
+  "title": "Me gusta",
+  "subtitle": "Saying what you like",
+  "level": "a1",
+  "sections": [
+    {
+      "heading": "Things please you",
+      "body": "\"Me gusta el café\" is literally \"coffee is pleasing to me\". So the verb follows the thing: gusta for one, gustan for several.",
+      "examples": [
+        {
+          "target": "Me gusta la música.",
+          "known": "I like music."
+        },
+        {
+          "target": "Me gustan los perros.",
+          "known": "I like dogs."
+        }
+      ]
+    },
+    {
+      "heading": "Who likes it",
+      "body": "me (I), te (you), le (he, she, you polite), nos (we), les (they, you all).",
+      "examples": [
+        {
+          "target": "¿Te gusta el chocolate?",
+          "known": "Do you like chocolate?"
+        },
+        {
+          "target": "Nos gusta la playa.",
+          "known": "We like the beach."
+        }
+      ]
+    },
+    {
+      "heading": "With a verb",
+      "body": "Doing something always takes \"gusta\".",
+      "examples": [
+        {
+          "target": "Me gusta bailar.",
+          "known": "I like dancing."
+        }
+      ]
+    },
+    {
+      "heading": "With a name",
+      "body": "Put \"a\" in front, and keep \"le\" or \"les\".",
+      "examples": [
+        {
+          "target": "A Juan le gusta el fútbol.",
+          "known": "Juan likes football."
+        }
+      ]
+    }
+  ],
+  "exercises": [
+    {
+      "prompt": "Me ___ el café.",
+      "options": [
+        "gusto",
+        "gusta",
+        "gustan"
+      ],
+      "correct_index": 1,
+      "explanation": "Coffee is one thing: gusta."
+    },
+    {
+      "prompt": "Me ___ los gatos.",
+      "options": [
+        "gusta",
+        "gusto",
+        "gustan"
+      ],
+      "correct_index": 2,
+      "explanation": "Several cats: gustan."
+    },
+    {
+      "prompt": "¿___ gusta la película? (you, a friend)",
+      "options": [
+        "Tú",
+        "Te",
+        "Tu"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To you\" is \"te\"."
+    },
+    {
+      "prompt": "A María ___ gusta cantar.",
+      "options": [
+        "la",
+        "le",
+        "ella"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To her\" is \"le\", also when the name is there."
+    },
+    {
+      "prompt": "___ gusta viajar. (we)",
+      "options": [
+        "Les",
+        "Nosotros",
+        "Nos"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To us\" is \"nos\"."
+    },
+    {
+      "prompt": "A mis padres ___ gusta el vino.",
+      "options": [
+        "los",
+        "le",
+        "les"
+      ],
+      "correct_index": 2,
+      "explanation": "\"To them\" is \"les\"."
+    },
+    {
+      "prompt": "Me gusta ___ en el mar.",
+      "options": [
+        "nadar",
+        "nadando",
+        "nado"
+      ],
+      "correct_index": 0,
+      "explanation": "After \"gusta\" the verb is an infinitive."
+    },
+    {
+      "prompt": "\"I like dogs\" is ___.",
+      "options": [
+        "me gusta perros",
+        "me gustan los perros",
+        "yo gusto los perros"
+      ],
+      "correct_index": 1,
+      "explanation": "Dogs please me: the verb is plural and the noun keeps its article."
+    },
+    {
+      "prompt": "Me ___ leer y escribir.",
+      "options": [
+        "gustan",
+        "gusto",
+        "gusta"
+      ],
+      "correct_index": 2,
+      "explanation": "Verbs count as one thing: gusta."
+    },
+    {
+      "prompt": "No ___ gusta el pescado. (I)",
+      "options": [
+        "me",
+        "mi",
+        "yo"
+      ],
+      "correct_index": 0,
+      "explanation": "\"To me\" is \"me\", and \"no\" stands in front of it."
+    },
+    {
+      "prompt": "___ Pedro le gusta bailar.",
+      "options": [
+        "A",
+        "En",
+        "De"
+      ],
+      "correct_index": 0,
+      "explanation": "A name takes \"a\" with gustar."
+    },
+    {
+      "prompt": "¿A ustedes ___ gustan las fiestas?",
+      "options": [
+        "le",
+        "les",
+        "se"
+      ],
+      "correct_index": 1,
+      "explanation": "\"To you all\" is \"les\"."
+    },
+    {
+      "prompt": "A mí me ___ las manzanas.",
+      "options": [
+        "gusta",
+        "gustan",
+        "gusto"
+      ],
+      "correct_index": 1,
+      "explanation": "Several apples: gustan."
+    },
+    {
+      "prompt": "A Ana le ___ el helado.",
+      "options": [
+        "gusta",
+        "gustan",
+        "gustas"
+      ],
+      "correct_index": 0,
+      "explanation": "One thing, ice cream: gusta."
+    }
+  ]
+}
